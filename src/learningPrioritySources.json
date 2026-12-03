@@ -1975,6 +1975,12 @@
     "expr_1956": {"priority": "P1", "ja": "私が最も懸念しているのは〜です", "en": "What concerns me most is ...", "usage": "重要な問題をいくつか挙げたうえで、最大の心配事を示す。"},
     "expr_1957": {"priority": "P1", "ja": "最大の課題は〜です", "en": "The biggest challenge is ...", "usage": "問題点を整理し、最も難しい点をはっきり示す。"},
     "expr_1958": {"priority": "P1", "ja": "以前は〜と思っていましたが、今は〜", "en": "I used to think ..., but now ...", "usage": "経験や学習によって、以前の考え方がどう変わったか振り返る。"},
-    "expr_1959": {"priority": "P1", "ja": "結果的に〜と分かりました", "en": "It turned out that ...", "usage": "予想と実際の結果が違ったことを後から説明する。"}
+    "expr_1959": {"priority": "P1", "ja": "結果的に〜と分かりました", "en": "It turned out that ...", "usage": "予想と実際の結果が違ったことを後から説明する。"},
+    "expr_1960": {"priority": "P2", "ja": "面目・体裁を保つ", "en": "save face", "usage": "失敗・批判・恥ずかしい状況で、人前での体面や評価を守ろうとする。"},
+    "expr_1961": {"priority": "P3", "ja": "使い潰す・完全にだめにする", "en": "run something into the ground", "usage": "酷使やずさんな運営で、物や事業の価値をすっかり損なう。"},
+    "expr_1962": {"priority": "P1", "ja": "慣れるまでに多少時間がかかる", "en": "take some getting used to", "usage": "新しい環境ややり方に慣れるまで、すぐにはなじめないと言うとき。"},
+    "expr_1963": {"priority": "P1", "ja": "〜には向いていない・適性がない", "en": "not be cut out for + 名詞 / -ing", "usage": "ある仕事や活動が、自分の気質や適性に合わないと感じるとき。"},
+    "expr_1964": {"priority": "P2", "ja": "新しい事実・結果を知る", "en": "learn + 結果・事実 / learn that + 文", "usage": "まだ知らされていなかった事実や結果を初めて知るとき。"},
+    "expr_1965": {"priority": "P1", "ja": "私が口を出す立場ではない", "en": "It's not my place to + 動詞", "usage": "相手の選択に口を出すのは自分の役割ではないと控えめに伝えるとき。"}
   }
 }

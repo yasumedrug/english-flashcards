@@ -15670,5 +15670,53 @@
     "prompt": "Later evidence reveals that the actual situation differed from your expectations.",
     "form": "Sentence pattern",
     "register": "daily"
+  },
+  "expr_1960": {
+    "ja": "面目・体裁を保つ",
+    "en": "save face",
+    "usage": "失敗・批判・恥ずかしい状況で、人前での体面や評価を守ろうとする。",
+    "prompt": "You try to protect your reputation after an embarrassing public mistake.",
+    "form": "Verb phrase",
+    "register": "daily"
+  },
+  "expr_1961": {
+    "ja": "使い潰す・完全にだめにする",
+    "en": "run something into the ground",
+    "usage": "酷使やずさんな運営で、物や事業の価値をすっかり損なう。",
+    "prompt": "Years of poor management leave a once successful business barely functioning.",
+    "form": "Verb phrase",
+    "register": "daily"
+  },
+  "expr_1962": {
+    "ja": "慣れるまでに多少時間がかかる",
+    "en": "take some getting used to",
+    "usage": "新しい環境ややり方に慣れるまで、すぐにはなじめないと言うとき。",
+    "prompt": "Teaching online feels awkward initially, and adjusting is not immediate.",
+    "form": "Verb phrase",
+    "register": "daily"
+  },
+  "expr_1963": {
+    "ja": "〜には向いていない・適性がない",
+    "en": "not be cut out for + 名詞 / -ing",
+    "usage": "ある仕事や活動が、自分の気質や適性に合わないと感じるとき。",
+    "prompt": "You feel your natural strengths do not suit a particular job.",
+    "form": "Verb phrase",
+    "register": "daily"
+  },
+  "expr_1964": {
+    "ja": "新しい事実・結果を知る",
+    "en": "learn + 結果・事実 / learn that + 文",
+    "usage": "まだ知らされていなかった事実や結果を初めて知るとき。",
+    "prompt": "An email tells you the outcome of an application for the first time.",
+    "form": "Verb pattern",
+    "register": "daily"
+  },
+  "expr_1965": {
+    "ja": "私が口を出す立場ではない",
+    "en": "It's not my place to + 動詞",
+    "usage": "相手の選択に口を出すのは自分の役割ではないと控えめに伝えるとき。",
+    "prompt": "You hold back from telling someone which career they should choose.",
+    "form": "Sentence pattern",
+    "register": "daily"
   }
 }
