@@ -1031,7 +1031,7 @@ expr_1029	1029	バカ話・くだらないおしゃべり	silly conversations		�
 expr_1030	1030	成功体験	the experience of succeeding at something		努力して何かを達成した経験。	a successful experience だけでは「成功体験」の心理的意味が曖昧。	Children need the experience of succeeding at something.		expression	学習・教育・研究	normal	1	2026-10-20
 expr_1031	1031	努力は実るという考え方	the belief that hard work pays off		努力が成果につながるという信念。	pay off は努力が報われるという意味。	I want him to develop the belief that hard work pays off.		expression	学習・教育・研究	normal	1	2026-10-20
 expr_1032	1032	痛みの管理	pain management		痛みの評価や治療を含む包括的な管理。	relieve pain は痛みを和らげる行為。	Pain management is an essential skill for physicians.		noun	医療・診療	normal	1	2026-10-20
-expr_1033	1033	確定したことと変わりうること	what we know for sure and what could still change		確実な情報と将来変化し得る事柄を分ける。	変化し得ることが自分たちの制御下とは限らない。	What do we know for sure, and what could still change?		expression	学習・教育・研究	high	1	2026-10-20
+expr_1033	1033	確定したことと変わりうること	what we know for sure and what could still change		確実な情報と将来変化し得る事柄を分ける。	変化し得ることが自分たちの制御下とは限らない。	Let's separate what we know for sure and what could still change.		expression	学習・教育・研究	high	1	2026-10-20
 expr_1034	1034	変えられることと変えられないこと	what's within our control and what isn't		自分たちが制御できる範囲を確認する。	What's fixed, and what can we adjust? は条件と調整項目に焦点。	What's within our control, and what isn't?		expression	学習・教育・研究	high	1	2026-10-20
 expr_1035	1035	〜以外に・〜を除いて	other than ...		特定のものを除外する。	単に別のものを尋ねる What else...? にも言い換えられる。	Do you have any plans other than studying?		expression	日常生活・一般	normal	1	2026-10-21
 expr_1036	1036	〜を除けば・〜に加えて	apart from ...		文脈により除外または追加を表す。	追加なら besides に近い。意味の違いは文全体で判断。	Apart from English, I'm studying medical education.		expression	学習・教育・研究	normal	1	2026-10-21
@@ -1082,7 +1082,7 @@ expr_1080	1080	〜できることで〜と感じる	Being able to ... makes me f
 expr_1081	1081	〜を減らすことで、その分…できる	A can reduce B, allowing us to ...		最初の効果から生じる時間や余裕の使い道をつなぐ。	allowing us to ... は前の内容を受けて「その結果、私たちは…できる」。	AI can reduce administrative work, allowing us to spend more time discussing complex issues with students.		expression	学習・教育・研究	high	1	2026-10-22
 expr_1082	1082	〜に欠かせない一部になりつつある	... is becoming an integral part of ...		働き方や生活に深く組み込まれていく変化を表す。	integral は「不可欠な・切り離せない」。of の後は名詞や how 節。	AI is becoming an integral part of how we work and think.		expression	仕事・職場	high	1	2026-10-22
 expr_1083	1083	重要なのはBではなくAだ	What matters is A, not B.		議論の焦点を、何をするか・どうするかに置き直す。	A と B を対比する。how/whether + 主語 + 動詞の節を入れられる。	What matters is how students use AI, not whether they use it.		expression	学習・教育・研究	high	1	2026-10-22
-expr_1084	1084	〜するだけでよい	All I have to do is + 動詞の原形		必要な行動がシンプルだと伝える。	is の後は通常 to を付けずに動詞の原形を置く。	All I have to do is say hello and pay.		expression	日常生活・一般	high	1	2026-10-22
+expr_1084	1084	〜するだけでよい	All I have to do is + 動詞の原形		必要な行動がシンプルだと伝える。	is の後は通常 to を付けずに動詞の原形を置く。	All I have to do is tap my card.		expression	日常生活・一般	high	1	2026-10-22
 expr_1085	1085	温かく明るい	warm and cheerful		人の親しみやすさと朗らかさを表す。	warm は人柄の温かさ。cheerful は明るく前向きな様子。	She was such a warm and cheerful person.		expression	人間関係・交流	high	1	2026-10-22
 expr_1086	1086	〜の一日を明るくする	brighten someone's day		ちょっとした親切や会話が人の気持ちをよくする。	誰の一日かによって my／his／her day と言い換える。	Even a short chat with her brightened my day.		expression	感情・心情	high	1	2026-10-22
 expr_1087	1087	時間とともに積み重なる	add up over time		小さな経験や行動が重なり、後に大きな意味や効果を持つ。	主語は moments／efforts／costs など。数値的に合計される意味でも使う。	These little moments add up over time.		expression	日常生活・一般	high	1	2026-10-22
@@ -1337,7 +1337,7 @@ expr_1335	1335	試してみる	give it a try		試すことを勧めたり決め�
 expr_1336	1336	〜するように見える	seem to + 動詞の原形		様子から行動・気づきを推測する。	She seems to ... / It seems that she ... を混ぜない。状態なら seem＋形容詞も可。	She seemed to realize something important.		expression	推測・確信	high	1	2026-10-26
 expr_1337	1337	表情が和らぐ	Her expression softened.		顔の緊張や厳しさが薄れたと描写する。	一つの顔つきなら expression は単数。笑顔になったとは限らない。	Her expression softened when she heard that.		expression	気持ち・感情	high	1	2026-10-26
 expr_1338	1338	ほっとする	feel relieved		心配が薄れた後の安堵を表す。	feel relaxed は緊張がほぐれる。感情に unstressful は通常使わない。	I felt relieved when I heard the news.		expression	気持ち・感情	high	1	2026-10-26
-expr_1339	1339	ストレスが軽くなる	feel less stressed		以前より負担やストレスが軽くなったと述べる。	feel calmer は気持ちが落ち着く。seem を使えば観察に基づく表現になる。	She seemed less stressed afterward.		expression	気持ち・感情	high	1	2026-10-26
+expr_1339	1339	ストレスが軽くなる	feel less stressed		以前より負担やストレスが軽くなったと述べる。	feel calmer は気持ちが落ち着く。seem を使えば観察に基づく表現になる。	I felt less stressed after my colleagues offered to help.		expression	気持ち・感情	high	1	2026-10-26
 expr_1340	1340	〜が人の助けになる	help someone + 動詞の原形		取り組みの効果を説明する。	help someone to do も可。make より、実現を助ける点に重点。	It helped her feel calmer.		expression	議論・意見	high	1	2026-10-26
 expr_1341	1341	少し時間を取って〜する	take a moment to ...		短く立ち止まって何かをする。	make a timing とはしない。relieve ourselves は用を足す意味にもなる。	Take a moment to notice how you feel.		expression	時間・日課	high	1	2026-10-26
 expr_1342	1342	〜する時間を確保する	make time to ...		忙しい中で活動の時間を作る。	take a moment は少し時間を取る。timing は実行する時機。	I try to make time to relax.		expression	時間・日課	high	1	2026-10-26

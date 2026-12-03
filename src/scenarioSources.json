@@ -611,7 +611,7 @@
     "ja": "同等の",
     "en": "equivalent",
     "usage": "機能・価値・意味が同じ程度。",
-    "prompt": "Two different arrangements provide the same amount of value.",
+    "prompt": "The two containers look different but hold equal amounts of beans.",
     "form": "Adjective",
     "register": "formal"
   },
@@ -1371,7 +1371,7 @@
     "ja": "風呂に入る",
     "en": "take a bath",
     "usage": "湯船に入る。",
-    "prompt": "You lower yourself into a tub of warm water to relax.",
+    "prompt": "You set out a towel and get ready to soak in the tub.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -1459,7 +1459,7 @@
     "ja": "略",
     "en": "stand for",
     "usage": "頭字語や略号が何を表すか。",
-    "prompt": "You explain what a shortened set of letters represents.",
+    "prompt": "A building plan uses initials, and you explain what they represent.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -2571,7 +2571,7 @@
     "ja": "偏っている",
     "en": "be biased",
     "usage": "判断が特定の方向に偏っている。",
-    "prompt": "You favor your friend's work because of your relationship rather than its quality.",
+    "prompt": "You praise your friend's pottery and admit your friendship might influence your judgment.",
     "form": "Adjective phrase",
     "register": "daily"
   },
@@ -4556,7 +4556,7 @@
     "en": "do the job",
     "usage": "完璧ではなくても目的には十分。",
     "prompt": "A simple tool is sufficient for the task, even without fancy features.",
-    "form": "Sentence",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0571": {
@@ -5292,7 +5292,7 @@
     "en": "If it’s not too much trouble, ...",
     "usage": "相手への負担を明示的に気遣う。",
     "prompt": "You preface a request by acknowledging the effort it may require.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_0663": {
@@ -6140,7 +6140,7 @@
     "en": "That's a bit mean.",
     "usage": "日常のちょっと意地悪という指摘。",
     "prompt": "A joke hurts someone's feelings, and you gently criticize the remark.",
-    "form": "Adjective phrase",
+    "form": "Sentence",
     "register": "daily"
   },
   "expr_0769": {
@@ -6180,7 +6180,7 @@
     "en": "tease someone",
     "usage": "軽いからかい。",
     "prompt": "You playfully make comments intended to provoke a friend's reaction.",
-    "form": "Adjective phrase",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0774": {
@@ -6260,7 +6260,7 @@
     "en": "little bits",
     "usage": "粒・欠片が混ざっている。",
     "prompt": "You notice small pieces of fruit mixed into yogurt.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0784": {
@@ -6363,16 +6363,16 @@
     "ja": "5段階に分けて考えると",
     "en": "If we break it down into five stages, ...",
     "usage": "複雑な過程を分析しやすく分解する。",
-    "prompt": "You divide a process into several steps to explain it clearly.",
-    "form": "Sentence",
+    "prompt": "You explain how to make a pot by dividing the work into steps.",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_0797": {
     "ja": "5段階のものとして捉えると",
     "en": "If we think of it as five stages, ...",
     "usage": "対象をどう概念化するかが中心。",
-    "prompt": "You propose viewing a process as having several distinct phases.",
-    "form": "Sentence",
+    "prompt": "You suggest looking at a plant's growth as a series of distinct phases.",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_0798": {
@@ -6692,7 +6692,7 @@
     "en": "chirp",
     "usage": "コオロギ・小鳥などが短い音で鳴く。",
     "prompt": "An insect produces short, high sounds outside your window.",
-    "form": "Noun",
+    "form": "Verb",
     "register": "daily"
   },
   "expr_0838": {
@@ -6700,7 +6700,7 @@
     "en": "thick hair",
     "usage": "髪の密度や量が多い。",
     "prompt": "Someone has a large amount of dense growth on their head.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0839": {
@@ -6708,7 +6708,7 @@
     "en": "thin hair",
     "usage": "髪の量・密度が少ない。",
     "prompt": "Someone has relatively sparse growth on their head.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0840": {
@@ -6716,7 +6716,7 @@
     "en": "a lot of body hair",
     "usage": "毛深さを直接表現する。",
     "prompt": "You describe someone with abundant visible growth on their limbs and torso.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0841": {
@@ -6732,7 +6732,7 @@
     "en": "fit",
     "usage": "サイズ・枠・条件に合う。",
     "prompt": "A jacket has exactly the right dimensions for your body.",
-    "form": "Adjective",
+    "form": "Verb",
     "register": "daily"
   },
   "expr_0843": {
@@ -6740,7 +6740,7 @@
     "en": "suit",
     "usage": "人の雰囲気・希望・性格に合う。",
     "prompt": "A haircut flatters someone's appearance and personality.",
-    "form": "Adjective",
+    "form": "Verb",
     "register": "daily"
   },
   "expr_0844": {
@@ -6748,7 +6748,7 @@
     "en": "work for me",
     "usage": "時間・方法・提案が自分に合う。",
     "prompt": "A proposed meeting time is convenient for your own schedule.",
-    "form": "Adjective phrase",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0845": {
@@ -6820,15 +6820,15 @@
     "en": "dark color",
     "usage": "暗い・濃い色。",
     "prompt": "You choose a shade close to black rather than pastel.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0854": {
     "ja": "薄い色",
     "en": "light color",
     "usage": "明るい・薄い色。",
-    "prompt": "You choose a shade that contains relatively little darkness.",
-    "form": "Adjective phrase",
+    "prompt": "Between navy and sky blue, you choose the brighter shade.",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0855": {
@@ -6836,7 +6836,7 @@
     "en": "pale color",
     "usage": "彩度の低い淡い色。",
     "prompt": "You choose a very faint, soft shade rather than a vivid one.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0856": {
@@ -6844,7 +6844,7 @@
     "en": "It's nice out today.",
     "usage": "気候全体が快適。",
     "prompt": "You enjoy being outside because the conditions are comfortable.",
-    "form": "Adjective phrase",
+    "form": "Sentence",
     "register": "daily"
   },
   "expr_0857": {
@@ -6852,7 +6852,7 @@
     "en": "The weather is mild.",
     "usage": "暑すぎず寒すぎない。",
     "prompt": "The temperature is neither very hot nor very cold.",
-    "form": "Adjective phrase",
+    "form": "Sentence",
     "register": "daily"
   },
   "expr_0858": {
@@ -6860,7 +6860,7 @@
     "en": "pleasant weather",
     "usage": "環境として気持ちのよい天気。",
     "prompt": "You describe outdoor conditions that feel comfortable and enjoyable.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_0859": {
@@ -6868,7 +6868,7 @@
     "en": "cool down",
     "usage": "暑さが和らぐ。",
     "prompt": "The evening air gradually becomes less hot.",
-    "form": "Adjective phrase",
+    "form": "Phrasal verb",
     "register": "daily"
   },
   "expr_0860": {
@@ -7284,7 +7284,7 @@
     "en": "stop halfway through",
     "usage": "作業・視聴などを中途で止める。",
     "prompt": "You discontinue an activity at its midpoint without necessarily feeling defeated.",
-    "form": "Phrasal verb",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0912": {
@@ -7292,7 +7292,7 @@
     "en": "quit halfway through",
     "usage": "仕事・課程などを中途で辞める。",
     "prompt": "You permanently leave a course or project before completing it.",
-    "form": "Phrasal verb",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0913": {
@@ -7684,7 +7684,7 @@
     "en": "could stand to be simpler",
     "usage": "改善の余地がある、と控えめに述べる。",
     "prompt": "The explanation works, but you think it needs less complexity.",
-    "form": "Sentence",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_0962": {
@@ -7932,7 +7932,7 @@
     "en": "If I remember correctly, ...",
     "usage": "自分の記憶をたどりながら控えめに述べる。",
     "prompt": "You qualify a statement because your recollection might be imperfect.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_0993": {
@@ -7988,7 +7988,7 @@
     "en": "Part of me feels ...",
     "usage": "自分の中に相反する気持ちが共存するときに使う。",
     "prompt": "You admit having one feeling despite another conflicting feeling.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1000": {
@@ -7996,7 +7996,7 @@
     "en": "Part of me wants to ...",
     "usage": "複数の気持ちのうち一つを取り出して言う。",
     "prompt": "You admit wanting something despite also having competing wishes.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1001": {
@@ -8044,7 +8044,7 @@
     "en": "The thing is, ...",
     "usage": "理由や本題に入る前に状況を説明する。",
     "prompt": "You introduce the real reason behind a slightly complicated situation.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1007": {
@@ -8092,7 +8092,7 @@
     "en": "not after ...",
     "usage": "それまでの投資や経緯を理由に否定を補強する。",
     "prompt": "After everything already done, you strongly reject a proposed next step.",
-    "form": "Sentence",
+    "form": "Prepositional phrase",
     "register": "daily"
   },
   "expr_1013": {
@@ -8204,7 +8204,7 @@
     "en": "if that works for you",
     "usage": "提案した日時や段取りが相手に合うか確かめる。",
     "prompt": "You propose a time while allowing the other person to decline.",
-    "form": "Sentence",
+    "form": "Conditional clause",
     "register": "daily"
   },
   "expr_1027": {
@@ -8212,7 +8212,7 @@
     "en": "if you're comfortable talking about it",
     "usage": "個人的な話題について話す意思や心理的な負担を気遣う。",
     "prompt": "You invite someone to share a sensitive matter without pressuring them.",
-    "form": "Sentence",
+    "form": "Conditional clause",
     "register": "daily"
   },
   "expr_1028": {
@@ -8260,7 +8260,7 @@
     "en": "what we know for sure and what could still change",
     "usage": "確実な情報と将来変化し得る事柄を分ける。",
     "prompt": "You separate established facts from details that remain uncertain.",
-    "form": "Sentence",
+    "form": "Noun clauses",
     "register": "formal"
   },
   "expr_1034": {
@@ -8516,7 +8516,7 @@
     "en": "Instead of ..., I ...",
     "usage": "一つの行動をやめて別の行動を選ぶ。",
     "prompt": "You describe choosing one action in place of another.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1066": {
@@ -8620,7 +8620,7 @@
     "en": "I couldn't picture myself + 動詞ing",
     "usage": "過去の自分には将来の姿を思い描けなかった、と語る。",
     "prompt": "You once found it difficult to imagine yourself in a particular role.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1079": {
@@ -8628,7 +8628,7 @@
     "en": "I used to struggle with + 名詞／動詞ing",
     "usage": "以前の苦労と今との変化を語る。",
     "prompt": "You explain a difficulty that affected you regularly in the past.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1080": {
@@ -8636,7 +8636,7 @@
     "en": "Being able to ... makes me feel ...",
     "usage": "身についた能力が自分に与える気持ちを述べる。",
     "prompt": "You connect having an ability with the emotion it creates.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1081": {
@@ -8644,7 +8644,7 @@
     "en": "A can reduce B, allowing us to ...",
     "usage": "最初の効果から生じる時間や余裕の使い道をつなぐ。",
     "prompt": "One improvement removes a burden and creates room for another activity.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "formal"
   },
   "expr_1082": {
@@ -8652,7 +8652,7 @@
     "en": "... is becoming an integral part of ...",
     "usage": "働き方や生活に深く組み込まれていく変化を表す。",
     "prompt": "An activity is growing into something essential within your daily routine.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "formal"
   },
   "expr_1083": {
@@ -8667,8 +8667,8 @@
     "ja": "〜するだけでよい",
     "en": "All I have to do is + 動詞の原形",
     "usage": "必要な行動がシンプルだと伝える。",
-    "prompt": "A task has a single simple remaining requirement.",
-    "form": "Sentence",
+    "prompt": "The cashier is ready, and the only thing left is to tap your card.",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1085": {
@@ -8772,7 +8772,7 @@
     "en": "... is a good thing, but it also comes with challenges.",
     "usage": "利点を認めながら問題点へ話を進める。",
     "prompt": "You describe a positive change while acknowledging the difficulties accompanying it.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1098": {
@@ -8867,8 +8867,8 @@
     "ja": "医学部の6年生だった",
     "en": "were in our sixth year of medical school",
     "usage": "学校の在学年次を述べる。",
-    "prompt": "You describe your final stage of university training to become a doctor.",
-    "form": "Sentence",
+    "prompt": "You recall being in year six of your training to become a doctor.",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1110": {
@@ -8932,7 +8932,7 @@
     "en": "It's surprising how + 形容詞／副詞 + 主語 + 動詞",
     "usage": "程度への驚きを述べる。",
     "prompt": "An unexpectedly strong quality leaves you astonished.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1118": {
@@ -9068,7 +9068,7 @@
     "en": "Didn't you + 動詞の原形 ...?",
     "usage": "そうしたと思っていた、または確認したいときの否定疑問。",
     "prompt": "You ask in surprise whether someone failed to perform an expected action.",
-    "form": "Sentence",
+    "form": "Question pattern",
     "register": "daily"
   },
   "expr_1135": {
@@ -9140,7 +9140,7 @@
     "en": "Most people would ..., but he ...",
     "usage": "一般的に予想される行動と、その人の行動を対比する。",
     "prompt": "You contrast a person's unusual choice with the more typical reaction.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1144": {
@@ -9243,7 +9243,7 @@
     "ja": "ほかに何を考慮すべき？",
     "en": "What else should we consider?",
     "usage": "議論で別の要因や視点を引き出す。",
-    "prompt": "You ask which additional factors deserve attention before deciding.",
+    "prompt": "You ask what other factors matter before choosing a picnic site.",
     "form": "Sentence",
     "register": "daily"
   },
@@ -9700,7 +9700,7 @@
     "en": "If that's the way you want it.",
     "usage": "相手の希望に従うが、自分には留保があるときに使う。",
     "prompt": "You reluctantly accept another person's preferred arrangement.",
-    "form": "Sentence",
+    "form": "Conditional clause",
     "register": "daily"
   },
   "expr_1214": {
@@ -9748,7 +9748,7 @@
     "en": "The challenge is to ...",
     "usage": "達成したいが難しい点を先に明確にする。",
     "prompt": "You identify the difficult part of accomplishing a goal.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1220": {
@@ -10068,7 +10068,7 @@
     "en": "Even someone like me can ...",
     "usage": "能力や経験から意外と思われる行動ができると述べる。",
     "prompt": "You emphasize that a task is achievable despite your limited abilities.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1260": {
@@ -10092,7 +10092,7 @@
     "en": "If I had to pick one, I'd say ...",
     "usage": "複数の好みや評価から一つを控えめに選ぶ。",
     "prompt": "You reluctantly choose a single favorite from several options.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1263": {
@@ -10332,15 +10332,15 @@
     "en": "former + 名詞",
     "usage": "以前の役職・関係・状態を表す。",
     "prompt": "You describe someone who held a role but does not hold it anymore.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase pattern",
     "register": "daily"
   },
   "expr_1293": {
     "ja": "前の・以前の",
     "en": "previous + 名詞",
     "usage": "時間や順序で前のものを指す。",
-    "prompt": "You refer to the item immediately preceding the current one.",
-    "form": "Adjective phrase",
+    "prompt": "You refer back to the meeting immediately before this one.",
+    "form": "Noun phrase pattern",
     "register": "daily"
   },
   "expr_1294": {
@@ -10364,7 +10364,7 @@
     "en": "subsequent + 名詞",
     "usage": "基準の出来事より後のものを指す。",
     "prompt": "You describe an event that happens after the event already mentioned.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase pattern",
     "register": "formal"
   },
   "expr_1297": {
@@ -10508,7 +10508,7 @@
     "en": "A is followed by B.",
     "usage": "出来事や予定の順序を説明する。",
     "prompt": "You explain the order of two events, starting with the earlier one.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1315": {
@@ -10659,8 +10659,8 @@
     "ja": "ストレスを感じているようだ",
     "en": "seem stressed",
     "usage": "見た様子から相手の状態を述べる。",
-    "prompt": "Your colleague's expression suggests they are experiencing psychological pressure.",
-    "form": "Adjective phrase",
+    "prompt": "Your colleague looks tense as she works through a pile of paperwork.",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1334": {
@@ -10707,8 +10707,8 @@
     "ja": "ストレスが軽くなる",
     "en": "feel less stressed",
     "usage": "以前より負担やストレスが軽くなったと述べる。",
-    "prompt": "Your emotional pressure decreases after receiving practical support.",
-    "form": "Adjective phrase",
+    "prompt": "You feel the pressure ease when colleagues help with your paperwork.",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1340": {
@@ -10820,7 +10820,7 @@
     "en": "... bothers me",
     "usage": "気になって不快である。",
     "prompt": "A repeated noise makes you uncomfortable and irritated.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1354": {
@@ -10828,7 +10828,7 @@
     "en": "... is on my mind",
     "usage": "気がかりが思考に残る。",
     "prompt": "A particular concern repeatedly occupies your attention.",
-    "form": "Adjective phrase",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1355": {
@@ -10940,7 +10940,7 @@
     "en": "The main con is ...",
     "usage": "案や製品の欠点を言う。",
     "prompt": "You identify the principal disadvantage of a particular choice.",
-    "form": "Noun phrase",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1369": {
@@ -11012,7 +11012,7 @@
     "en": "Chances are (that) ...",
     "usage": "状況から可能性が高いと推測する。",
     "prompt": "You introduce what you believe is the probable outcome.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1378": {
@@ -11340,7 +11340,7 @@
     "en": "all the better",
     "usage": "追加の条件が満たされればさらに好都合。",
     "prompt": "An additional advantage makes an already acceptable situation more favorable.",
-    "form": "Adverbial phrase",
+    "form": "Adjective phrase",
     "register": "daily"
   },
   "expr_1419": {
@@ -11468,7 +11468,7 @@
     "en": "My take is that ...",
     "usage": "自分なりの判断を提示する。",
     "prompt": "You introduce your own interpretation rather than presenting an objective fact.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1435": {
@@ -11972,7 +11972,7 @@
     "en": "... isn't as easy as it looks.",
     "usage": "外見と実際の難しさを比較。",
     "prompt": "An activity proves more difficult than its appearance suggested.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1498": {
@@ -11980,7 +11980,7 @@
     "en": "Don't let ... break you.",
     "usage": "困難で挫折しないよう励ます強めの表現。",
     "prompt": "You encourage a friend not to be emotionally defeated by hardship.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1499": {
@@ -12028,7 +12028,7 @@
     "en": "Don't make it all about ...",
     "usage": "一要素に固執しないよう促す。",
     "prompt": "You ask someone not to reduce a complex issue to a single subject.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1505": {
@@ -12092,7 +12092,7 @@
     "en": "Just wanted to check ...",
     "usage": "メッセージで用件を軽く切り出す。",
     "prompt": "You gently introduce a brief request for confirmation.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1513": {
@@ -12108,7 +12108,7 @@
     "en": "... wouldn't make a difference.",
     "usage": "仮定的な行動の影響を見積もる。",
     "prompt": "You think an alternative action would not change the outcome.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1515": {
@@ -12140,7 +12140,7 @@
     "en": "For some reason, I always ...",
     "usage": "理由の分からない癖。",
     "prompt": "You describe a recurring personal habit whose cause you cannot explain.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1519": {
@@ -12148,7 +12148,7 @@
     "en": "... passed away.",
     "usage": "死をやわらかく伝える。",
     "prompt": "You gently report that a person died.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1520": {
@@ -12324,7 +12324,7 @@
     "en": "My view is that ...",
     "usage": "自分の立場を明示する。",
     "prompt": "You introduce your considered interpretation of an issue.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "formal"
   },
   "expr_1542": {
@@ -12340,7 +12340,7 @@
     "en": "Most news stories aren't ...",
     "usage": "記事の大半について述べる。",
     "prompt": "You make a general observation about what the majority of media articles lack.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1544": {
@@ -12372,7 +12372,7 @@
     "en": "... might be less influenced by commercial interests.",
     "usage": "比較対象を示し慎重に可能性を述べる。",
     "prompt": "One source may face fewer pressures from businesses seeking profit.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "formal"
   },
   "expr_1548": {
@@ -12468,7 +12468,7 @@
     "en": "Whenever ..., we'd ...",
     "usage": "繰り返した過去の習慣。",
     "prompt": "You describe repeated behavior associated with recurring events in the past.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1560": {
@@ -12484,7 +12484,7 @@
     "en": "All I knew back then was that ...",
     "usage": "当時の限られた知識を示す。",
     "prompt": "You contrast your limited past knowledge with what you understand today.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1562": {
@@ -12684,7 +12684,7 @@
     "en": "after I came all this way",
     "usage": "わざわざ来た距離・労力を強調する。",
     "prompt": "You express frustration after making a long journey for an unsuccessful visit.",
-    "form": "Adverbial phrase",
+    "form": "Adverbial clause",
     "register": "daily"
   },
   "expr_1587": {
@@ -12780,7 +12780,7 @@
     "en": "a size up / a size down",
     "usage": "服・靴のサイズの一段階の違い。",
     "prompt": "Your current clothing does not fit, so you request the next adjacent measurement.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_1599": {
@@ -13100,7 +13100,7 @@
     "en": "Maybe I’ll ... or something.",
     "usage": "まだ決めていない案を軽く述べる。",
     "prompt": "You casually mention a possible plan without committing firmly.",
-    "form": "Sentence",
+    "form": "Sentence pattern",
     "register": "daily"
   },
   "expr_1639": {
@@ -13243,7 +13243,7 @@
     "ja": "〜のふりをする",
     "en": "pretend to ...",
     "usage": "本当と違うことを装う・ごっこ遊びをする。",
-    "prompt": "You act as though something is true even though it is not.",
+    "prompt": "A child acts like a train conductor while playing at home.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -13540,7 +13540,7 @@
     "en": "gain momentum",
     "usage": "活動や企画の進み方が加速する。",
     "prompt": "A project begins progressing faster as more people become involved.",
-    "form": "Adverbial phrase",
+    "form": "Verb phrase",
     "register": "formal"
   },
   "expr_1694": {
@@ -13676,7 +13676,7 @@
     "en": "on the spot",
     "usage": "その場ですぐに対応すること。",
     "prompt": "You are asked for an immediate response without preparation.",
-    "form": "Adjective phrase",
+    "form": "Adverbial phrase",
     "register": "daily"
   },
   "expr_1711": {
@@ -13715,7 +13715,7 @@
     "ja": "一時間三十ドルを請求する",
     "en": "charge thirty dollars an hour",
     "usage": "サービス提供側の時間料金を会話で伝える。",
-    "prompt": "You specify a service fee based on a fixed amount per sixty minutes.",
+    "prompt": "A tutor quotes a $30 fee for each lesson lasting sixty minutes.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -13724,7 +13724,7 @@
     "en": "Just to make sure I understand, do you mean ...?",
     "usage": "理解を確認しながら聞き返す。",
     "prompt": "You confirm your interpretation before responding to an ambiguous statement.",
-    "form": "Sentence",
+    "form": "Question pattern",
     "register": "daily"
   },
   "expr_1717": {
@@ -13756,7 +13756,7 @@
     "en": "thoughtful",
     "usage": "親切で配慮がある。細かい点に気づくことを褒めるなら例文。",
     "prompt": "Someone anticipates another person's needs and acts with considerate care.",
-    "form": "Adverbial phrase",
+    "form": "Adjective",
     "register": "daily"
   },
   "expr_1721": {
@@ -13772,7 +13772,7 @@
     "en": "can’t keep a secret",
     "usage": "秘密を守れない。例文は婉曲な忠告。",
     "prompt": "Someone repeatedly reveals private information they were asked not to share.",
-    "form": "Adjective phrase",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1723": {
@@ -13836,7 +13836,7 @@
     "en": "lose interest quickly",
     "usage": "興味がすぐ薄れる。例文は最初の熱意も示す。",
     "prompt": "Your enthusiasm for a new hobby fades soon after beginning.",
-    "form": "Adjective phrase",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1731": {
@@ -13892,7 +13892,7 @@
     "en": "analysis paralysis",
     "usage": "分析しすぎて行動できない。例文は日常的で率直。",
     "prompt": "Thinking about every possibility prevents you from making any decision.",
-    "form": "Adjective phrase",
+    "form": "Noun phrase",
     "register": "daily"
   },
   "expr_1738": {
@@ -13980,7 +13980,7 @@
     "en": "overlook the details",
     "usage": "重要な細部を見落とす。例文は反省として自然。",
     "prompt": "Someone misses small but important particulars when completing a task.",
-    "form": "Adjective phrase",
+    "form": "Verb phrase",
     "register": "daily"
   },
   "expr_1749": {

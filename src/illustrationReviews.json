@@ -24282,5 +24282,1175 @@
     "imageSha256": "d08a0c3fe1c60c83c011ba849b2fb2b5edceff7d6d3d97e14c8a16c3ecc54a53",
     "reviewedAt": "2026-11-26T23:12:46.914601+00:00",
     "method": "visual_image_context_review"
+  },
+  "expr_0077": {
+    "context": {
+      "ja": "同等の",
+      "en": "equivalent",
+      "usage": "機能・価値・意味が同じ程度。",
+      "prompt": "The two containers look different but hold equal amounts of beans.",
+      "form": "Adjective",
+      "register": "formal"
+    },
+    "imageSha256": "601899af03a1948f0849851efcbc4fc1fe72de4fe8df934ef1ea67508b551bdd",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0172": {
+    "context": {
+      "ja": "風呂に入る",
+      "en": "take a bath",
+      "usage": "湯船に入る。",
+      "prompt": "You set out a towel and get ready to soak in the tub.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "1c70448b99f0465ecc1d303b0e146e0279ac280c81f9831e57f6bfd2fcd210df",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0183": {
+    "context": {
+      "ja": "略",
+      "en": "stand for",
+      "usage": "頭字語や略号が何を表すか。",
+      "prompt": "A building plan uses initials, and you explain what they represent.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "74bcc90d4310fe75cfe226b156234a6995b36417849f3e30241b727028dce93d",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0322": {
+    "context": {
+      "ja": "偏っている",
+      "en": "be biased",
+      "usage": "判断が特定の方向に偏っている。",
+      "prompt": "You praise your friend's pottery and admit your friendship might influence your judgment.",
+      "form": "Adjective phrase",
+      "register": "daily"
+    },
+    "imageSha256": "e281a91da6d412c2e45e71f86ddd613c8c9e6399be9e8f36a1ae9e88c07b7fe9",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0570": {
+    "context": {
+      "ja": "十分役目を果たす",
+      "en": "do the job",
+      "usage": "完璧ではなくても目的には十分。",
+      "prompt": "A simple tool is sufficient for the task, even without fancy features.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "bb5df3ed1f8a1318cc16eb632f9f56a887d643d8e0c7ff0cb073249d59fb7436",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0662": {
+    "context": {
+      "ja": "ご面倒でなければ",
+      "en": "If it’s not too much trouble, ...",
+      "usage": "相手への負担を明示的に気遣う。",
+      "prompt": "You preface a request by acknowledging the effort it may require.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "8322842fdc3178eaea10d459003819ca927a022ddb58af6ee98927c4b14a5544",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0768": {
+    "context": {
+      "ja": "少し意地悪だ",
+      "en": "That's a bit mean.",
+      "usage": "日常のちょっと意地悪という指摘。",
+      "prompt": "A joke hurts someone's feelings, and you gently criticize the remark.",
+      "form": "Sentence",
+      "register": "daily"
+    },
+    "imageSha256": "54dc440d6172508e4fef674d23a5faf29406c4b962f6b9c1e330eb9d2387110f",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0773": {
+    "context": {
+      "ja": "からかう",
+      "en": "tease someone",
+      "usage": "軽いからかい。",
+      "prompt": "You playfully make comments intended to provoke a friend's reaction.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "cad85cdb2f5e1f0935ac7eeaa6d50b66c0368f1bc2a61e92ad9b0238206af743",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0783": {
+    "context": {
+      "ja": "食べ物に小さな粒が入っている",
+      "en": "little bits",
+      "usage": "粒・欠片が混ざっている。",
+      "prompt": "You notice small pieces of fruit mixed into yogurt.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "eecad50dfc90195cfbefaf65f0b5abc126edea7104139892893ec49e0a3b846c",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0796": {
+    "context": {
+      "ja": "5段階に分けて考えると",
+      "en": "If we break it down into five stages, ...",
+      "usage": "複雑な過程を分析しやすく分解する。",
+      "prompt": "You explain how to make a pot by dividing the work into steps.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "94b33f623c2591f6c4d44cfc863dc9d4db161eb360bf0229ba7eed664de59d70",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0797": {
+    "context": {
+      "ja": "5段階のものとして捉えると",
+      "en": "If we think of it as five stages, ...",
+      "usage": "対象をどう概念化するかが中心。",
+      "prompt": "You suggest looking at a plant's growth as a series of distinct phases.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "8a1af7370405e37999d2174c14cc656902f97f06f1c624533468d1372f9c691e",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0837": {
+    "context": {
+      "ja": "虫が鳴く",
+      "en": "chirp",
+      "usage": "コオロギ・小鳥などが短い音で鳴く。",
+      "prompt": "An insect produces short, high sounds outside your window.",
+      "form": "Verb",
+      "register": "daily"
+    },
+    "imageSha256": "8797ab40e5dc4fca45df6e132d53a22aa3dc869d13f9bc135499419f7b371a97",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0838": {
+    "context": {
+      "ja": "髪が濃い・毛量が多い",
+      "en": "thick hair",
+      "usage": "髪の密度や量が多い。",
+      "prompt": "Someone has a large amount of dense growth on their head.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "eb3b258a1ad7cb0bc7895c226b2b3a5b3f180c12d4a8e5165766b1c5ec17c1db",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0839": {
+    "context": {
+      "ja": "髪が薄い",
+      "en": "thin hair",
+      "usage": "髪の量・密度が少ない。",
+      "prompt": "Someone has relatively sparse growth on their head.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "2058e3dd7a8cad00f6b3b0c37dc7edb641e8b13ac301af9fb76874cb9a4431da",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0840": {
+    "context": {
+      "ja": "体毛が濃い",
+      "en": "a lot of body hair",
+      "usage": "毛深さを直接表現する。",
+      "prompt": "You describe someone with abundant visible growth on their limbs and torso.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "798536e390d91c5f10628e150cea911b73f2e53d540826482ef08bec0b0f50cd",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0842": {
+    "context": {
+      "ja": "体に合う・サイズが合う",
+      "en": "fit",
+      "usage": "サイズ・枠・条件に合う。",
+      "prompt": "A jacket has exactly the right dimensions for your body.",
+      "form": "Verb",
+      "register": "daily"
+    },
+    "imageSha256": "2bee6659c6e44f85ad67e576b467bffbde408541c7197c0e8d97367b996d2ebd",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0843": {
+    "context": {
+      "ja": "服や髪型が似合う",
+      "en": "suit",
+      "usage": "人の雰囲気・希望・性格に合う。",
+      "prompt": "A haircut flatters someone's appearance and personality.",
+      "form": "Verb",
+      "register": "daily"
+    },
+    "imageSha256": "ef5f042aab23a93aaf622969e2137661149f300f6ffa7136adbd767d07c818c0",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0844": {
+    "context": {
+      "ja": "私にとって都合がよい",
+      "en": "work for me",
+      "usage": "時間・方法・提案が自分に合う。",
+      "prompt": "A proposed meeting time is convenient for your own schedule.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "881648240f1772aadb8c74cde0316e6cbfb392d52d673dcb5666d38b08650558",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0853": {
+    "context": {
+      "ja": "濃い色",
+      "en": "dark color",
+      "usage": "暗い・濃い色。",
+      "prompt": "You choose a shade close to black rather than pastel.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "b2551d1aa85b7b04391f107fb48ab3a16dc0faa79d2f8b17286c2143b964bb50",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0854": {
+    "context": {
+      "ja": "薄い色",
+      "en": "light color",
+      "usage": "明るい・薄い色。",
+      "prompt": "Between navy and sky blue, you choose the brighter shade.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "a474ff790d312a1038688629bc9ae188b3a2ec8442b75901b8397364395342a9",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0855": {
+    "context": {
+      "ja": "淡い色",
+      "en": "pale color",
+      "usage": "彩度の低い淡い色。",
+      "prompt": "You choose a very faint, soft shade rather than a vivid one.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "79b5bede86ae96a33e0e848f19ac577ceae231bdc495b1ee3d23aaa825fe31ef",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0856": {
+    "context": {
+      "ja": "過ごしやすい天気だ",
+      "en": "It's nice out today.",
+      "usage": "気候全体が快適。",
+      "prompt": "You enjoy being outside because the conditions are comfortable.",
+      "form": "Sentence",
+      "register": "daily"
+    },
+    "imageSha256": "97787d05beeff0669ed9d7739758a415f9f74c7fddc4c90a54cd0308abeb286e",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0857": {
+    "context": {
+      "ja": "穏やかな気候だ",
+      "en": "The weather is mild.",
+      "usage": "暑すぎず寒すぎない。",
+      "prompt": "The temperature is neither very hot nor very cold.",
+      "form": "Sentence",
+      "register": "daily"
+    },
+    "imageSha256": "ed53be4e5a73a54e55300720ce754b788889375476b24f200d99833e8875e608",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0858": {
+    "context": {
+      "ja": "心地よい気候",
+      "en": "pleasant weather",
+      "usage": "環境として気持ちのよい天気。",
+      "prompt": "You describe outdoor conditions that feel comfortable and enjoyable.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "26f2be120b1e5a4157c24fc1e1d059869478adb37a16cf78494fe535fda43a41",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0859": {
+    "context": {
+      "ja": "涼しくなってくる",
+      "en": "cool down",
+      "usage": "暑さが和らぐ。",
+      "prompt": "The evening air gradually becomes less hot.",
+      "form": "Phrasal verb",
+      "register": "daily"
+    },
+    "imageSha256": "344b08d7f6b114a37402da9c3b3a1b51fb7822ef0a87e5e20a956115f8c63658",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0911": {
+    "context": {
+      "ja": "途中でやめる",
+      "en": "stop halfway through",
+      "usage": "作業・視聴などを中途で止める。",
+      "prompt": "You discontinue an activity at its midpoint without necessarily feeling defeated.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "f701e09fbc08724890f778a7857f71030c1fbd19b844b527c7ca03415caca608",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0912": {
+    "context": {
+      "ja": "途中で辞める・中退する",
+      "en": "quit halfway through",
+      "usage": "仕事・課程などを中途で辞める。",
+      "prompt": "You permanently leave a course or project before completing it.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "ffb567b9a2026abc018c409b2127dc5ffa0fde578b78c7f157d5d7f45f46767a",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0961": {
+    "context": {
+      "ja": "もっと簡単にできる余地がある",
+      "en": "could stand to be simpler",
+      "usage": "改善の余地がある、と控えめに述べる。",
+      "prompt": "The explanation works, but you think it needs less complexity.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "470787036f6ea95788eea480379d238adb7da7e2724f450b7206ce7754ac62a0",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0992": {
+    "context": {
+      "ja": "確か〜だったはず",
+      "en": "If I remember correctly, ...",
+      "usage": "自分の記憶をたどりながら控えめに述べる。",
+      "prompt": "You qualify a statement because your recollection might be imperfect.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "75b5abe8871633fbdbe968143f8801a935d79862d312349a6f2caf42f7c1a6f8",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_0999": {
+    "context": {
+      "ja": "一方では〜という気持ちもある",
+      "en": "Part of me feels ...",
+      "usage": "自分の中に相反する気持ちが共存するときに使う。",
+      "prompt": "You admit having one feeling despite another conflicting feeling.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "01a05c3f01b59a8e272164a8fb1f27a96e5ae25c4cf4f5948001fe65004ae1ae",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1000": {
+    "context": {
+      "ja": "〜したい気持ちもある",
+      "en": "Part of me wants to ...",
+      "usage": "複数の気持ちのうち一つを取り出して言う。",
+      "prompt": "You admit wanting something despite also having competing wishes.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "3c6cb81189d9c971b4d2c231cbdc0e095d9f7ea9cb9864564933052764e7847b",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1006": {
+    "context": {
+      "ja": "というのもね",
+      "en": "The thing is, ...",
+      "usage": "理由や本題に入る前に状況を説明する。",
+      "prompt": "You introduce the real reason behind a slightly complicated situation.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "ce59f385b97c4573bff9d2d32218008976c6fc0304d6a1d11c580349cde135a7",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1012": {
+    "context": {
+      "ja": "そこまでした後では〜ない",
+      "en": "not after ...",
+      "usage": "それまでの投資や経緯を理由に否定を補強する。",
+      "prompt": "After everything already done, you strongly reject a proposed next step.",
+      "form": "Prepositional phrase",
+      "register": "daily"
+    },
+    "imageSha256": "7f7150659fddf0af36455180006600b54a77755e52eb7c6a318a694a908421e1",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1026": {
+    "context": {
+      "ja": "それで都合がよければ",
+      "en": "if that works for you",
+      "usage": "提案した日時や段取りが相手に合うか確かめる。",
+      "prompt": "You propose a time while allowing the other person to decline.",
+      "form": "Conditional clause",
+      "register": "daily"
+    },
+    "imageSha256": "ff66f8d6f585fe64b637acdfbe342b37ad73bb0191a18971fad5b90e53b411e7",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1027": {
+    "context": {
+      "ja": "話しても差し支えなければ",
+      "en": "if you're comfortable talking about it",
+      "usage": "個人的な話題について話す意思や心理的な負担を気遣う。",
+      "prompt": "You invite someone to share a sensitive matter without pressuring them.",
+      "form": "Conditional clause",
+      "register": "daily"
+    },
+    "imageSha256": "cc8c5f0395f090761bdf42c9472022a076f8450a5dd9a3fbb073385e0edc4275",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1033": {
+    "context": {
+      "ja": "確定したことと変わりうること",
+      "en": "what we know for sure and what could still change",
+      "usage": "確実な情報と将来変化し得る事柄を分ける。",
+      "prompt": "You separate established facts from details that remain uncertain.",
+      "form": "Noun clauses",
+      "register": "formal"
+    },
+    "imageSha256": "bf61c881e46d9f8263d8c05908a4f74a547563b699222c36b92ebdf23a2785fa",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1065": {
+    "context": {
+      "ja": "〜する代わりに私は…した",
+      "en": "Instead of ..., I ...",
+      "usage": "一つの行動をやめて別の行動を選ぶ。",
+      "prompt": "You describe choosing one action in place of another.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "d7302a4479165f9c8c51729a7dea928cfaaadf31712f9f347040475289fddd0d",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1078": {
+    "context": {
+      "ja": "自分が〜している姿を想像できなかった",
+      "en": "I couldn't picture myself + 動詞ing",
+      "usage": "過去の自分には将来の姿を思い描けなかった、と語る。",
+      "prompt": "You once found it difficult to imagine yourself in a particular role.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "179103d62fbc72a9c96bf1210b121cd0e835a3617969ed6dfe17a71ec24e68eb",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1079": {
+    "context": {
+      "ja": "以前は〜に苦労していた",
+      "en": "I used to struggle with + 名詞／動詞ing",
+      "usage": "以前の苦労と今との変化を語る。",
+      "prompt": "You explain a difficulty that affected you regularly in the past.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "31207798499d8619f606d13680070e234ff29bfcabd7d6b07a02823c1791ffd4",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1080": {
+    "context": {
+      "ja": "〜できることで〜と感じる",
+      "en": "Being able to ... makes me feel ...",
+      "usage": "身についた能力が自分に与える気持ちを述べる。",
+      "prompt": "You connect having an ability with the emotion it creates.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "680ca1ff8ff70eea6c3053e8fd6f34d689034cbcb921a08adfde195656d84e31",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1081": {
+    "context": {
+      "ja": "〜を減らすことで、その分…できる",
+      "en": "A can reduce B, allowing us to ...",
+      "usage": "最初の効果から生じる時間や余裕の使い道をつなぐ。",
+      "prompt": "One improvement removes a burden and creates room for another activity.",
+      "form": "Sentence pattern",
+      "register": "formal"
+    },
+    "imageSha256": "1f1a6525b8bafa42882322dff18f2a9f3db3cd2edac359ae2710d5c96321d0dc",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1082": {
+    "context": {
+      "ja": "〜に欠かせない一部になりつつある",
+      "en": "... is becoming an integral part of ...",
+      "usage": "働き方や生活に深く組み込まれていく変化を表す。",
+      "prompt": "An activity is growing into something essential within your daily routine.",
+      "form": "Sentence pattern",
+      "register": "formal"
+    },
+    "imageSha256": "8647935167a019f52eb9047e588a2ac61a88866fb7f45867587bca14a45122df",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1084": {
+    "context": {
+      "ja": "〜するだけでよい",
+      "en": "All I have to do is + 動詞の原形",
+      "usage": "必要な行動がシンプルだと伝える。",
+      "prompt": "The cashier is ready, and the only thing left is to tap your card.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "db973db9f6f580fbbf57d1df8b192dbbdf9bdf415dfbeb00fca620aa328a555c",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1097": {
+    "context": {
+      "ja": "良いことだが課題も伴う",
+      "en": "... is a good thing, but it also comes with challenges.",
+      "usage": "利点を認めながら問題点へ話を進める。",
+      "prompt": "You describe a positive change while acknowledging the difficulties accompanying it.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "4b658e590831a6d3edcb9f95a601c2378c3fb0c4db78529d7d22650c4131b1cb",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1109": {
+    "context": {
+      "ja": "医学部の6年生だった",
+      "en": "were in our sixth year of medical school",
+      "usage": "学校の在学年次を述べる。",
+      "prompt": "You recall being in year six of your training to become a doctor.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "c78e0c5c2bf63bb8c9612730514ed6ce1611973e4c185307988d213c38229cac",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1117": {
+    "context": {
+      "ja": "どれほど〜かには驚く",
+      "en": "It's surprising how + 形容詞／副詞 + 主語 + 動詞",
+      "usage": "程度への驚きを述べる。",
+      "prompt": "An unexpectedly strong quality leaves you astonished.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "d43c784450ec98a38ce4295c0ca9440daf1efbcc656feae2b0f9534148d5b1e6",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1134": {
+    "context": {
+      "ja": "〜しなかったの？",
+      "en": "Didn't you + 動詞の原形 ...?",
+      "usage": "そうしたと思っていた、または確認したいときの否定疑問。",
+      "prompt": "You ask in surprise whether someone failed to perform an expected action.",
+      "form": "Question pattern",
+      "register": "daily"
+    },
+    "imageSha256": "5926928f26a75c8bc127067a436898d3479a9db35cb3827b4c73d0179ea841c8",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1143": {
+    "context": {
+      "ja": "普通なら〜だが、彼は…",
+      "en": "Most people would ..., but he ...",
+      "usage": "一般的に予想される行動と、その人の行動を対比する。",
+      "prompt": "You contrast a person's unusual choice with the more typical reaction.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "ccc3b568138f005016063cd8aba8e7d8a7db7315f4deb3d37d0d8df9c9e63f08",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1156": {
+    "context": {
+      "ja": "ほかに何を考慮すべき？",
+      "en": "What else should we consider?",
+      "usage": "議論で別の要因や視点を引き出す。",
+      "prompt": "You ask what other factors matter before choosing a picnic site.",
+      "form": "Sentence",
+      "register": "daily"
+    },
+    "imageSha256": "6fa8d2bd0184e59d78dab613cb0a71fa8503c6843c12f5d1485960c8297aa9fc",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1213": {
+    "context": {
+      "ja": "あなたがそうしたいなら",
+      "en": "If that's the way you want it.",
+      "usage": "相手の希望に従うが、自分には留保があるときに使う。",
+      "prompt": "You reluctantly accept another person's preferred arrangement.",
+      "form": "Conditional clause",
+      "register": "daily"
+    },
+    "imageSha256": "b63a19b373a0cecf6a54b4e18f769944dfdd8a0ab8be2abee2d3b14c54a080be",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1219": {
+    "context": {
+      "ja": "難しいのは〜することです",
+      "en": "The challenge is to ...",
+      "usage": "達成したいが難しい点を先に明確にする。",
+      "prompt": "You identify the difficult part of accomplishing a goal.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "38a866dac57f152f68a174d050c214b931f4479c57cf3858670a329077b0e4b4",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1259": {
+    "context": {
+      "ja": "私のような人でも〜できる",
+      "en": "Even someone like me can ...",
+      "usage": "能力や経験から意外と思われる行動ができると述べる。",
+      "prompt": "You emphasize that a task is achievable despite your limited abilities.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "fe73630adce7144bebeb63ab2447fdef9ade7fcc6bd9ecf6c28d2f8a441c3df6",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1262": {
+    "context": {
+      "ja": "一つ選ぶなら〜です",
+      "en": "If I had to pick one, I'd say ...",
+      "usage": "複数の好みや評価から一つを控えめに選ぶ。",
+      "prompt": "You reluctantly choose a single favorite from several options.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "40cf97455708aab4d7f765be48f8c15d99d2a844d16515d5a4eaa04c7a5d2f65",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1292": {
+    "context": {
+      "ja": "元〜・以前の",
+      "en": "former + 名詞",
+      "usage": "以前の役職・関係・状態を表す。",
+      "prompt": "You describe someone who held a role but does not hold it anymore.",
+      "form": "Noun phrase pattern",
+      "register": "daily"
+    },
+    "imageSha256": "b8494fdc9518c223ea483e5e8267304ccf1f8057a8416df7f604079b284802fa",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1293": {
+    "context": {
+      "ja": "前の・以前の",
+      "en": "previous + 名詞",
+      "usage": "時間や順序で前のものを指す。",
+      "prompt": "You refer back to the meeting immediately before this one.",
+      "form": "Noun phrase pattern",
+      "register": "daily"
+    },
+    "imageSha256": "43a22972340676a2d4714bfc681899a30b8ca508d401cf057d69040423b08055",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1296": {
+    "context": {
+      "ja": "その後の・それに続く",
+      "en": "subsequent + 名詞",
+      "usage": "基準の出来事より後のものを指す。",
+      "prompt": "You describe an event that happens after the event already mentioned.",
+      "form": "Noun phrase pattern",
+      "register": "formal"
+    },
+    "imageSha256": "9e8a157a88a588a6161218ad5f5f899ae08f862aa84618f335873444afbb2994",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1314": {
+    "context": {
+      "ja": "Aの後にBが続く",
+      "en": "A is followed by B.",
+      "usage": "出来事や予定の順序を説明する。",
+      "prompt": "You explain the order of two events, starting with the earlier one.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "f112f60e6c767be4feee98b1752fe8cb852b867f96f555b618bec5c0d8166703",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1333": {
+    "context": {
+      "ja": "ストレスを感じているようだ",
+      "en": "seem stressed",
+      "usage": "見た様子から相手の状態を述べる。",
+      "prompt": "Your colleague looks tense as she works through a pile of paperwork.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "cc424cbe6f6465bd870c7ee2c20e544b252a480c919f777d9f870c4094332a97",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1339": {
+    "context": {
+      "ja": "ストレスが軽くなる",
+      "en": "feel less stressed",
+      "usage": "以前より負担やストレスが軽くなったと述べる。",
+      "prompt": "You feel the pressure ease when colleagues help with your paperwork.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "b140aada5e96619a0a56969250cc2104b6e95f098a71381d2c983088eff0186f",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1353": {
+    "context": {
+      "ja": "〜が気に障る",
+      "en": "... bothers me",
+      "usage": "気になって不快である。",
+      "prompt": "A repeated noise makes you uncomfortable and irritated.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "8a62d0c54b61b19feeb1d9b86dd3149046c994fa9962ba25da00b2d13f8b5673",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1354": {
+    "context": {
+      "ja": "〜が頭から離れない",
+      "en": "... is on my mind",
+      "usage": "気がかりが思考に残る。",
+      "prompt": "A particular concern repeatedly occupies your attention.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "d5ee409e60e073c04ef907440705242d103c6282a7fd6e348d45f7016db780e3",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1368": {
+    "context": {
+      "ja": "主な難点は〜です",
+      "en": "The main con is ...",
+      "usage": "案や製品の欠点を言う。",
+      "prompt": "You identify the principal disadvantage of a particular choice.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "dc95c7309d8f84ee97ac0f6baffa02ceeb64c9936efb6fdee3bd0624edddfc28",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1377": {
+    "context": {
+      "ja": "たぶん〜でしょう",
+      "en": "Chances are (that) ...",
+      "usage": "状況から可能性が高いと推測する。",
+      "prompt": "You introduce what you believe is the probable outcome.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "16dbf46963ea88e05a3e70fb8c86452a5510d5dc4477414eddab4e3c2f1c0933",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1418": {
+    "context": {
+      "ja": "それならなおよい",
+      "en": "all the better",
+      "usage": "追加の条件が満たされればさらに好都合。",
+      "prompt": "An additional advantage makes an already acceptable situation more favorable.",
+      "form": "Adjective phrase",
+      "register": "daily"
+    },
+    "imageSha256": "c5ec11a22929f087e38aaf999e6f2bf3143c239a542f8725607ff885e22dc5f8",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1434": {
+    "context": {
+      "ja": "私の見方では〜です",
+      "en": "My take is that ...",
+      "usage": "自分なりの判断を提示する。",
+      "prompt": "You introduce your own interpretation rather than presenting an objective fact.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "2de167ccbda19114df889d0cae3113709f8d1c315a6a460f4cc2b89f15915819",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1497": {
+    "context": {
+      "ja": "見た目ほど簡単ではない",
+      "en": "... isn't as easy as it looks.",
+      "usage": "外見と実際の難しさを比較。",
+      "prompt": "An activity proves more difficult than its appearance suggested.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "f37c2d02d98a951eb53eb3b4882d6d9bd3d9ea7facccd2f46871974e3f46c466",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1498": {
+    "context": {
+      "ja": "〜に負けて心を折られないで",
+      "en": "Don't let ... break you.",
+      "usage": "困難で挫折しないよう励ます強めの表現。",
+      "prompt": "You encourage a friend not to be emotionally defeated by hardship.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "5450452d6874776ff5a92ac83af3aa8bf59346daa970cf10e73902ff4ad90dad",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1504": {
+    "context": {
+      "ja": "〜だけの話にしないで",
+      "en": "Don't make it all about ...",
+      "usage": "一要素に固執しないよう促す。",
+      "prompt": "You ask someone not to reduce a complex issue to a single subject.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "05cce917c96f10dd313bf25aea61c092dfc2b208c6cca75bff079356d42e9310",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1512": {
+    "context": {
+      "ja": "ちょっと確認したくて",
+      "en": "Just wanted to check ...",
+      "usage": "メッセージで用件を軽く切り出す。",
+      "prompt": "You gently introduce a brief request for confirmation.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "442cf043cac5a353f7c3079a635c3563afc366f6b00ddad029c0a47e4a7a0f9a",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1514": {
+    "context": {
+      "ja": "〜しても変わらないだろう",
+      "en": "... wouldn't make a difference.",
+      "usage": "仮定的な行動の影響を見積もる。",
+      "prompt": "You think an alternative action would not change the outcome.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "6822b09836653452380d729c2747213244d19717a8d2b8a065fb377ebdf41cf6",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1518": {
+    "context": {
+      "ja": "なぜかいつも〜する",
+      "en": "For some reason, I always ...",
+      "usage": "理由の分からない癖。",
+      "prompt": "You describe a recurring personal habit whose cause you cannot explain.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "a2718364a85ddaa578fb9bec275ed0be0ce49860d555748af3a16da4cc62ef79",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1519": {
+    "context": {
+      "ja": "〜が亡くなった",
+      "en": "... passed away.",
+      "usage": "死をやわらかく伝える。",
+      "prompt": "You gently report that a person died.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "b9f0f9f0e877a428223fcf96c9bcdefcc279fd3c687c40eb275e19e1e2ce7687",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1541": {
+    "context": {
+      "ja": "私の見解は〜です",
+      "en": "My view is that ...",
+      "usage": "自分の立場を明示する。",
+      "prompt": "You introduce your considered interpretation of an issue.",
+      "form": "Sentence pattern",
+      "register": "formal"
+    },
+    "imageSha256": "afcaeee19c1089b9c8c033260886c9d0fa4a528ddead3d976d229ccd068e8c96",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1543": {
+    "context": {
+      "ja": "ほとんどのニュース記事は〜でない",
+      "en": "Most news stories aren't ...",
+      "usage": "記事の大半について述べる。",
+      "prompt": "You make a general observation about what the majority of media articles lack.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "299e956c8fc59f5c89fc61e775bc504dec5028ef36be718fc8006064dc49b260",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1547": {
+    "context": {
+      "ja": "利害の影響がより少ないかもしれない",
+      "en": "... might be less influenced by commercial interests.",
+      "usage": "比較対象を示し慎重に可能性を述べる。",
+      "prompt": "One source may face fewer pressures from businesses seeking profit.",
+      "form": "Sentence pattern",
+      "register": "formal"
+    },
+    "imageSha256": "1ec2f00865b305d0d6dc22f86cffe424e662b1fc94a287015c18181396c2df6f",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1559": {
+    "context": {
+      "ja": "〜するたびに…したものだ",
+      "en": "Whenever ..., we'd ...",
+      "usage": "繰り返した過去の習慣。",
+      "prompt": "You describe repeated behavior associated with recurring events in the past.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "0e23c5c04f0837847f3ea5d8028524f6a768bd2ecf9e66ac318679665c532b45",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1561": {
+    "context": {
+      "ja": "当時知っていたのは〜だけだった",
+      "en": "All I knew back then was that ...",
+      "usage": "当時の限られた知識を示す。",
+      "prompt": "You contrast your limited past knowledge with what you understand today.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "65d4640645bd0c6f493bfaad4043a3388602671076821acaa9dd3a7acf62422a",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1586": {
+    "context": {
+      "ja": "せっかくここまで来たのに",
+      "en": "after I came all this way",
+      "usage": "わざわざ来た距離・労力を強調する。",
+      "prompt": "You express frustration after making a long journey for an unsuccessful visit.",
+      "form": "Adverbial clause",
+      "register": "daily"
+    },
+    "imageSha256": "418585827aa97bd449c39056f16fe226c714aedf4ee63910253685b930dd1286",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1598": {
+    "context": {
+      "ja": "一サイズ大きい・小さい",
+      "en": "a size up / a size down",
+      "usage": "服・靴のサイズの一段階の違い。",
+      "prompt": "Your current clothing does not fit, so you request the next adjacent measurement.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "f7cc65a7f27226d53360f5b3ce2950a8d2bf5f613de5ddf40509b13aacfbbf5e",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1638": {
+    "context": {
+      "ja": "〜でもしようかな、みたいな",
+      "en": "Maybe I’ll ... or something.",
+      "usage": "まだ決めていない案を軽く述べる。",
+      "prompt": "You casually mention a possible plan without committing firmly.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "1247970ad05c0ac43371451c19489c21b004e3a286408003ae0bee2abd507d38",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1656": {
+    "context": {
+      "ja": "〜のふりをする",
+      "en": "pretend to ...",
+      "usage": "本当と違うことを装う・ごっこ遊びをする。",
+      "prompt": "A child acts like a train conductor while playing at home.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "409e2dcb52d186dbf089edac79f771f151631ba0c705cc928d6cdd06b8008985",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1693": {
+    "context": {
+      "ja": "勢いがつく",
+      "en": "gain momentum",
+      "usage": "活動や企画の進み方が加速する。",
+      "prompt": "A project begins progressing faster as more people become involved.",
+      "form": "Verb phrase",
+      "register": "formal"
+    },
+    "imageSha256": "3957edb2637909871a9ad6854532cd9559df7322a0f5e4b2c5831ee83124cf31",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1710": {
+    "context": {
+      "ja": "その場で答えられない",
+      "en": "on the spot",
+      "usage": "その場ですぐに対応すること。",
+      "prompt": "You are asked for an immediate response without preparation.",
+      "form": "Adverbial phrase",
+      "register": "daily"
+    },
+    "imageSha256": "a2f98afa92331f2757c827402c6d9a6d401fb3cbd5360f5c34e563209ab491e5",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1715": {
+    "context": {
+      "ja": "一時間三十ドルを請求する",
+      "en": "charge thirty dollars an hour",
+      "usage": "サービス提供側の時間料金を会話で伝える。",
+      "prompt": "A tutor quotes a $30 fee for each lesson lasting sixty minutes.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "5dd04a38e87e6622b89e00b0a055b73bcf3baa2cf95062d60066f99a5a2c1753",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1716": {
+    "context": {
+      "ja": "何を意味するか確認する",
+      "en": "Just to make sure I understand, do you mean ...?",
+      "usage": "理解を確認しながら聞き返す。",
+      "prompt": "You confirm your interpretation before responding to an ambiguous statement.",
+      "form": "Question pattern",
+      "register": "daily"
+    },
+    "imageSha256": "2b7cf060c52ce5739c39f64152ae3f2c7999217c694b718f3763ffeea92af368",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1720": {
+    "context": {
+      "ja": "気が利く",
+      "en": "thoughtful",
+      "usage": "親切で配慮がある。細かい点に気づくことを褒めるなら例文。",
+      "prompt": "Someone anticipates another person's needs and acts with considerate care.",
+      "form": "Adjective",
+      "register": "daily"
+    },
+    "imageSha256": "688074b6bc8d40b5bc98de2e8d41a9dd0d2f4c637cd0cd9bf4273dec17743466",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1722": {
+    "context": {
+      "ja": "口が軽い",
+      "en": "can’t keep a secret",
+      "usage": "秘密を守れない。例文は婉曲な忠告。",
+      "prompt": "Someone repeatedly reveals private information they were asked not to share.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "c81f2a38610c4d5c607e230860f55113b9f0e037c0923e026bcd63720986cf9d",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1730": {
+    "context": {
+      "ja": "熱しやすく冷めやすい",
+      "en": "lose interest quickly",
+      "usage": "興味がすぐ薄れる。例文は最初の熱意も示す。",
+      "prompt": "Your enthusiasm for a new hobby fades soon after beginning.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "97ea52309320da9839ae202b8f260f88e57c63d527276110deb93a70ae28d43a",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1737": {
+    "context": {
+      "ja": "考えすぎて動けない",
+      "en": "analysis paralysis",
+      "usage": "分析しすぎて行動できない。例文は日常的で率直。",
+      "prompt": "Thinking about every possibility prevents you from making any decision.",
+      "form": "Noun phrase",
+      "register": "daily"
+    },
+    "imageSha256": "4c28d7701bbd6ab4abb1b8c979d614f476b621834e6ed11a5a387287f9dd1d3f",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1748": {
+    "context": {
+      "ja": "詰めが甘い",
+      "en": "overlook the details",
+      "usage": "重要な細部を見落とす。例文は反省として自然。",
+      "prompt": "Someone misses small but important particulars when completing a task.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "55577bf2f783780301aa48e82001db758569a1998c54668a8638136d5f0b1b49",
+    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
+    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
   }
 }

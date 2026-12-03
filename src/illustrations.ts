@@ -7472,6 +7472,366 @@ export const illustrationSources: Record<string, { ja: string; en: string }> = {
   "expr_1599": {
     "ja": "おおよそ10歳年上・年下",
     "en": "a decade older / younger"
+  },
+  "expr_0077": {
+    "ja": "同等の",
+    "en": "equivalent"
+  },
+  "expr_0172": {
+    "ja": "風呂に入る",
+    "en": "take a bath"
+  },
+  "expr_0183": {
+    "ja": "略",
+    "en": "stand for"
+  },
+  "expr_0322": {
+    "ja": "偏っている",
+    "en": "be biased"
+  },
+  "expr_0570": {
+    "ja": "十分役目を果たす",
+    "en": "do the job"
+  },
+  "expr_0662": {
+    "ja": "ご面倒でなければ",
+    "en": "If it’s not too much trouble, ..."
+  },
+  "expr_0768": {
+    "ja": "少し意地悪だ",
+    "en": "That's a bit mean."
+  },
+  "expr_0773": {
+    "ja": "からかう",
+    "en": "tease someone"
+  },
+  "expr_0783": {
+    "ja": "食べ物に小さな粒が入っている",
+    "en": "little bits"
+  },
+  "expr_0796": {
+    "ja": "5段階に分けて考えると",
+    "en": "If we break it down into five stages, ..."
+  },
+  "expr_0797": {
+    "ja": "5段階のものとして捉えると",
+    "en": "If we think of it as five stages, ..."
+  },
+  "expr_0837": {
+    "ja": "虫が鳴く",
+    "en": "chirp"
+  },
+  "expr_0838": {
+    "ja": "髪が濃い・毛量が多い",
+    "en": "thick hair"
+  },
+  "expr_0839": {
+    "ja": "髪が薄い",
+    "en": "thin hair"
+  },
+  "expr_0840": {
+    "ja": "体毛が濃い",
+    "en": "a lot of body hair"
+  },
+  "expr_0842": {
+    "ja": "体に合う・サイズが合う",
+    "en": "fit"
+  },
+  "expr_0843": {
+    "ja": "服や髪型が似合う",
+    "en": "suit"
+  },
+  "expr_0844": {
+    "ja": "私にとって都合がよい",
+    "en": "work for me"
+  },
+  "expr_0853": {
+    "ja": "濃い色",
+    "en": "dark color"
+  },
+  "expr_0854": {
+    "ja": "薄い色",
+    "en": "light color"
+  },
+  "expr_0855": {
+    "ja": "淡い色",
+    "en": "pale color"
+  },
+  "expr_0856": {
+    "ja": "過ごしやすい天気だ",
+    "en": "It's nice out today."
+  },
+  "expr_0857": {
+    "ja": "穏やかな気候だ",
+    "en": "The weather is mild."
+  },
+  "expr_0858": {
+    "ja": "心地よい気候",
+    "en": "pleasant weather"
+  },
+  "expr_0859": {
+    "ja": "涼しくなってくる",
+    "en": "cool down"
+  },
+  "expr_0911": {
+    "ja": "途中でやめる",
+    "en": "stop halfway through"
+  },
+  "expr_0912": {
+    "ja": "途中で辞める・中退する",
+    "en": "quit halfway through"
+  },
+  "expr_0961": {
+    "ja": "もっと簡単にできる余地がある",
+    "en": "could stand to be simpler"
+  },
+  "expr_0992": {
+    "ja": "確か〜だったはず",
+    "en": "If I remember correctly, ..."
+  },
+  "expr_0999": {
+    "ja": "一方では〜という気持ちもある",
+    "en": "Part of me feels ..."
+  },
+  "expr_1000": {
+    "ja": "〜したい気持ちもある",
+    "en": "Part of me wants to ..."
+  },
+  "expr_1006": {
+    "ja": "というのもね",
+    "en": "The thing is, ..."
+  },
+  "expr_1012": {
+    "ja": "そこまでした後では〜ない",
+    "en": "not after ..."
+  },
+  "expr_1026": {
+    "ja": "それで都合がよければ",
+    "en": "if that works for you"
+  },
+  "expr_1027": {
+    "ja": "話しても差し支えなければ",
+    "en": "if you're comfortable talking about it"
+  },
+  "expr_1033": {
+    "ja": "確定したことと変わりうること",
+    "en": "what we know for sure and what could still change"
+  },
+  "expr_1065": {
+    "ja": "〜する代わりに私は…した",
+    "en": "Instead of ..., I ..."
+  },
+  "expr_1078": {
+    "ja": "自分が〜している姿を想像できなかった",
+    "en": "I couldn't picture myself + 動詞ing"
+  },
+  "expr_1079": {
+    "ja": "以前は〜に苦労していた",
+    "en": "I used to struggle with + 名詞／動詞ing"
+  },
+  "expr_1080": {
+    "ja": "〜できることで〜と感じる",
+    "en": "Being able to ... makes me feel ..."
+  },
+  "expr_1081": {
+    "ja": "〜を減らすことで、その分…できる",
+    "en": "A can reduce B, allowing us to ..."
+  },
+  "expr_1082": {
+    "ja": "〜に欠かせない一部になりつつある",
+    "en": "... is becoming an integral part of ..."
+  },
+  "expr_1084": {
+    "ja": "〜するだけでよい",
+    "en": "All I have to do is + 動詞の原形"
+  },
+  "expr_1097": {
+    "ja": "良いことだが課題も伴う",
+    "en": "... is a good thing, but it also comes with challenges."
+  },
+  "expr_1109": {
+    "ja": "医学部の6年生だった",
+    "en": "were in our sixth year of medical school"
+  },
+  "expr_1117": {
+    "ja": "どれほど〜かには驚く",
+    "en": "It's surprising how + 形容詞／副詞 + 主語 + 動詞"
+  },
+  "expr_1134": {
+    "ja": "〜しなかったの？",
+    "en": "Didn't you + 動詞の原形 ...?"
+  },
+  "expr_1143": {
+    "ja": "普通なら〜だが、彼は…",
+    "en": "Most people would ..., but he ..."
+  },
+  "expr_1156": {
+    "ja": "ほかに何を考慮すべき？",
+    "en": "What else should we consider?"
+  },
+  "expr_1213": {
+    "ja": "あなたがそうしたいなら",
+    "en": "If that's the way you want it."
+  },
+  "expr_1219": {
+    "ja": "難しいのは〜することです",
+    "en": "The challenge is to ..."
+  },
+  "expr_1259": {
+    "ja": "私のような人でも〜できる",
+    "en": "Even someone like me can ..."
+  },
+  "expr_1262": {
+    "ja": "一つ選ぶなら〜です",
+    "en": "If I had to pick one, I'd say ..."
+  },
+  "expr_1292": {
+    "ja": "元〜・以前の",
+    "en": "former + 名詞"
+  },
+  "expr_1293": {
+    "ja": "前の・以前の",
+    "en": "previous + 名詞"
+  },
+  "expr_1296": {
+    "ja": "その後の・それに続く",
+    "en": "subsequent + 名詞"
+  },
+  "expr_1314": {
+    "ja": "Aの後にBが続く",
+    "en": "A is followed by B."
+  },
+  "expr_1333": {
+    "ja": "ストレスを感じているようだ",
+    "en": "seem stressed"
+  },
+  "expr_1339": {
+    "ja": "ストレスが軽くなる",
+    "en": "feel less stressed"
+  },
+  "expr_1353": {
+    "ja": "〜が気に障る",
+    "en": "... bothers me"
+  },
+  "expr_1354": {
+    "ja": "〜が頭から離れない",
+    "en": "... is on my mind"
+  },
+  "expr_1368": {
+    "ja": "主な難点は〜です",
+    "en": "The main con is ..."
+  },
+  "expr_1377": {
+    "ja": "たぶん〜でしょう",
+    "en": "Chances are (that) ..."
+  },
+  "expr_1418": {
+    "ja": "それならなおよい",
+    "en": "all the better"
+  },
+  "expr_1434": {
+    "ja": "私の見方では〜です",
+    "en": "My take is that ..."
+  },
+  "expr_1497": {
+    "ja": "見た目ほど簡単ではない",
+    "en": "... isn't as easy as it looks."
+  },
+  "expr_1498": {
+    "ja": "〜に負けて心を折られないで",
+    "en": "Don't let ... break you."
+  },
+  "expr_1504": {
+    "ja": "〜だけの話にしないで",
+    "en": "Don't make it all about ..."
+  },
+  "expr_1512": {
+    "ja": "ちょっと確認したくて",
+    "en": "Just wanted to check ..."
+  },
+  "expr_1514": {
+    "ja": "〜しても変わらないだろう",
+    "en": "... wouldn't make a difference."
+  },
+  "expr_1518": {
+    "ja": "なぜかいつも〜する",
+    "en": "For some reason, I always ..."
+  },
+  "expr_1519": {
+    "ja": "〜が亡くなった",
+    "en": "... passed away."
+  },
+  "expr_1541": {
+    "ja": "私の見解は〜です",
+    "en": "My view is that ..."
+  },
+  "expr_1543": {
+    "ja": "ほとんどのニュース記事は〜でない",
+    "en": "Most news stories aren't ..."
+  },
+  "expr_1547": {
+    "ja": "利害の影響がより少ないかもしれない",
+    "en": "... might be less influenced by commercial interests."
+  },
+  "expr_1559": {
+    "ja": "〜するたびに…したものだ",
+    "en": "Whenever ..., we'd ..."
+  },
+  "expr_1561": {
+    "ja": "当時知っていたのは〜だけだった",
+    "en": "All I knew back then was that ..."
+  },
+  "expr_1586": {
+    "ja": "せっかくここまで来たのに",
+    "en": "after I came all this way"
+  },
+  "expr_1598": {
+    "ja": "一サイズ大きい・小さい",
+    "en": "a size up / a size down"
+  },
+  "expr_1638": {
+    "ja": "〜でもしようかな、みたいな",
+    "en": "Maybe I’ll ... or something."
+  },
+  "expr_1656": {
+    "ja": "〜のふりをする",
+    "en": "pretend to ..."
+  },
+  "expr_1693": {
+    "ja": "勢いがつく",
+    "en": "gain momentum"
+  },
+  "expr_1710": {
+    "ja": "その場で答えられない",
+    "en": "on the spot"
+  },
+  "expr_1715": {
+    "ja": "一時間三十ドルを請求する",
+    "en": "charge thirty dollars an hour"
+  },
+  "expr_1716": {
+    "ja": "何を意味するか確認する",
+    "en": "Just to make sure I understand, do you mean ...?"
+  },
+  "expr_1720": {
+    "ja": "気が利く",
+    "en": "thoughtful"
+  },
+  "expr_1722": {
+    "ja": "口が軽い",
+    "en": "can’t keep a secret"
+  },
+  "expr_1730": {
+    "ja": "熱しやすく冷めやすい",
+    "en": "lose interest quickly"
+  },
+  "expr_1737": {
+    "ja": "考えすぎて動けない",
+    "en": "analysis paralysis"
+  },
+  "expr_1748": {
+    "ja": "詰めが甘い",
+    "en": "overlook the details"
   }
 }
 
