@@ -491,8 +491,8 @@
     "ja": "〜するようにしている",
     "en": "make it a point to ...",
     "usage": "意識して必ず〜する。",
-    "prompt": "You deliberately set aside time each day to review your notes.",
-    "form": "Verb phrase",
+    "prompt": "You always set aside time to give helpful feedback, even when busy.",
+    "form": "Verb pattern",
     "register": "daily"
   },
   "expr_0063": {
@@ -739,8 +739,8 @@
     "ja": "傾向がある",
     "en": "tend to",
     "usage": "実際によくそうなる。中立。",
-    "prompt": "You usually write in your journal while having breakfast.",
-    "form": "Verb phrase",
+    "prompt": "You often write over breakfast, though some mornings you skip it.",
+    "form": "Verb pattern",
     "register": "daily"
   },
   "expr_0094": {
@@ -1451,7 +1451,7 @@
     "ja": "比較",
     "en": "as ... as",
     "usage": "同じくらい〜。",
-    "prompt": "The two bowls have the same size. You want to express equality.",
+    "prompt": "You compare two bowls and say neither is bigger than the other.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -2547,7 +2547,7 @@
     "ja": "〜なんて想像できない",
     "en": "I can't imagine ...",
     "usage": "驚き・あり得なさを表す。",
-    "prompt": "You find it hard to picture living in a bare, empty room.",
+    "prompt": "Your home feels so right that living elsewhere seems unthinkable.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -2723,7 +2723,7 @@
     "ja": "使い果たす・なくなる",
     "en": "run out of",
     "usage": "牛乳・時間・お金などの残りがなくなるとき。",
-    "prompt": "You discover there is no milk left for breakfast.",
+    "prompt": "You open the fridge for breakfast and find an empty milk carton.",
     "form": "Phrasal verb",
     "register": "daily"
   },
@@ -3715,8 +3715,8 @@
     "ja": "〜し続ける",
     "en": "keep doing",
     "usage": "日常会話で最も基本的な「同じ行動を続ける／繰り返す」。",
-    "prompt": "You continue the same activity rather than stopping.",
-    "form": "Verb phrase",
+    "prompt": "The clay takes time to shape. You carry on working it.",
+    "form": "Verb pattern",
     "register": "daily"
   },
   "expr_0466": {
@@ -4203,8 +4203,8 @@
     "ja": "結局〜することになる",
     "en": "end up + -ing",
     "usage": "意図せず最終的にその結果になる。",
-    "prompt": "Despite your original plan, you finally do something quite different.",
-    "form": "Verb phrase",
+    "prompt": "You planned to leave, but you stayed another night after all.",
+    "form": "Verb pattern",
     "register": "daily"
   },
   "expr_0527": {
@@ -4363,7 +4363,7 @@
     "ja": "〜に注意を向ける",
     "en": "pay attention to",
     "usage": "意識して注意を向ける。",
-    "prompt": "You deliberately notice what someone is saying instead of being distracted.",
+    "prompt": "Put your phone aside and listen carefully to what he's telling you.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -4507,7 +4507,7 @@
     "ja": "実用的な",
     "en": "practical",
     "usage": "現場で実際に役立つ。",
-    "prompt": "You prefer advice that can actually be applied in everyday situations.",
+    "prompt": "A friend shows you a repair method you can actually use.",
     "form": "Adjective",
     "register": "daily"
   },
@@ -5339,7 +5339,7 @@
     "ja": "全く〜ない",
     "en": "not ... at all",
     "usage": "素直に強い否定をする。",
-    "prompt": "You emphasize the total absence of a particular quality.",
+    "prompt": "Someone assumes you're good at repairs. You make clear you aren't.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -5867,8 +5867,8 @@
     "ja": "要するに",
     "en": "basically, ...",
     "usage": "細部を省いて結論を述べる。",
-    "prompt": "You introduce a simplified version of a longer explanation.",
-    "form": "Adverb",
+    "prompt": "You skip the design details and give your friend the main idea.",
+    "form": "Discourse marker",
     "register": "daily"
   },
   "expr_0735": {
@@ -6531,7 +6531,7 @@
     "ja": "〜することが大切だ",
     "en": "It's important to ...",
     "usage": "一般的な重要性を伝える。",
-    "prompt": "You state that a particular action matters in general.",
+    "prompt": "Everyone has been sitting for hours. You remind them to take breaks.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -7131,8 +7131,8 @@
     "ja": "実際、それどころか",
     "en": "in fact",
     "usage": "前の内容をより確かな事実で補強。",
-    "prompt": "You add true information that strengthens your previous statement.",
-    "form": "Adverbial phrase",
+    "prompt": "Your bag feels heavy. It's so full you can barely close it.",
+    "form": "Discourse marker",
     "register": "daily"
   },
   "expr_0893": {
@@ -7147,8 +7147,8 @@
     "ja": "正直に言うと",
     "en": "to be honest",
     "usage": "少し言いにくい本音を述べる前置き。",
-    "prompt": "You introduce your sincere opinion even though it might be awkward.",
-    "form": "Adverbial phrase",
+    "prompt": "Your friend enjoyed the show. You feel awkward admitting you didn't.",
+    "form": "Discourse marker",
     "register": "daily"
   },
   "expr_0895": {
@@ -7163,7 +7163,7 @@
     "ja": "ある意味では",
     "en": "in a way",
     "usage": "特定の観点で見ればそう評価できる。",
-    "prompt": "You partly accept a description when viewed from one particular perspective.",
+    "prompt": "The rain ruins your picnic but makes the garden more beautiful.",
     "form": "Adverbial phrase",
     "register": "daily"
   },
@@ -7195,8 +7195,8 @@
     "ja": "〜について言えば",
     "en": "when it comes to ...",
     "usage": "話題をある領域へ移す。",
-    "prompt": "You introduce the specific subject about which your next judgment applies.",
-    "form": "Sentence pattern",
+    "prompt": "Reading and listening feel easy. You want to discuss your speaking skills.",
+    "form": "Sentence opener",
     "register": "daily"
   },
   "expr_0901": {
@@ -7483,7 +7483,7 @@
     "ja": "〜を思いつく・思い浮かべる",
     "en": "think of",
     "usage": "頭に浮かぶ、思いつく。また評価を尋ねる型にも使う。",
-    "prompt": "An answer suddenly comes into your thoughts.",
+    "prompt": "You're stuck on a puzzle when a possible solution comes to mind.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -7587,7 +7587,7 @@
     "ja": "比較的",
     "en": "relatively",
     "usage": "比較の基準に照らして、ある程度その性質がある。",
-    "prompt": "You describe something by comparing it with a relevant alternative.",
+    "prompt": "The café feels quiet compared with the busy street outside.",
     "form": "Adverb",
     "register": "daily"
   },
@@ -7611,7 +7611,7 @@
     "ja": "ほとんど〜ない",
     "en": "hardly",
     "usage": "それ自体に否定的な意味があり、「ほとんど〜ない」。",
-    "prompt": "There is so little food left that it is nearly gone.",
+    "prompt": "You tip the food container and see only a few crumbs.",
     "form": "Adverb",
     "register": "daily"
   },
@@ -7659,7 +7659,7 @@
     "ja": "非常に・高く",
     "en": "highly",
     "usage": "評価・可能性・抽象的な程度を強める。",
-    "prompt": "You intensify a positive assessment in a professional description.",
+    "prompt": "At a meeting, you give a proposal a very strong recommendation.",
     "form": "Adverb",
     "register": "formal"
   },
@@ -8195,8 +8195,8 @@
     "ja": "驚くことに〜",
     "en": "Surprisingly, ...",
     "usage": "話者が結果を予想外と評価して文全体にかける。",
-    "prompt": "The result differs unexpectedly from what most people anticipated.",
-    "form": "Adverb",
+    "prompt": "You expected her to stay quiet, but she speaks up.",
+    "form": "Sentence opener",
     "register": "daily"
   },
   "expr_1026": {
@@ -8475,7 +8475,7 @@
     "ja": "以前は〜していたが今は違う",
     "en": "I used to ..., but now ...",
     "usage": "過去の習慣と今の違いを示す。",
-    "prompt": "You contrast your former routine with your different current routine.",
+    "prompt": "Before, you studied alone. These days, you practice with other people.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -8563,8 +8563,8 @@
     "ja": "〜に時間をかけすぎる",
     "en": "spend too much time doing ...",
     "usage": "時間の配分が過剰であるという評価。",
-    "prompt": "An activity occupies an excessive amount of your available day.",
-    "form": "Verb phrase",
+    "prompt": "You've been preparing all day and left yourself little time to practice.",
+    "form": "Verb pattern",
     "register": "daily"
   },
   "expr_1072": {
@@ -8731,7 +8731,7 @@
     "ja": "実際には〜だが、それでも…",
     "en": "even though + 文",
     "usage": "実際の事実を認めたうえで予想と異なる行動や結果を述べる。",
-    "prompt": "A true difficulty exists, but you proceed despite it.",
+    "prompt": "The line is longer, but you choose it anyway.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -8851,7 +8851,7 @@
     "ja": "〜の観点では",
     "en": "in terms of + 評価の軸",
     "usage": "評価基準を先に示してから意見を述べる。",
-    "prompt": "You evaluate a plan using one specific criterion.",
+    "prompt": "Looking only at cost, you compare three possible house designs.",
     "form": "Prepositional phrase",
     "register": "formal"
   },
@@ -9083,7 +9083,7 @@
     "ja": "私なら〜と思う",
     "en": "I'd say ...",
     "usage": "断定を和らげて自分の見立てを述べる。",
-    "prompt": "You introduce an opinion as your personal, tentative assessment.",
+    "prompt": "You look at the crowd and give a rough estimate.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -9323,7 +9323,7 @@
     "ja": "かなり・けっこう",
     "en": "quite a bit",
     "usage": "量や変化が比較的大きい。",
-    "prompt": "You describe a substantial amount without giving an exact figure.",
+    "prompt": "Your pottery has improved noticeably after several attempts.",
     "form": "Adverbial phrase",
     "register": "daily"
   },
@@ -10963,7 +10963,7 @@
     "ja": "何と言えばいいか分からないのですが",
     "en": "I don't know how to put it, but ...",
     "usage": "言葉を探しながら話し始める。",
-    "prompt": "You introduce a difficult thought despite uncertainty about the right wording.",
+    "prompt": "A friend asks how you feel. The words are difficult to find.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -11139,7 +11139,7 @@
     "ja": "〜というわけではなく、ただ…です",
     "en": "It's not that ... It's just that ...",
     "usage": "相手の想定する理由を否定し本当の理由を述べる。",
-    "prompt": "You reject one explanation and replace it with the actual reason.",
+    "prompt": "A friend thinks you're unwilling to help. Your schedule is full.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -11163,7 +11163,7 @@
     "ja": "今は〜なので",
     "en": "Now that ..., ...",
     "usage": "以前と変わった現在の状況を理由にする。",
-    "prompt": "A newly true situation gives you a reason to do something.",
+    "prompt": "The rain has stopped, so you can finally go outside.",
     "form": "Conjunction",
     "register": "daily"
   },
@@ -11499,7 +11499,7 @@
     "ja": "何よりも",
     "en": "most of all",
     "usage": "挙げた複数の理由や感情の中で最も。",
-    "prompt": "Among many reasons, you emphasize the most important one.",
+    "prompt": "Several memories make you smile. Seeing a loved one again feels especially meaningful.",
     "form": "Adverbial phrase",
     "register": "daily"
   },
@@ -11955,7 +11955,7 @@
     "ja": "〜するより…したい",
     "en": "I'd rather ... than ...",
     "usage": "二つの選択肢から好むほうを選ぶ。比較対象は省略可。",
-    "prompt": "You express a preference between two possible actions.",
+    "prompt": "Given the choice, you'd practice speaking with a friend over studying alone.",
     "form": "Sentence pattern",
     "register": "daily"
   },
@@ -14299,7 +14299,7 @@
     "ja": "〜なので・〜という事情があるので",
     "en": "since ... (reason)",
     "usage": "今ある事情を背景の理由として、選択や判断を説明する。",
-    "prompt": "Having free time provides the background reason for your decision.",
+    "prompt": "You have some free time, so you decide to practice English.",
     "form": "Conjunction",
     "register": "daily"
   },
@@ -15171,7 +15171,7 @@
     "ja": "大きな変化につながる・大きな効果がある",
     "en": "make a big difference",
     "usage": "新しい練習法や誰かの助けで、物事が大きく変わったと話す。",
-    "prompt": "A new practice method substantially improves your confidence and performance.",
+    "prompt": "A new way to practice leaves you much more confident when presenting.",
     "form": "Verb phrase",
     "register": "daily"
   },
@@ -15203,7 +15203,7 @@
     "ja": "〜するのを避ける",
     "en": "avoid doing something",
     "usage": "好ましくない行動をしないよう、意識して別の行動を選ぶときに使う。",
-    "prompt": "You deliberately choose another approach rather than perform an unhelpful action.",
+    "prompt": "You switch to reading directly so you won't translate each sentence.",
     "form": "Verb pattern",
     "register": "daily"
   },
@@ -15555,7 +15555,7 @@
     "ja": "例えば〜",
     "en": "For instance, ...",
     "usage": "一般論を述べた後、説明を支える具体例を挙げる。",
-    "prompt": "You support a general statement by introducing a specific case.",
+    "prompt": "AI can help in healthcare. You illustrate this with one specific task.",
     "form": "Discourse marker",
     "register": "daily"
   },

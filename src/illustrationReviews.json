@@ -1187,12 +1187,12 @@
       "ja": "〜するようにしている",
       "en": "make it a point to ...",
       "usage": "意識して必ず〜する。",
-      "prompt": "You deliberately set aside time each day to review your notes.",
-      "form": "Verb phrase",
+      "prompt": "You always set aside time to give helpful feedback, even when busy.",
+      "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "6264449e0d56446f8dda0dde98e4d83985e0b6f7288f6fea10605bceb56e36e0",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
     "method": "visual_context_audit"
   },
   "expr_0063": {
@@ -1577,12 +1577,12 @@
       "ja": "傾向がある",
       "en": "tend to",
       "usage": "実際によくそうなる。中立。",
-      "prompt": "You usually write in your journal while having breakfast.",
-      "form": "Verb phrase",
+      "prompt": "You often write over breakfast, though some mornings you skip it.",
+      "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "09d0c90c070d25b8b2ac8cf4fe825febbb59fe162527918dc41c1b7589e4139b",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-04T21:15:15.628821+00:00",
     "method": "visual_context_audit"
   },
   "expr_0094": {
@@ -2708,12 +2708,12 @@
       "ja": "比較",
       "en": "as ... as",
       "usage": "同じくらい〜。",
-      "prompt": "The two bowls have the same size. You want to express equality.",
+      "prompt": "You compare two bowls and say neither is bigger than the other.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "dd5e13db8a738d55ed4f8a4f28e5073477b88113c955911db803d5ccebfddff4",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
     "method": "visual_context_audit"
   },
   "expr_0184": {
@@ -4476,12 +4476,12 @@
       "ja": "〜なんて想像できない",
       "en": "I can't imagine ...",
       "usage": "驚き・あり得なさを表す。",
-      "prompt": "You find it hard to picture living in a bare, empty room.",
+      "prompt": "Your home feels so right that living elsewhere seems unthinkable.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "dc5638afe424657aaa26a18bc5ca5acde5be6efc49f0bb75e6419fdba3e75a4a",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-04T21:15:15.629261+00:00",
     "method": "visual_context_audit"
   },
   "expr_0320": {
@@ -4749,12 +4749,12 @@
       "ja": "使い果たす・なくなる",
       "en": "run out of",
       "usage": "牛乳・時間・お金などの残りがなくなるとき。",
-      "prompt": "You discover there is no milk left for breakfast.",
+      "prompt": "You open the fridge for breakfast and find an empty milk carton.",
       "form": "Phrasal verb",
       "register": "daily"
     },
     "imageSha256": "c70d0ed21587787c59432437eb5c76bab6dd1f29752a3e2e7457b98c0c965d3b",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-04T21:15:15.629467+00:00",
     "method": "visual_context_audit"
   },
   "expr_0342": {
@@ -6361,13 +6361,13 @@
       "ja": "〜し続ける",
       "en": "keep doing",
       "usage": "日常会話で最も基本的な「同じ行動を続ける／繰り返す」。",
-      "prompt": "You continue the same activity rather than stopping.",
-      "form": "Verb phrase",
+      "prompt": "The clay takes time to shape. You carry on working it.",
+      "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "aa86778f311eb4e2151c71af8bc8d874f07b854a5f2c416b59a07f7a1eaa36c2",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
-    "method": "previous_exact_context_visual_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0466": {
     "context": {
@@ -7154,13 +7154,13 @@
       "ja": "結局〜することになる",
       "en": "end up + -ing",
       "usage": "意図せず最終的にその結果になる。",
-      "prompt": "Despite your original plan, you finally do something quite different.",
-      "form": "Verb phrase",
+      "prompt": "You planned to leave, but you stayed another night after all.",
+      "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "7b7c92ee011567219d47bd882aa56b97a742fa72f886b574062d40b1cefbd77f",
-    "reviewedAt": "2026-11-15T05:14:13.055867+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:15:15.629696+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0527": {
     "context": {
@@ -7414,13 +7414,13 @@
       "ja": "〜に注意を向ける",
       "en": "pay attention to",
       "usage": "意識して注意を向ける。",
-      "prompt": "You deliberately notice what someone is saying instead of being distracted.",
+      "prompt": "Put your phone aside and listen carefully to what he's telling you.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "fde657e899240e101ebc1d2ffb5f0d4d665767010ea655a4521cffba56e038ff",
-    "reviewedAt": "2026-11-15T11:12:33.820333+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0547": {
     "context": {
@@ -7648,13 +7648,13 @@
       "ja": "実用的な",
       "en": "practical",
       "usage": "現場で実際に役立つ。",
-      "prompt": "You prefer advice that can actually be applied in everyday situations.",
+      "prompt": "A friend shows you a repair method you can actually use.",
       "form": "Adjective",
       "register": "daily"
     },
     "imageSha256": "3f14a0fe30a6de9eeaea03723d8dbcbc27b11e394e95c48f30c585d53f5a55fc",
-    "reviewedAt": "2026-11-15T11:12:33.820333+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:15:15.629864+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0565": {
     "context": {
@@ -8961,13 +8961,13 @@
       "ja": "全く〜ない",
       "en": "not ... at all",
       "usage": "素直に強い否定をする。",
-      "prompt": "You emphasize the total absence of a particular quality.",
+      "prompt": "Someone assumes you're good at repairs. You make clear you aren't.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "d23e3dee4580a27175b47d6945cfeb90fbd8a6ae4f5b10f025d5e1895aace67f",
-    "reviewedAt": "2026-11-16T23:17:51.247286+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0669": {
     "context": {
@@ -9819,13 +9819,13 @@
       "ja": "要するに",
       "en": "basically, ...",
       "usage": "細部を省いて結論を述べる。",
-      "prompt": "You introduce a simplified version of a longer explanation.",
-      "form": "Adverb",
+      "prompt": "You skip the design details and give your friend the main idea.",
+      "form": "Discourse marker",
       "register": "daily"
     },
     "imageSha256": "c24bdd06a74ff5493cfb90f26c91c0abb0bb3414944c957d51e1b0631c8744c8",
-    "reviewedAt": "2026-11-17T11:21:26.281608+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:15:15.630049+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0735": {
     "context": {
@@ -10833,13 +10833,13 @@
       "ja": "〜することが大切だ",
       "en": "It's important to ...",
       "usage": "一般的な重要性を伝える。",
-      "prompt": "You state that a particular action matters in general.",
+      "prompt": "Everyone has been sitting for hours. You remind them to take breaks.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "a7de80435626de10b7b5e8ab307f7b3ab56f4d5edb8851350f72d3ac295aa7c8",
-    "reviewedAt": "2026-11-18T11:16:35.953757+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0818": {
     "context": {
@@ -11626,13 +11626,13 @@
       "ja": "実際、それどころか",
       "en": "in fact",
       "usage": "前の内容をより確かな事実で補強。",
-      "prompt": "You add true information that strengthens your previous statement.",
-      "form": "Adverbial phrase",
+      "prompt": "Your bag feels heavy. It's so full you can barely close it.",
+      "form": "Discourse marker",
       "register": "daily"
     },
     "imageSha256": "930b952947fa0f6db69344925c7c8e46718693b640f50b5e4041d9448f73e733",
-    "reviewedAt": "2026-11-19T05:15:00.235926+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0893": {
     "context": {
@@ -11652,13 +11652,13 @@
       "ja": "正直に言うと",
       "en": "to be honest",
       "usage": "少し言いにくい本音を述べる前置き。",
-      "prompt": "You introduce your sincere opinion even though it might be awkward.",
-      "form": "Adverbial phrase",
+      "prompt": "Your friend enjoyed the show. You feel awkward admitting you didn't.",
+      "form": "Discourse marker",
       "register": "daily"
     },
     "imageSha256": "19607a5269a677a76f411335930e6a38766e423c1b5375c90b8fefabbd42c21d",
-    "reviewedAt": "2026-11-19T05:15:00.235926+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0895": {
     "context": {
@@ -11678,13 +11678,13 @@
       "ja": "ある意味では",
       "en": "in a way",
       "usage": "特定の観点で見ればそう評価できる。",
-      "prompt": "You partly accept a description when viewed from one particular perspective.",
+      "prompt": "The rain ruins your picnic but makes the garden more beautiful.",
       "form": "Adverbial phrase",
       "register": "daily"
     },
     "imageSha256": "a75d2758aef01bb68a8eed8f5439d66c9cab6ecfbf95cfd6c54527df9e600596",
-    "reviewedAt": "2026-11-19T05:15:00.235926+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0897": {
     "context": {
@@ -11730,13 +11730,13 @@
       "ja": "〜について言えば",
       "en": "when it comes to ...",
       "usage": "話題をある領域へ移す。",
-      "prompt": "You introduce the specific subject about which your next judgment applies.",
-      "form": "Sentence pattern",
+      "prompt": "Reading and listening feel easy. You want to discuss your speaking skills.",
+      "form": "Sentence opener",
       "register": "daily"
     },
     "imageSha256": "77fba9b3d3b0df5adc072919d0a42b1ed954e80704228ea321807992a894bd75",
-    "reviewedAt": "2026-11-19T05:15:00.235926+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0901": {
     "context": {
@@ -12172,13 +12172,13 @@
       "ja": "〜を思いつく・思い浮かべる",
       "en": "think of",
       "usage": "頭に浮かぶ、思いつく。また評価を尋ねる型にも使う。",
-      "prompt": "An answer suddenly comes into your thoughts.",
+      "prompt": "You're stuck on a puzzle when a possible solution comes to mind.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "9a529c01a9cedecfa7c67d2fc79f826cf303e557623c50d1632162931bdea8ec",
-    "reviewedAt": "2026-11-19T23:15:35.223763+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0937": {
     "context": {
@@ -12341,13 +12341,13 @@
       "ja": "比較的",
       "en": "relatively",
       "usage": "比較の基準に照らして、ある程度その性質がある。",
-      "prompt": "You describe something by comparing it with a relevant alternative.",
+      "prompt": "The café feels quiet compared with the busy street outside.",
       "form": "Adverb",
       "register": "daily"
     },
     "imageSha256": "96798caab532eb7aa2e104276feddf85eda816c6fd990146b5544540a52a5594",
-    "reviewedAt": "2026-11-19T23:15:35.223763+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0950": {
     "context": {
@@ -12380,13 +12380,13 @@
       "ja": "ほとんど〜ない",
       "en": "hardly",
       "usage": "それ自体に否定的な意味があり、「ほとんど〜ない」。",
-      "prompt": "There is so little food left that it is nearly gone.",
+      "prompt": "You tip the food container and see only a few crumbs.",
       "form": "Adverb",
       "register": "daily"
     },
     "imageSha256": "af0ebfe2441e600e35cc98c656f5850c04ed0539a9198711b6decb75fbf64709",
-    "reviewedAt": "2026-11-19T23:15:35.223763+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0953": {
     "context": {
@@ -12458,13 +12458,13 @@
       "ja": "非常に・高く",
       "en": "highly",
       "usage": "評価・可能性・抽象的な程度を強める。",
-      "prompt": "You intensify a positive assessment in a professional description.",
+      "prompt": "At a meeting, you give a proposal a very strong recommendation.",
       "form": "Adverb",
       "register": "formal"
     },
     "imageSha256": "f11198ab3eaa9732e3fac61a830e2657231c314b098de3669b6912b4d06b3d45",
-    "reviewedAt": "2026-11-19T23:15:35.223763+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0959": {
     "context": {
@@ -13251,13 +13251,13 @@
       "ja": "驚くことに〜",
       "en": "Surprisingly, ...",
       "usage": "話者が結果を予想外と評価して文全体にかける。",
-      "prompt": "The result differs unexpectedly from what most people anticipated.",
-      "form": "Adverb",
+      "prompt": "You expected her to stay quiet, but she speaks up.",
+      "form": "Sentence opener",
       "register": "daily"
     },
     "imageSha256": "324650439c7d1cc12791b7aa53a2305281dc14bfb6a26f68cbf6968d39961a82",
-    "reviewedAt": "2026-11-20T23:17:49.185205+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1028": {
     "context": {
@@ -13667,13 +13667,13 @@
       "ja": "以前は〜していたが今は違う",
       "en": "I used to ..., but now ...",
       "usage": "過去の習慣と今の違いを示す。",
-      "prompt": "You contrast your former routine with your different current routine.",
+      "prompt": "Before, you studied alone. These days, you practice with other people.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "15152fc90723a79402ebf6856e37e1131ac9da6e5bcba8c1f83ec9b554db1b54",
-    "reviewedAt": "2026-11-21T05:15:39.139114+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1061": {
     "context": {
@@ -13797,13 +13797,13 @@
       "ja": "〜に時間をかけすぎる",
       "en": "spend too much time doing ...",
       "usage": "時間の配分が過剰であるという評価。",
-      "prompt": "An activity occupies an excessive amount of your available day.",
-      "form": "Verb phrase",
+      "prompt": "You've been preparing all day and left yourself little time to practice.",
+      "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "a5607111852cb7dd136f6835f42039aecd789844509745fb52951908125e1918",
-    "reviewedAt": "2026-11-21T05:15:39.139114+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:18:13.542297+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1072": {
     "context": {
@@ -13979,13 +13979,13 @@
       "ja": "実際には〜だが、それでも…",
       "en": "even though + 文",
       "usage": "実際の事実を認めたうえで予想と異なる行動や結果を述べる。",
-      "prompt": "A true difficulty exists, but you proceed despite it.",
+      "prompt": "The line is longer, but you choose it anyway.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "6056b809dcff81eeec95d183fbeb7b962e47383027bc07de68d56a435c3d25ee",
-    "reviewedAt": "2026-11-21T11:16:33.949563+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1093": {
     "context": {
@@ -14161,13 +14161,13 @@
       "ja": "〜の観点では",
       "en": "in terms of + 評価の軸",
       "usage": "評価基準を先に示してから意見を述べる。",
-      "prompt": "You evaluate a plan using one specific criterion.",
+      "prompt": "Looking only at cost, you compare three possible house designs.",
       "form": "Prepositional phrase",
       "register": "formal"
     },
     "imageSha256": "83a3c17b06317e16fd2c1cab83d2f1a174165a38bef047871e2b29c47208ec55",
-    "reviewedAt": "2026-11-21T11:16:33.949563+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1108": {
     "context": {
@@ -14499,13 +14499,13 @@
       "ja": "私なら〜と思う",
       "en": "I'd say ...",
       "usage": "断定を和らげて自分の見立てを述べる。",
-      "prompt": "You introduce an opinion as your personal, tentative assessment.",
+      "prompt": "You look at the crowd and give a rough estimate.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "e2d24c6db5029feeb4b07c590fd89d21a4256da5aed2dbab6eec1d0cec269f9e",
-    "reviewedAt": "2026-11-21T23:16:21.111685+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1137": {
     "context": {
@@ -14863,13 +14863,13 @@
       "ja": "かなり・けっこう",
       "en": "quite a bit",
       "usage": "量や変化が比較的大きい。",
-      "prompt": "You describe a substantial amount without giving an exact figure.",
+      "prompt": "Your pottery has improved noticeably after several attempts.",
       "form": "Adverbial phrase",
       "register": "daily"
     },
     "imageSha256": "8aab7f325fb7ab902c21469b242925403402983aafb41ffed60319a20b156789",
-    "reviewedAt": "2026-11-22T05:13:39.438203+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1167": {
     "context": {
@@ -17294,13 +17294,13 @@
       "ja": "何と言えばいいか分からないのですが",
       "en": "I don't know how to put it, but ...",
       "usage": "言葉を探しながら話し始める。",
-      "prompt": "You introduce a difficult thought despite uncertainty about the right wording.",
+      "prompt": "A friend asks how you feel. The words are difficult to find.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "32261bbecf8abf0d11283e1f2527d51944683f3e18439e3086b4de77eaf58822",
-    "reviewedAt": "2026-11-24T11:17:38.628874+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1372": {
     "context": {
@@ -17567,13 +17567,13 @@
       "ja": "〜というわけではなく、ただ…です",
       "en": "It's not that ... It's just that ...",
       "usage": "相手の想定する理由を否定し本当の理由を述べる。",
-      "prompt": "You reject one explanation and replace it with the actual reason.",
+      "prompt": "A friend thinks you're unwilling to help. Your schedule is full.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "87b99702a0fe89ccf4685ca0a39ca55e4a9dbb83ad5d9e48cad542d16ad944bd",
-    "reviewedAt": "2026-11-24T23:13:27.447031+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1394": {
     "context": {
@@ -17606,13 +17606,13 @@
       "ja": "今は〜なので",
       "en": "Now that ..., ...",
       "usage": "以前と変わった現在の状況を理由にする。",
-      "prompt": "A newly true situation gives you a reason to do something.",
+      "prompt": "The rain has stopped, so you can finally go outside.",
       "form": "Conjunction",
       "register": "daily"
     },
     "imageSha256": "49c5fda57a8ab06ef22e94293765ab051a0a9b2ccc79752e3c7f977fbdaed5ee",
-    "reviewedAt": "2026-11-24T23:13:27.447031+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1397": {
     "context": {
@@ -18126,13 +18126,13 @@
       "ja": "何よりも",
       "en": "most of all",
       "usage": "挙げた複数の理由や感情の中で最も。",
-      "prompt": "Among many reasons, you emphasize the most important one.",
+      "prompt": "Several memories make you smile. Seeing a loved one again feels especially meaningful.",
       "form": "Adverbial phrase",
       "register": "daily"
     },
     "imageSha256": "727d807cd3e9d13c00ee073f23596b6209e3435b3bcd236ee540c276abda8ed3",
-    "reviewedAt": "2026-11-25T05:19:44.848469+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1439": {
     "context": {
@@ -18867,13 +18867,13 @@
       "ja": "〜するより…したい",
       "en": "I'd rather ... than ...",
       "usage": "二つの選択肢から好むほうを選ぶ。比較対象は省略可。",
-      "prompt": "You express a preference between two possible actions.",
+      "prompt": "Given the choice, you'd practice speaking with a friend over studying alone.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "bd56717f4336ab4a1480a2d648302a105be6952e3bec06c333db6c0e47a6ad03",
-    "reviewedAt": "2026-11-25T23:14:01.622030+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1496": {
     "context": {
@@ -21688,13 +21688,13 @@
       "ja": "〜なので・〜という事情があるので",
       "en": "since ... (reason)",
       "usage": "今ある事情を背景の理由として、選択や判断を説明する。",
-      "prompt": "Having free time provides the background reason for your decision.",
+      "prompt": "You have some free time, so you decide to practice English.",
       "form": "Conjunction",
       "register": "daily"
     },
     "imageSha256": "3c7b32bf560fc223f9a9beebf6c2c57a63c5e241dbe2717a0bd8e8782c0ecb1f",
-    "reviewedAt": "2026-11-27T04:07:02.363299+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1789": {
     "context": {
@@ -23105,13 +23105,13 @@
       "ja": "大きな変化につながる・大きな効果がある",
       "en": "make a big difference",
       "usage": "新しい練習法や誰かの助けで、物事が大きく変わったと話す。",
-      "prompt": "A new practice method substantially improves your confidence and performance.",
+      "prompt": "A new way to practice leaves you much more confident when presenting.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "41db1e4a2d7cdc06b93700e3f6ddd01ff903798650e0fafa78bffc80af27dfb5",
-    "reviewedAt": "2026-11-27T04:07:02.363299+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1898": {
     "context": {
@@ -23157,13 +23157,13 @@
       "ja": "〜するのを避ける",
       "en": "avoid doing something",
       "usage": "好ましくない行動をしないよう、意識して別の行動を選ぶときに使う。",
-      "prompt": "You deliberately choose another approach rather than perform an unhelpful action.",
+      "prompt": "You switch to reading directly so you won't translate each sentence.",
       "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "4ec3cfb6eed3e50942259ed611ce7e286f0a1b3860160937207b1092a723b020",
-    "reviewedAt": "2026-11-27T04:07:02.363299+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1902": {
     "context": {
@@ -23729,13 +23729,13 @@
       "ja": "例えば〜",
       "en": "For instance, ...",
       "usage": "一般論を述べた後、説明を支える具体例を挙げる。",
-      "prompt": "You support a general statement by introducing a specific case.",
+      "prompt": "AI can help in healthcare. You illustrate this with one specific task.",
       "form": "Discourse marker",
       "register": "daily"
     },
     "imageSha256": "acd596caf3ec77e1fd6ae489a9f96a15746c00a3b550c242f326bd226b145325",
-    "reviewedAt": "2026-11-27T04:07:02.363299+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-04T21:17:55.097185+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1946": {
     "context": {
