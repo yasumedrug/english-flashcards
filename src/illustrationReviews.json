@@ -25452,5 +25452,83 @@
     "imageSha256": "55577bf2f783780301aa48e82001db758569a1998c54668a8638136d5f0b1b49",
     "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
     "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+  },
+  "expr_1960": {
+    "context": {
+      "ja": "面目・体裁を保つ",
+      "en": "save face",
+      "usage": "失敗・批判・恥ずかしい状況で、人前での体面や評価を守ろうとする。",
+      "prompt": "You try to protect your reputation after an embarrassing public mistake.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "818567918cd0801fcc1609cdb85d4c4ae27af3224ab4281256decaf76fc4e9f5",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+  },
+  "expr_1961": {
+    "context": {
+      "ja": "使い潰す・完全にだめにする",
+      "en": "run something into the ground",
+      "usage": "酷使やずさんな運営で、物や事業の価値をすっかり損なう。",
+      "prompt": "Years of poor management leave a once successful business barely functioning.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "a6ca7ab8e04a74e3aa9c2239b0a61717544af5d07b2c04422c7064e1daa2b59e",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+  },
+  "expr_1962": {
+    "context": {
+      "ja": "慣れるまでに多少時間がかかる",
+      "en": "take some getting used to",
+      "usage": "新しい環境ややり方に慣れるまで、すぐにはなじめないと言うとき。",
+      "prompt": "Teaching online feels awkward initially, and adjusting is not immediate.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "a5a6f6baed2ea8124b1f6c738c45db89b4484fbc285505ac7cf8d8c55785bc3e",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+  },
+  "expr_1963": {
+    "context": {
+      "ja": "〜には向いていない・適性がない",
+      "en": "not be cut out for + 名詞 / -ing",
+      "usage": "ある仕事や活動が、自分の気質や適性に合わないと感じるとき。",
+      "prompt": "You feel your natural strengths do not suit a particular job.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "549d6b2434fadf899a7f644a1385783ffa2fa4b30fcab6294eed098509c20865",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+  },
+  "expr_1964": {
+    "context": {
+      "ja": "新しい事実・結果を知る",
+      "en": "learn + 結果・事実 / learn that + 文",
+      "usage": "まだ知らされていなかった事実や結果を初めて知るとき。",
+      "prompt": "An email tells you the outcome of an application for the first time.",
+      "form": "Verb pattern",
+      "register": "daily"
+    },
+    "imageSha256": "72b17bf4f4386390c7698841d9c20cda26a1f80ccd5bd4e7397a0c210417d0f9",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+  },
+  "expr_1965": {
+    "context": {
+      "ja": "私が口を出す立場ではない",
+      "en": "It's not my place to + 動詞",
+      "usage": "相手の選択に口を出すのは自分の役割ではないと控えめに伝えるとき。",
+      "prompt": "You hold back from telling someone which career they should choose.",
+      "form": "Sentence pattern",
+      "register": "daily"
+    },
+    "imageSha256": "826451fc4ee179baa7efb546412ac3b860253beeb3638045edd3643ef885b391",
+    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
+    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
   }
 }

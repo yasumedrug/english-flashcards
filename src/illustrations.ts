@@ -7832,6 +7832,30 @@ export const illustrationSources: Record<string, { ja: string; en: string }> = {
   "expr_1748": {
     "ja": "詰めが甘い",
     "en": "overlook the details"
+  },
+  "expr_1960": {
+    "ja": "面目・体裁を保つ",
+    "en": "save face"
+  },
+  "expr_1961": {
+    "ja": "使い潰す・完全にだめにする",
+    "en": "run something into the ground"
+  },
+  "expr_1962": {
+    "ja": "慣れるまでに多少時間がかかる",
+    "en": "take some getting used to"
+  },
+  "expr_1963": {
+    "ja": "〜には向いていない・適性がない",
+    "en": "not be cut out for + 名詞 / -ing"
+  },
+  "expr_1964": {
+    "ja": "新しい事実・結果を知る",
+    "en": "learn + 結果・事実 / learn that + 文"
+  },
+  "expr_1965": {
+    "ja": "私が口を出す立場ではない",
+    "en": "It's not my place to + 動詞"
   }
 }
 
