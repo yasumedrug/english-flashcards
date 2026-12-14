@@ -25530,5 +25530,174 @@
     "imageSha256": "826451fc4ee179baa7efb546412ac3b860253beeb3638045edd3643ef885b391",
     "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
     "method": "visual_context_audit"
+  },
+  "expr_1966": {
+    "context": {
+      "ja": "ものすごく時間がかかる",
+      "en": "take forever",
+      "usage": "take forever to + 動詞原形。予想以上に長い時間がかかることを、口語でやや誇張して表す。",
+      "prompt": "Revising your draft takes much longer than you can stand.",
+      "form": "Verb phrase",
+      "register": "daily"
+    },
+    "imageSha256": "1895f647439017600cecfe80376ab6002ddd99c9c30f18b5ae2917f3c0fa01b1",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1967": {
+    "context": {
+      "ja": "急いで済ませる・十分に時間をかけず進める",
+      "en": "rush through + 名詞",
+      "usage": "rush through + 仕事・議論・手順など。内容を十分に吟味せず、急いで終わらせる。",
+      "prompt": "You finish the discussion quickly without giving the details enough thought.",
+      "form": "Phrasal verb",
+      "register": "daily"
+    },
+    "imageSha256": "601602089eedf81526627f2e8d289224aa46cdba5866db861c4d5038807bac7a",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1968": {
+    "context": {
+      "ja": "新しい役割・環境に少しずつ無理なく慣れていく",
+      "en": "ease into + 名詞 / -ing",
+      "usage": "ease into + a new role / a routine / -ing。新しい状況や活動へ急がず段階的に入っていく。",
+      "prompt": "You start your new job with light duties and build up gradually.",
+      "form": "Phrasal verb",
+      "register": "daily"
+    },
+    "imageSha256": "27d6121585289bde86589ee8d894b4774ee9edf4424a43815260f564f4233d15",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1969": {
+    "context": {
+      "ja": "今の話題のついでに（関連することを尋ねる）",
+      "en": "While we're on the subject, ...",
+      "usage": "While we're on the subject, + 文。今話しているテーマに関連する質問・情報を追加する。",
+      "prompt": "You're already discussing work and want to ask about a related meeting.",
+      "form": "Sentence opener",
+      "register": "daily"
+    },
+    "imageSha256": "1071a377b1e5d38fccde98a93aa0d64fd5370dcfaa802f51b4c231fac686be0e",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1970": {
+    "context": {
+      "ja": "せっかくなので、ついでに〜する",
+      "en": "While we're at it, ...",
+      "usage": "While we're at it, + 文。進行中の作業などに関連した追加の行動を提案する。",
+      "prompt": "You're checking this week's calendar and suggest checking next week's too.",
+      "form": "Sentence opener",
+      "register": "daily"
+    },
+    "imageSha256": "f3652c74fc6a13e0434b6cc9b1933cb1c49d7d89636556ea7faa95b06a52078d",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1971": {
+    "context": {
+      "ja": "何を話そうとしていたか分からなくなった",
+      "en": "I lost my train of thought.",
+      "usage": "lose one's train of thought。話や思考の途中で、考えの流れを見失ったときに使う。",
+      "prompt": "Someone interrupts you, and you forget where you were going with your story.",
+      "form": "Sentence",
+      "register": "daily"
+    },
+    "imageSha256": "993835520440f8d80b17e9047044d523673f85e502f58167fdf3138bf711a85a",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1972": {
+    "context": {
+      "ja": "いくつか検討した末に〜に決める",
+      "en": "settle on + 名詞",
+      "usage": "settle on + 選択肢・計画・方法など。複数の可能性を検討したあとに選択を確定する。",
+      "prompt": "After weighing several venues, your team finally chooses the library.",
+      "form": "Phrasal verb",
+      "register": "daily"
+    },
+    "imageSha256": "0bc38ff563d8ea19dc1f426a8ce6438dab50879506d585edb189d88026421b06",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1973": {
+    "context": {
+      "ja": "本当はもっと良いものを望んでいたが〜で妥協する",
+      "en": "settle for + 名詞",
+      "usage": "settle for + 名詞。理想的ではない選択肢や結果を受け入れる。",
+      "prompt": "Your preferred room is booked, so you accept a smaller one.",
+      "form": "Phrasal verb",
+      "register": "daily"
+    },
+    "imageSha256": "00699dc1959f4769da02f8c700c2ee92ff6647ab8a8aac603d0d880412c8f825",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1974": {
+    "context": {
+      "ja": "ここまでの話を受けて、次の論点は〜です",
+      "en": "That brings me to ...",
+      "usage": "That brings me to + 名詞。直前の説明から論理的につながる次の論点へ移る。That brings us to ... も使える。",
+      "prompt": "Your explanation leads naturally to the next point in your presentation.",
+      "form": "Sentence opener",
+      "register": "formal"
+    },
+    "imageSha256": "48df4c42c59e821155f88cd78bb646bc7eb794e42ed0c6add4b091f2568072ca",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1975": {
+    "context": {
+      "ja": "長い目で見れば・長期的には",
+      "en": "in the long run",
+      "usage": "文頭・文末などで、短期的な結果ではなく長期的な結果や影響を評価する。",
+      "prompt": "Daily practice feels slow now, but it pays off over time.",
+      "form": "Adverbial phrase",
+      "register": "daily"
+    },
+    "imageSha256": "1d3183081fdaba498473750d89b5482fb6e940a61684dc8e2c8fa8cf6f7425d0",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1976": {
+    "context": {
+      "ja": "副責任者・責任者の職務を代理する人",
+      "en": "deputy / deputy director",
+      "usage": "deputy + 役職名（deputy director など）、または名詞として a deputy。",
+      "prompt": "The head of a department is away, so the second in command takes charge.",
+      "form": "Noun phrase",
+      "register": "formal"
+    },
+    "imageSha256": "32eb0cd7f3a66b23ed7f35fdb9bdeaa14b00af8a353e58fa56b0dca704642eaf",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1977": {
+    "context": {
+      "ja": "副〜という役職（副社長・副委員長など）",
+      "en": "vice- / vice president / vice chair",
+      "usage": "vice president / vice chair / vice principal など、慣用的な役職名として使う。",
+      "prompt": "A committee appoints someone to the official role directly below its chair.",
+      "form": "Noun phrase",
+      "register": "formal"
+    },
+    "imageSha256": "231a1a249e0d98ac32d1788e641378d8b93c047017b499a3722dd3250e65eb27",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
+  },
+  "expr_1978": {
+    "context": {
+      "ja": "下位・下部の〜（接頭辞）",
+      "en": "sub- / subcommittee",
+      "usage": "sub- は下位・下部・部分などを表す接頭辞。subcommittee は委員会の下部に設けられた小委員会。",
+      "prompt": "A committee forms a smaller group to review one specific proposal.",
+      "form": "Prefix",
+      "register": "formal"
+    },
+    "imageSha256": "be4b571927d5e9e761816b278b3d1a48b798211e7ecb226daffb9b9d7d614c60",
+    "reviewedAt": "2026-12-14T20:13:50.875880+09:00",
+    "method": "visual_context_audit"
   }
 }

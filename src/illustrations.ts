@@ -7856,6 +7856,58 @@ export const illustrationSources: Record<string, { ja: string; en: string }> = {
   "expr_1965": {
     "ja": "私が口を出す立場ではない",
     "en": "It's not my place to + 動詞"
+  },
+  "expr_1966": {
+    "ja": "ものすごく時間がかかる",
+    "en": "take forever"
+  },
+  "expr_1967": {
+    "ja": "急いで済ませる・十分に時間をかけず進める",
+    "en": "rush through + 名詞"
+  },
+  "expr_1968": {
+    "ja": "新しい役割・環境に少しずつ無理なく慣れていく",
+    "en": "ease into + 名詞 / -ing"
+  },
+  "expr_1969": {
+    "ja": "今の話題のついでに（関連することを尋ねる）",
+    "en": "While we're on the subject, ..."
+  },
+  "expr_1970": {
+    "ja": "せっかくなので、ついでに〜する",
+    "en": "While we're at it, ..."
+  },
+  "expr_1971": {
+    "ja": "何を話そうとしていたか分からなくなった",
+    "en": "I lost my train of thought."
+  },
+  "expr_1972": {
+    "ja": "いくつか検討した末に〜に決める",
+    "en": "settle on + 名詞"
+  },
+  "expr_1973": {
+    "ja": "本当はもっと良いものを望んでいたが〜で妥協する",
+    "en": "settle for + 名詞"
+  },
+  "expr_1974": {
+    "ja": "ここまでの話を受けて、次の論点は〜です",
+    "en": "That brings me to ..."
+  },
+  "expr_1975": {
+    "ja": "長い目で見れば・長期的には",
+    "en": "in the long run"
+  },
+  "expr_1976": {
+    "ja": "副責任者・責任者の職務を代理する人",
+    "en": "deputy / deputy director"
+  },
+  "expr_1977": {
+    "ja": "副〜という役職（副社長・副委員長など）",
+    "en": "vice- / vice president / vice chair"
+  },
+  "expr_1978": {
+    "ja": "下位・下部の〜（接頭辞）",
+    "en": "sub- / subcommittee"
   }
 }
 
