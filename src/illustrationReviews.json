@@ -68,13 +68,13 @@
     "context": {
       "ja": "〜が気になる（心配）",
       "en": "be worried about ...",
-      "usage": "心配で気にかける。",
+      "usage": "be worried about + 名詞・-ing / worry about + 名詞・-ing。心配で気にかける。",
       "prompt": "You keep thinking about a possible problem with concern.",
       "form": "Adjective phrase",
       "register": "daily"
     },
     "imageSha256": "552e6530e8377bfd0875dd27ca11bf0c952576d2387c7ffb68c77ae11251d576",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
     "method": "visual_context_audit"
   },
   "expr_1366": {
@@ -2954,13 +2954,13 @@
     "context": {
       "ja": "前もって",
       "en": "ahead of time",
-      "usage": "必要な時刻より前に。",
+      "usage": "必要な時刻より前に準備する。また finish / arrive ahead of time のように予定時刻より早いことも表す。",
       "prompt": "You prepare everything before the day you will need it.",
       "form": "Adverbial phrase",
       "register": "daily"
     },
     "imageSha256": "88acd967743d4f6df2cd2e1abc02d71b434335dcad2b3cb8b6cd440ebf81e07a",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
     "method": "visual_context_audit"
   },
   "expr_0203": {
@@ -5385,14 +5385,14 @@
     "context": {
       "ja": "先に進む・気持ちを切り替える",
       "en": "move on",
-      "usage": "次の話題・段階へ進む、過去から気持ちを切り替えるとき。",
-      "prompt": "You stop dwelling on an unpleasant event and focus on the next stage.",
+      "usage": "move on（次へ進む）/ move on to + 次の話題・段階 / move on from + 過去の出来事。話や活動の区切り、気持ちの切り替えに使う。",
+      "prompt": "You finish talking about one item and turn to the next.",
       "form": "Phrasal verb",
       "register": "daily"
     },
     "imageSha256": "4b1920dec20daaaeec4072adde2e6035db0a886e13880a40f6421b9c99fa5ad4",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
-    "method": "previous_exact_context_visual_review"
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_0391": {
     "context": {
@@ -16695,14 +16695,14 @@
     "context": {
       "ja": "〜ということを心配している",
       "en": "be concerned that ...",
-      "usage": "心配の内容を文で説明する。",
-      "prompt": "You fear that a possible outcome may cause problems.",
+      "usage": "be concerned that + 文 / be concerned about + 名詞・-ing。心配・懸念の対象や内容を述べる。",
+      "prompt": "You fear there may not be enough time for the group.",
       "form": "Adjective phrase",
       "register": "daily"
     },
     "imageSha256": "f6a40090d64c6ca845f1cb4e7c26e7aa5cfbfaaa4a5dfdded81f6676a5555bcb",
-    "reviewedAt": "2026-11-23T23:16:28.466376+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1317": {
     "context": {
@@ -23702,14 +23702,14 @@
     "context": {
       "ja": "その理由の一つは〜",
       "en": "This is partly because ...",
-      "usage": "現象の背景に複数の要因があると示し、一つの要因を説明する。",
+      "usage": "partly because + 主語・動詞 / partly because of + 名詞・名詞句。複数の背景要因の一つを挙げる。",
       "prompt": "You explain one contributing cause without claiming it accounts for everything.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "804c434d29eadb5315acdad8854ade47417b4e564adecc067e11d8efd3550fb5",
-    "reviewedAt": "2026-11-27T04:07:02.363299+00:00",
-    "method": "visual_image_context_review"
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1944": {
     "context": {
@@ -24834,13 +24834,13 @@
       "ja": "〜するだけでよい",
       "en": "All I have to do is + 動詞の原形",
       "usage": "必要な行動がシンプルだと伝える。",
-      "prompt": "The cashier is ready, and the only thing left is to tap your card.",
+      "prompt": "At the counter, a quick greeting and payment are enough.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "db973db9f6f580fbbf57d1df8b192dbbdf9bdf415dfbeb00fca620aa328a555c",
-    "reviewedAt": "2026-12-03T21:31:06.186043+00:00",
-    "method": "Visual comparison of each actual WebP with the final prompt, grammatical form and target expression on paired sheets held-review-2026-12-04/check-*.jpg and final-pairs-*.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1097": {
     "context": {
@@ -25470,65 +25470,65 @@
     "context": {
       "ja": "使い潰す・完全にだめにする",
       "en": "run something into the ground",
-      "usage": "酷使やずさんな運営で、物や事業の価値をすっかり損なう。",
+      "usage": "run + 目的語 + into the ground。過度の使用・悪い運営によって機能や価値を損なう。",
       "prompt": "Years of poor management leave a once successful business barely functioning.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "a6ca7ab8e04a74e3aa9c2239b0a61717544af5d07b2c04422c7064e1daa2b59e",
-    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
-    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1962": {
     "context": {
       "ja": "慣れるまでに多少時間がかかる",
       "en": "take some getting used to",
-      "usage": "新しい環境ややり方に慣れるまで、すぐにはなじめないと言うとき。",
+      "usage": "It/This/活動 + takes/took some getting used to。新しい環境・方法などに慣れるのは簡単ではないと述べる。",
       "prompt": "Teaching online feels awkward initially, and adjusting is not immediate.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "a5a6f6baed2ea8124b1f6c738c45db89b4484fbc285505ac7cf8d8c55785bc3e",
-    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
-    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1963": {
     "context": {
       "ja": "〜には向いていない・適性がない",
       "en": "not be cut out for + 名詞 / -ing",
-      "usage": "ある仕事や活動が、自分の気質や適性に合わないと感じるとき。",
+      "usage": "be (not) cut out for + 名詞/-ing。仕事や活動への気質・能力の適性を述べる。",
       "prompt": "You feel your natural strengths do not suit a particular job.",
       "form": "Verb phrase",
       "register": "daily"
     },
     "imageSha256": "549d6b2434fadf899a7f644a1385783ffa2fa4b30fcab6294eed098509c20865",
-    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
-    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1964": {
     "context": {
       "ja": "新しい事実・結果を知る",
       "en": "learn + 結果・事実 / learn that + 文",
-      "usage": "まだ知らされていなかった事実や結果を初めて知るとき。",
+      "usage": "learn the results / learn that + 文。新しい情報を得て、その事実を初めて知る。",
       "prompt": "An email tells you the outcome of an application for the first time.",
       "form": "Verb pattern",
       "register": "daily"
     },
     "imageSha256": "72b17bf4f4386390c7698841d9c20cda26a1f80ccd5bd4e7397a0c210417d0f9",
-    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
-    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   },
   "expr_1965": {
     "context": {
       "ja": "私が口を出す立場ではない",
       "en": "It's not my place to + 動詞",
-      "usage": "相手の選択に口を出すのは自分の役割ではないと控えめに伝えるとき。",
+      "usage": "It's not my place to + 動詞。相手の判断に介入・口出しするのは自分の役割ではないと控えめに述べる。",
       "prompt": "You hold back from telling someone which career they should choose.",
       "form": "Sentence pattern",
       "register": "daily"
     },
     "imageSha256": "826451fc4ee179baa7efb546412ac3b860253beeb3638045edd3643ef885b391",
-    "reviewedAt": "2026-12-03T23:07:51.398772+00:00",
-    "method": "Visual review of the actual WebP alongside the displayed English situation, form, target and example on paired-review.jpg."
+    "reviewedAt": "2026-12-14T06:01:03.122419+00:00",
+    "method": "visual_context_audit"
   }
 }
