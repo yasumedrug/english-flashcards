@@ -1,0 +1,1234 @@
+{
+  "expr_0093": {
+    "ja": "傾向がある",
+    "en": "tend to",
+    "usage": "実際によくそうなる。中立。",
+    "prompt": "You usually write in your journal while having breakfast.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses something you often do, but not always?"
+  },
+  "expr_0319": {
+    "ja": "〜なんて想像できない",
+    "en": "I can't imagine ...",
+    "usage": "驚き・あり得なさを表す。",
+    "prompt": "You find it hard to picture living in a bare, empty room.",
+    "form": "Sentence pattern",
+    "question": "How would you say that picturing such a life is difficult?"
+  },
+  "expr_0321": {
+    "ja": "〜に慣れる",
+    "en": "get used to something",
+    "usage": "新しい状態に慣れていく。",
+    "prompt": "A new daily routine gradually becomes familiar and comfortable.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes becoming comfortable with a new situation?"
+  },
+  "expr_0341": {
+    "ja": "使い果たす・なくなる",
+    "en": "run out of",
+    "usage": "牛乳・時間・お金などの残りがなくなるとき。",
+    "prompt": "You discover there is no milk left for breakfast.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb means using all of your supply?"
+  },
+  "expr_0342": {
+    "ja": "量を減らす",
+    "en": "cut down on",
+    "usage": "食事・飲酒・スマホ時間など、習慣的な量を減らすとき。",
+    "prompt": "You want to reduce how much time you spend using your phone.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses reducing your phone use?"
+  },
+  "expr_0526": {
+    "ja": "結局〜することになる",
+    "en": "end up + -ing",
+    "usage": "意図せず最終的にその結果になる。",
+    "prompt": "Despite your original plan, you finally do something quite different.",
+    "form": "Verb phrase",
+    "question": "What verb pattern introduces the unexpected final outcome?"
+  },
+  "expr_0564": {
+    "ja": "実用的な",
+    "en": "practical",
+    "usage": "現場で実際に役立つ。",
+    "prompt": "You prefer advice that can actually be applied in everyday situations.",
+    "form": "Adjective",
+    "question": "What adjective describes advice you can use in real life?"
+  },
+  "expr_0704": {
+    "ja": "微妙でややこしい・一筋縄ではいかない",
+    "en": "tricky",
+    "usage": "簡単そうでも落とし穴や微妙な点がある。",
+    "prompt": "A problem needs skill and care because the solution is not obvious.",
+    "form": "Adjective",
+    "question": "What adjective describes a problem that is difficult to solve?"
+  },
+  "expr_0731": {
+    "ja": "地方・農村部",
+    "en": "rural area",
+    "usage": "都市部ではない地方・農村地域。",
+    "prompt": "You describe countryside with farms and small settlements rather than a city.",
+    "form": "Noun phrase",
+    "question": "What noun phrase names this kind of countryside?"
+  },
+  "expr_0734": {
+    "ja": "要するに",
+    "en": "basically, ...",
+    "usage": "細部を省いて結論を述べる。",
+    "prompt": "You introduce a simplified version of a longer explanation.",
+    "form": "Adverb",
+    "question": "What adverb introduces a simplified explanation?"
+  },
+  "expr_0892": {
+    "ja": "実際、それどころか",
+    "en": "in fact",
+    "usage": "前の内容をより確かな事実で補強。",
+    "prompt": "You add true information that strengthens your previous statement.",
+    "form": "Adverbial phrase",
+    "question": "What phrase adds information that reinforces your previous statement?"
+  },
+  "expr_0894": {
+    "ja": "正直に言うと",
+    "en": "to be honest",
+    "usage": "少し言いにくい本音を述べる前置き。",
+    "prompt": "You introduce your sincere opinion even though it might be awkward.",
+    "form": "Adverbial phrase",
+    "question": "What phrase introduces your candid opinion?"
+  },
+  "expr_0896": {
+    "ja": "ある意味では",
+    "en": "in a way",
+    "usage": "特定の観点で見ればそう評価できる。",
+    "prompt": "You partly accept a description when viewed from one particular perspective.",
+    "form": "Adverbial phrase",
+    "question": "What phrase limits your agreement to one particular perspective?"
+  },
+  "expr_0900": {
+    "ja": "〜について言えば",
+    "en": "when it comes to ...",
+    "usage": "話題をある領域へ移す。",
+    "prompt": "You introduce the specific subject about which your next judgment applies.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern introduces the topic of your judgment?"
+  },
+  "expr_0915": {
+    "ja": "価値あるものとして大事にする",
+    "en": "value ...",
+    "usage": "自分にとって価値が高いと認める。",
+    "prompt": "You treat another person's opinion as something important and worthwhile.",
+    "form": "Verb",
+    "question": "What verb expresses treating someone's opinion as important?"
+  },
+  "expr_0949": {
+    "ja": "比較的",
+    "en": "relatively",
+    "usage": "比較の基準に照らして、ある程度その性質がある。",
+    "prompt": "You describe something by comparing it with a relevant alternative.",
+    "form": "Adverb",
+    "question": "What adverb marks a comparison with another relevant option?"
+  },
+  "expr_0952": {
+    "ja": "ほとんど〜ない",
+    "en": "hardly",
+    "usage": "それ自体に否定的な意味があり、「ほとんど〜ない」。",
+    "prompt": "There is so little food left that it is nearly gone.",
+    "form": "Adverb",
+    "question": "What adverb expresses that almost nothing remains?"
+  },
+  "expr_0958": {
+    "ja": "非常に・高く",
+    "en": "highly",
+    "usage": "評価・可能性・抽象的な程度を強める。",
+    "prompt": "You intensify a positive assessment in a professional description.",
+    "form": "Adverb",
+    "question": "What adverb strengthens a positive evaluation in a professional tone?"
+  },
+  "expr_0977": {
+    "ja": "考えて気づく・理解する",
+    "en": "realize",
+    "usage": "考えた結果、事実や自分の状態を理解する。",
+    "prompt": "An important truth becomes clear after you consider the situation.",
+    "form": "Verb",
+    "question": "What verb describes becoming aware of the truth?"
+  },
+  "expr_1092": {
+    "ja": "実際には〜だが、それでも…",
+    "en": "even though + 文",
+    "usage": "実際の事実を認めたうえで予想と異なる行動や結果を述べる。",
+    "prompt": "A true difficulty exists, but you proceed despite it.",
+    "form": "Sentence pattern",
+    "question": "What linking pattern introduces the real difficulty despite which you continue?"
+  },
+  "expr_1107": {
+    "ja": "〜の観点では",
+    "en": "in terms of + 評価の軸",
+    "usage": "評価基準を先に示してから意見を述べる。",
+    "prompt": "You evaluate a plan using one specific criterion.",
+    "form": "Prepositional phrase",
+    "question": "What phrase introduces the criterion for assessing a plan?"
+  },
+  "expr_1136": {
+    "ja": "私なら〜と思う",
+    "en": "I'd say ...",
+    "usage": "断定を和らげて自分の見立てを述べる。",
+    "prompt": "You introduce an opinion as your personal, tentative assessment.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce a tentative personal opinion?"
+  },
+  "expr_1166": {
+    "ja": "かなり・けっこう",
+    "en": "quite a bit",
+    "usage": "量や変化が比較的大きい。",
+    "prompt": "You describe a substantial amount without giving an exact figure.",
+    "form": "Adverbial phrase",
+    "question": "What phrase expresses a fairly large amount?"
+  },
+  "expr_1371": {
+    "ja": "何と言えばいいか分からないのですが",
+    "en": "I don't know how to put it, but ...",
+    "usage": "言葉を探しながら話し始める。",
+    "prompt": "You introduce a difficult thought despite uncertainty about the right wording.",
+    "form": "Sentence pattern",
+    "question": "How would you begin when you cannot find the right words?"
+  },
+  "expr_1393": {
+    "ja": "〜というわけではなく、ただ…です",
+    "en": "It's not that ... It's just that ...",
+    "usage": "相手の想定する理由を否定し本当の理由を述べる。",
+    "prompt": "You reject one explanation and replace it with the actual reason.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern replaces a mistaken explanation with the true reason?"
+  },
+  "expr_1396": {
+    "ja": "今は〜なので",
+    "en": "Now that ..., ...",
+    "usage": "以前と変わった現在の状況を理由にする。",
+    "prompt": "A newly true situation gives you a reason to do something.",
+    "form": "Conjunction",
+    "question": "What linking pattern introduces a new circumstance that makes action possible?"
+  },
+  "expr_1438": {
+    "ja": "何よりも",
+    "en": "most of all",
+    "usage": "挙げた複数の理由や感情の中で最も。",
+    "prompt": "Among many reasons, you emphasize the most important one.",
+    "form": "Adverbial phrase",
+    "question": "What phrase singles out the strongest reason?"
+  },
+  "expr_1495": {
+    "ja": "〜するより…したい",
+    "en": "I'd rather ... than ...",
+    "usage": "二つの選択肢から好むほうを選ぶ。比較対象は省略可。",
+    "prompt": "You express a preference between two possible actions.",
+    "form": "Sentence pattern",
+    "question": "How would you express your preference for one action over another?"
+  },
+  "expr_1787": {
+    "ja": "不要なもの・厄介なものを取り除く",
+    "en": "get rid of ...",
+    "usage": "家にある不要な物を処分して、場所を空けたいと話す。",
+    "prompt": "You want to dispose of old boxes and clear some space.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses removing the unwanted boxes?"
+  },
+  "expr_1788": {
+    "ja": "〜なので・〜という事情があるので",
+    "en": "since ... (reason)",
+    "usage": "今ある事情を背景の理由として、選択や判断を説明する。",
+    "prompt": "Having free time provides the background reason for your decision.",
+    "form": "Conjunction",
+    "question": "What conjunction introduces the reason for your decision?"
+  },
+  "expr_1799": {
+    "ja": "特に〜という事情もあるので",
+    "en": "especially since ...",
+    "usage": "後悔する気持ちが強い理由として、当時は時間があったことを付け加える。",
+    "prompt": "Your disappointment is stronger because you actually had plenty of time.",
+    "form": "Conjunction phrase",
+    "question": "What linking phrase introduces the reason your disappointment is stronger?"
+  },
+  "expr_1832": {
+    "ja": "仕事と家庭生活を両立する",
+    "en": "balance work and family life",
+    "usage": "家族への関わりと、医師としての仕事の配分を考える。",
+    "prompt": "You divide your time between hospital duties and caring for relatives.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes managing both professional and personal responsibilities?"
+  },
+  "expr_1897": {
+    "ja": "大きな変化につながる・大きな効果がある",
+    "en": "make a big difference",
+    "usage": "新しい練習法や誰かの助けで、物事が大きく変わったと話す。",
+    "prompt": "A new practice method substantially improves your confidence and performance.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses having a substantial positive effect?"
+  },
+  "expr_1900": {
+    "ja": "〜するのに苦労する",
+    "en": "struggle to do something",
+    "usage": "やりたいことは分かっているのに、実行するのが難しい状況を説明する。",
+    "prompt": "Responding quickly in another language remains difficult despite your efforts.",
+    "form": "Verb pattern",
+    "question": "What verb pattern expresses difficulty performing an action despite effort?"
+  },
+  "expr_1901": {
+    "ja": "〜するのを避ける",
+    "en": "avoid doing something",
+    "usage": "好ましくない行動をしないよう、意識して別の行動を選ぶときに使う。",
+    "prompt": "You deliberately choose another approach rather than perform an unhelpful action.",
+    "form": "Verb pattern",
+    "question": "What verb pattern expresses deliberately not performing an action?"
+  },
+  "expr_1902": {
+    "ja": "〜することを検討する",
+    "en": "consider doing something",
+    "usage": "何かを始めるかどうかまだ決めておらず、選択肢として考えている。",
+    "prompt": "You weigh the option of enrolling without making a final decision.",
+    "form": "Verb pattern",
+    "question": "What verb pattern expresses thinking about a possible action before deciding?"
+  },
+  "expr_1909": {
+    "ja": "〜することを勧める",
+    "en": "recommend doing something / recommend that ...",
+    "usage": "自分の経験や根拠を踏まえて、相手に選択肢を勧める。",
+    "prompt": "Based on experience, you advise someone to try a helpful practice method.",
+    "form": "Verb pattern",
+    "question": "What verb pattern introduces advice based on your experience?"
+  },
+  "expr_1923": {
+    "ja": "〜から恩恵や効果を得る",
+    "en": "benefit from something / doing something",
+    "usage": "学習法や支援などから、実際に良い影響を受けた経験を説明する。",
+    "prompt": "Conversations with different tutors have had a positive effect on your learning.",
+    "form": "Verb pattern",
+    "question": "What verb pattern expresses gaining something positive through an activity?"
+  },
+  "expr_1941": {
+    "ja": "最大の理由は〜ということです",
+    "en": "The main reason is that ...",
+    "usage": "理由が複数ある話題で、まず中心的な根拠を述べる。",
+    "prompt": "Several explanations exist, but you introduce the most important cause.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce the most important cause?"
+  },
+  "expr_1944": {
+    "ja": "ぱっと思いつく例の一つは〜です",
+    "en": "One example that comes to mind is ...",
+    "usage": "抽象的な説明をした後、すぐ思いついた具体例を挙げる。",
+    "prompt": "After an abstract explanation, you introduce a concrete case recalled spontaneously.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce a specific case that occurred to you?"
+  },
+  "expr_1945": {
+    "ja": "例えば〜",
+    "en": "For instance, ...",
+    "usage": "一般論を述べた後、説明を支える具体例を挙げる。",
+    "prompt": "You support a general statement by introducing a specific case.",
+    "form": "Discourse marker",
+    "question": "What expression introduces a specific case to support your point?"
+  },
+  "expr_1958": {
+    "ja": "以前は〜と思っていましたが、今は〜",
+    "en": "I used to think ..., but now ...",
+    "usage": "経験や学習によって、以前の考え方がどう変わったか振り返る。",
+    "prompt": "Experience has changed your opinion, and you contrast it with earlier beliefs.",
+    "form": "Sentence pattern",
+    "question": "How would you contrast your former belief with your current opinion?"
+  },
+  "expr_0104": {
+    "ja": "大部分は",
+    "en": "mostly",
+    "usage": "だいたい・大部分は。会話で自然。",
+    "prompt": "Nearly everyone at this gathering is older, with only a few exceptions.",
+    "form": "Adverb",
+    "question": "What adverb describes the large majority?"
+  },
+  "expr_0139": {
+    "ja": "完全に",
+    "en": "completely",
+    "usage": "程度が100%。",
+    "prompt": "The jar is entirely empty, with nothing remaining inside.",
+    "form": "Adverb",
+    "question": "What adverb emphasizes that nothing remains inside?"
+  },
+  "expr_0182": {
+    "ja": "比較",
+    "en": "as ... as",
+    "usage": "同じくらい〜。",
+    "prompt": "The two bowls have the same size. You want to express equality.",
+    "form": "Sentence pattern",
+    "question": "What comparison pattern expresses that the bowls are equal in size?"
+  },
+  "expr_0347": {
+    "ja": "世話する",
+    "en": "look after",
+    "usage": "子ども・家族・ペットなどの面倒を見るとき。",
+    "prompt": "You care for a child while their parent briefly steps away.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb describes taking care of the child?"
+  },
+  "expr_0465": {
+    "ja": "〜し続ける",
+    "en": "keep doing",
+    "usage": "日常会話で最も基本的な「同じ行動を続ける／繰り返す」。",
+    "prompt": "You continue the same activity rather than stopping.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses continuing an activity?"
+  },
+  "expr_0546": {
+    "ja": "〜に注意を向ける",
+    "en": "pay attention to",
+    "usage": "意識して注意を向ける。",
+    "prompt": "You deliberately notice what someone is saying instead of being distracted.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes deliberately focusing on someone's words?"
+  },
+  "expr_0566": {
+    "ja": "役に立つ",
+    "en": "helpful",
+    "usage": "人・助言・情報などが助けになる。",
+    "prompt": "Your friend's advice makes a difficult task easier.",
+    "form": "Adjective",
+    "question": "What adjective describes advice that makes a task easier?"
+  },
+  "expr_0668": {
+    "ja": "全く〜ない",
+    "en": "not ... at all",
+    "usage": "素直に強い否定をする。",
+    "prompt": "You emphasize the total absence of a particular quality.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern emphasizes that the quality is entirely absent?"
+  },
+  "expr_0817": {
+    "ja": "〜することが大切だ",
+    "en": "It's important to ...",
+    "usage": "一般的な重要性を伝える。",
+    "prompt": "You state that a particular action matters in general.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce an action that matters in general?"
+  },
+  "expr_0936": {
+    "ja": "〜を思いつく・思い浮かべる",
+    "en": "think of",
+    "usage": "頭に浮かぶ、思いつく。また評価を尋ねる型にも使う。",
+    "prompt": "An answer suddenly comes into your thoughts.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes an idea entering your mind?"
+  },
+  "expr_0998": {
+    "ja": "さらに・いっそう",
+    "en": "even more",
+    "usage": "すでにある程度や量がさらに増す。",
+    "prompt": "An already strong feeling increases further after new information.",
+    "form": "Adverb",
+    "question": "What adverbial expression emphasizes a further increase?"
+  },
+  "expr_1025": {
+    "ja": "驚くことに〜",
+    "en": "Surprisingly, ...",
+    "usage": "話者が結果を予想外と評価して文全体にかける。",
+    "prompt": "The result differs unexpectedly from what most people anticipated.",
+    "form": "Adverb",
+    "question": "What adverb introduces a result that was unexpected?"
+  },
+  "expr_1037": {
+    "ja": "目標",
+    "en": "goal",
+    "usage": "達成したい結果。幅広い場面で使える。",
+    "prompt": "You describe the outcome you hope to reach through effort.",
+    "form": "Noun",
+    "question": "What noun names the desired outcome of your effort?"
+  },
+  "expr_1060": {
+    "ja": "以前は〜していたが今は違う",
+    "en": "I used to ..., but now ...",
+    "usage": "過去の習慣と今の違いを示す。",
+    "prompt": "You contrast your former routine with your different current routine.",
+    "form": "Sentence pattern",
+    "question": "How would you contrast an old routine with a new one?"
+  },
+  "expr_1071": {
+    "ja": "〜に時間をかけすぎる",
+    "en": "spend too much time doing ...",
+    "usage": "時間の配分が過剰であるという評価。",
+    "prompt": "An activity occupies an excessive amount of your available day.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes using an excessive amount of time for an activity?"
+  },
+  "expr_0040": {
+    "ja": "当たり前としてやる",
+    "en": "take it for granted",
+    "usage": "当然だと思って意識しない。",
+    "prompt": "You never thank your partner because you assume their help is automatic.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes assuming someone’s help is automatic?"
+  },
+  "expr_0062": {
+    "ja": "〜するようにしている",
+    "en": "make it a point to ...",
+    "usage": "意識して必ず〜する。",
+    "prompt": "You deliberately set aside time each day to review your notes.",
+    "form": "Verb phrase",
+    "question": "What verb pattern describes deliberately ensuring you do something regularly?"
+  },
+  "expr_0082": {
+    "ja": "夢中・執着",
+    "en": "be obsessed with",
+    "usage": "どハマり、または執着。",
+    "prompt": "You think about one hobby so much that almost everything else fades away.",
+    "form": "Adjective phrase",
+    "question": "What adjective phrase describes being excessively focused on one interest?"
+  },
+  "expr_0090": {
+    "ja": "関係がある",
+    "en": "have something to do with",
+    "usage": "何かしら関係がある。会話的。",
+    "prompt": "You suspect two events are related in some way.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses a possible connection between the events?"
+  },
+  "expr_0165": {
+    "ja": "〜のおかげで",
+    "en": "thanks to",
+    "usage": "好ましい原因。皮肉も可。",
+    "prompt": "Someone's help is the reason everything worked out well.",
+    "form": "Prepositional phrase",
+    "question": "What phrase credits someone’s help for a positive outcome?"
+  },
+  "expr_0173": {
+    "ja": "一旦〜すると",
+    "en": "once",
+    "usage": "ある状態に入ったらその後は。",
+    "prompt": "After learning to balance, you can ride without someone holding the bicycle.",
+    "form": "Conjunction",
+    "question": "What conjunction introduces the condition after which the action becomes possible?"
+  },
+  "expr_0179": {
+    "ja": "本気で",
+    "en": "seriously",
+    "usage": "真剣に。本気で。",
+    "prompt": "Your friend thinks you are joking, but you really mean it.",
+    "form": "Adverb",
+    "question": "What adverb emphasizes that you truly mean what you say?"
+  },
+  "expr_0181": {
+    "ja": "思ったより",
+    "en": "than I expected",
+    "usage": "事前予想より。",
+    "prompt": "The task was harder than your earlier prediction suggested.",
+    "form": "Adverbial phrase",
+    "question": "What expression compares the actual difficulty with your earlier prediction?"
+  },
+  "expr_0184": {
+    "ja": "好み",
+    "en": "preference",
+    "usage": "選択肢の中でどちらを好むか。",
+    "prompt": "You choose tea rather than coffee because you like it better.",
+    "form": "Noun",
+    "question": "What noun describes liking one option better than another?"
+  },
+  "expr_0194": {
+    "ja": "経験から分かった",
+    "en": "I have found that ...",
+    "usage": "これまでの経験から分かってきた。",
+    "prompt": "Your repeated experience has led you to a useful conclusion.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce a conclusion reached through experience?"
+  },
+  "expr_0196": {
+    "ja": "習慣がつく",
+    "en": "get into the habit of",
+    "usage": "〜する習慣を身につける。",
+    "prompt": "You gradually make a useful activity part of your daily routine.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes developing a regular routine?"
+  },
+  "expr_0220": {
+    "ja": "気になる・困らせる",
+    "en": "bother",
+    "usage": "快適さ・集中を少し乱す。",
+    "prompt": "Your shoulder causes enough discomfort to distract you from work.",
+    "form": "Verb",
+    "question": "What verb describes discomfort that keeps distracting you?"
+  },
+  "expr_0238": {
+    "ja": "ほぼ",
+    "en": "pretty much",
+    "usage": "質問への返答や要約で「ほぼそう・だいたいそう」と言う。",
+    "prompt": "You agree with almost everything your colleague has just said.",
+    "form": "Adverbial phrase",
+    "question": "What expression means almost entirely, in casual conversation?"
+  },
+  "expr_0240": {
+    "ja": "行き詰まる",
+    "en": "be stuck",
+    "usage": "今、動けず先へ進めない。",
+    "prompt": "You cannot continue because you do not know what to do next.",
+    "form": "Adjective phrase",
+    "question": "What phrase describes being unable to make further progress?"
+  },
+  "expr_0261": {
+    "ja": "結果まで筋道立ててよく考える",
+    "en": "think it through",
+    "usage": "行動を決める前に、その先の結果や手順も考えておく。",
+    "prompt": "You carefully consider each step and its likely consequences before acting.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes considering all steps and likely consequences?"
+  },
+  "expr_0313": {
+    "ja": "念のため",
+    "en": "just to be safe",
+    "usage": "問題を避けるため少し余分に対策する。",
+    "prompt": "Before leaving, you check the locked door again to avoid trouble.",
+    "form": "Adverbial phrase",
+    "question": "What phrase explains taking an extra precaution?"
+  },
+  "expr_0314": {
+    "ja": "万が一に備えて",
+    "en": "just in case",
+    "usage": "何かが起きる可能性を考えて備える。",
+    "prompt": "You pack an umbrella because bad weather is a possibility.",
+    "form": "Adverbial phrase",
+    "question": "What phrase explains preparing for something that might happen?"
+  },
+  "expr_0336": {
+    "ja": "〜とうまくやる",
+    "en": "get along with",
+    "usage": "家族・同僚・友人などとの人間関係を表すとき。",
+    "prompt": "You have comfortable, friendly relationships with your coworkers.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb describes having a friendly relationship with someone?"
+  },
+  "expr_0344": {
+    "ja": "維持する・ついていく",
+    "en": "keep up",
+    "usage": "ペース・水準を維持する、または遅れずについていくとき。",
+    "prompt": "Your friends work quickly, and you struggle to match their pace.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses maintaining the same pace as others?"
+  },
+  "expr_0346": {
+    "ja": "始める・場所や時間を取る",
+    "en": "take up",
+    "usage": "趣味を始める、または物・作業が時間や場所を占めるとき。",
+    "prompt": "A large armchair occupies too much of your small room.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb describes occupying space?"
+  },
+  "expr_0366": {
+    "ja": "取り組む・引き受ける",
+    "en": "take on",
+    "usage": "仕事・責任・課題などを自分が引き受けるとき。",
+    "prompt": "You agree to accept a demanding new responsibility.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses accepting a new responsibility?"
+  },
+  "expr_0390": {
+    "ja": "先に進む・気持ちを切り替える",
+    "en": "move on",
+    "usage": "move on（次へ進む）/ move on to + 次の話題・段階 / move on from + 過去の出来事。話や活動の区切り、気持ちの切り替えに使う。",
+    "prompt": "You finish talking about one item and turn to the next.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses proceeding to the next topic?"
+  },
+  "expr_0393": {
+    "ja": "取っておく・脇に置く",
+    "en": "set aside",
+    "usage": "時間・お金・物などを特定の目的のために確保するとき。",
+    "prompt": "You reserve some money specifically for a future trip.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb expresses reserving money for a particular purpose?"
+  },
+  "expr_0411": {
+    "ja": "気づくと自分が〜している",
+    "en": "I find myself ...ing",
+    "usage": "無意識に繰り返す自分の行動にふと気づくとき。",
+    "prompt": "You repeatedly notice yourself checking your phone without deciding to.",
+    "form": "Sentence pattern",
+    "question": "How would you describe repeatedly noticing yourself doing something automatically?"
+  },
+  "expr_0438": {
+    "ja": "多すぎる・はるかに多すぎる",
+    "en": "way too much",
+    "usage": "不可算名詞・程度が明らかに多すぎると強調する。",
+    "prompt": "There is far more food than anyone could reasonably eat.",
+    "form": "Quantity phrase",
+    "question": "What quantity phrase expresses an extreme excess of food?"
+  },
+  "expr_0439": {
+    "ja": "多すぎる・はるかに多すぎる",
+    "en": "way too many",
+    "usage": "可算名詞の数が明らかに多すぎると強調する。",
+    "prompt": "Far more guests arrive than the available chairs can accommodate.",
+    "form": "Quantity phrase",
+    "question": "What quantity phrase expresses an extreme excess of guests?"
+  },
+  "expr_0474": {
+    "ja": "まあ確かに〜だけど",
+    "en": "Sure, ..., but ...",
+    "usage": "相手のポイントを軽く認めつつ自分の主張へ移る、非常に会話的な型。",
+    "prompt": "You casually accept a point before explaining why it is not decisive.",
+    "form": "Sentence pattern",
+    "question": "How would you casually acknowledge a point before disagreeing?"
+  },
+  "expr_0476": {
+    "ja": "認めざるを得ないけど",
+    "en": "I have to admit, ...",
+    "usage": "少し意外・不本意でも事実や評価を認めるとき。",
+    "prompt": "You reluctantly acknowledge an uncomfortable truth about your own behavior.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce a reluctant acknowledgment of the truth?"
+  },
+  "expr_0516": {
+    "ja": "時間に追われて焦る",
+    "en": "feel rushed",
+    "usage": "時間圧で急かされている感覚。",
+    "prompt": "There is not enough time, and you cannot work calmly.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes being under pressure to finish quickly?"
+  },
+  "expr_0527": {
+    "ja": "〜に変わる",
+    "en": "turn into",
+    "usage": "別のもの・状態へ変化する。",
+    "prompt": "A quiet discussion gradually becomes a heated argument.",
+    "form": "Phrasal verb",
+    "question": "What phrasal verb describes one thing becoming another?"
+  },
+  "expr_0531": {
+    "ja": "社交する・交流する",
+    "en": "socialize",
+    "usage": "雑談・食事などを通じて人と交流する。",
+    "prompt": "You attend a gathering mainly to enjoy talking with other people.",
+    "form": "Verb",
+    "question": "What verb means spending time interacting with others for enjoyment?"
+  },
+  "expr_0533": {
+    "ja": "もっとお互いを知る",
+    "en": "get to know each other better",
+    "usage": "交流を深めることを自然な会話で言う。",
+    "prompt": "You spend more time together and develop a deeper personal understanding.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes developing a deeper understanding of one another?"
+  },
+  "expr_0676": {
+    "ja": "Bと同じくらいA",
+    "en": "just as A as B",
+    "usage": "二者が同程度だと自然に比較する。",
+    "prompt": "You describe two people as equally capable in the same respect.",
+    "form": "Sentence pattern",
+    "question": "What comparison pattern emphasizes equal ability?"
+  },
+  "expr_0689": {
+    "ja": "〜を有効活用する",
+    "en": "put ... to good use",
+    "usage": "持っている能力・経験・物を実際に役立てる。",
+    "prompt": "You make productive use of a skill rather than letting it remain idle.",
+    "form": "Verb phrase · Idiom",
+    "question": "What idiomatic verb phrase expresses using a skill productively?"
+  },
+  "expr_0735": {
+    "ja": "つまり〜ということだ",
+    "en": "which means ...",
+    "usage": "前の説明から結果を導く。",
+    "prompt": "You connect a fact with what logically follows from it.",
+    "form": "Sentence pattern",
+    "question": "What expression connects a fact to its logical consequence?"
+  },
+  "expr_0749": {
+    "ja": "ここまで来たら・現段階では",
+    "en": "at this point",
+    "usage": "一定の経過の後に今の段階を指す。",
+    "prompt": "Given the progress already made, you reassess what should happen next.",
+    "form": "Adverbial phrase",
+    "question": "What phrase identifies the current stage of a process?"
+  },
+  "expr_0751": {
+    "ja": "少し面倒だ",
+    "en": "It's a hassle.",
+    "usage": "手間が多く煩わしい。",
+    "prompt": "A simple errand requires several annoying extra steps.",
+    "form": "Sentence",
+    "question": "What would you say about the annoying extra effort this requires?"
+  },
+  "expr_0795": {
+    "ja": "注目すべきは〜",
+    "en": "What stands out is ...",
+    "usage": "複数の情報から際立つ点を取り上げる。",
+    "prompt": "You single out the feature that is most noticeable.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce the most noticeable feature?"
+  },
+  "expr_0801": {
+    "ja": "正確な名前は覚えてないけど",
+    "en": "I can't remember exactly what it's called, but ...",
+    "usage": "名称を思い出せないまま説明を続ける。",
+    "prompt": "You describe an object while admitting its precise label escapes you.",
+    "form": "Sentence pattern",
+    "question": "How would you begin describing something whose precise name escapes you?"
+  },
+  "expr_0815": {
+    "ja": "必ず〜するようにしている",
+    "en": "I make sure to ...",
+    "usage": "忘れずに確実に行う。",
+    "prompt": "You take care that a particular action always happens.",
+    "form": "Sentence pattern",
+    "question": "How would you express ensuring that an action happens?"
+  },
+  "expr_0825": {
+    "ja": "あの頃・当時は",
+    "en": "back then",
+    "usage": "昔の状況を振り返り、現在と対比する。",
+    "prompt": "You contrast an earlier period of your life with the present.",
+    "form": "Adverbial phrase",
+    "question": "What phrase refers to that earlier period in your life?"
+  },
+  "expr_0907": {
+    "ja": "Aどころじゃない、Bだ",
+    "en": "It's not just A; it's B.",
+    "usage": "Aという表現では弱くBほど強い。",
+    "prompt": "You replace a mild description with a much stronger one.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern replaces a mild description with a stronger one?"
+  },
+  "expr_0916": {
+    "ja": "優先して大事にする",
+    "en": "prioritize ...",
+    "usage": "実際の選択で優先順位を上げる。",
+    "prompt": "You choose one task as more urgent than competing tasks.",
+    "form": "Verb",
+    "question": "What verb means giving one task greater importance than others?"
+  },
+  "expr_0938": {
+    "ja": "〜として捉える",
+    "en": "think of A as B",
+    "usage": "AをBという枠組みで捉える。",
+    "prompt": "You interpret a difficult experience as a useful opportunity.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses viewing an experience in a particular way?"
+  },
+  "expr_0945": {
+    "ja": "文字通り・本当に",
+    "en": "literally",
+    "usage": "文字どおり事実であることを表す。会話では強調にも使うが、誇張用法は文脈・話者による。",
+    "prompt": "You emphasize that a statement is true in its exact, nonfigurative meaning.",
+    "form": "Adverb",
+    "question": "What adverb emphasizes the exact, nonfigurative meaning?"
+  },
+  "expr_0955": {
+    "ja": "確かに・もちろん",
+    "en": "certainly",
+    "usage": "確かさを示す、または丁寧に承諾する。",
+    "prompt": "You confidently confirm a claim in a polite manner.",
+    "form": "Adverb",
+    "question": "What adverb conveys confident, polite confirmation?"
+  },
+  "expr_1005": {
+    "ja": "そもそも・最初から話すと",
+    "en": "To begin with, ...",
+    "usage": "話の出発点・前提を示す。",
+    "prompt": "You introduce the original starting point of an explanation.",
+    "form": "Adverbial phrase",
+    "question": "What phrase introduces the first point of your explanation?"
+  },
+  "expr_1008": {
+    "ja": "〜するにつれて",
+    "en": "as ...",
+    "usage": "二つの変化が並行して進む。",
+    "prompt": "One change happens gradually alongside another change.",
+    "form": "Sentence pattern",
+    "question": "What linking word expresses two changes happening in parallel?"
+  },
+  "expr_1035": {
+    "ja": "〜以外に・〜を除いて",
+    "en": "other than ...",
+    "usage": "特定のものを除外する。",
+    "prompt": "You exclude one item while describing the remaining possibilities.",
+    "form": "Prepositional phrase",
+    "question": "What prepositional phrase excludes one item from the possibilities?"
+  },
+  "expr_1040": {
+    "ja": "〜する可能性が高い",
+    "en": "There's a good chance that ...",
+    "usage": "good は良い結果ではなく、可能性の高さを表す。",
+    "prompt": "You think a particular outcome is quite probable.",
+    "form": "Sentence pattern",
+    "question": "How would you introduce an outcome you believe is quite probable?"
+  },
+  "expr_1046": {
+    "ja": "どう対処すればよいか",
+    "en": "how to handle it",
+    "usage": "how + to + 動詞で、対処する方法を表す。",
+    "prompt": "You need advice about managing a difficult situation.",
+    "form": "Noun phrase",
+    "question": "What expression refers to the way of dealing with the problem?"
+  },
+  "expr_1053": {
+    "ja": "連絡を取る",
+    "en": "get in touch with someone",
+    "usage": "相手と接点を持ち、連絡する。",
+    "prompt": "You contact an old friend after some time without communication.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes making contact again?"
+  },
+  "expr_1072": {
+    "ja": "学んだことを実践に移す",
+    "en": "put what I've learned into practice",
+    "usage": "知識を実際の行動で使う。",
+    "prompt": "You apply knowledge to actual situations rather than merely studying it.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses applying your acquired knowledge in real life?"
+  },
+  "expr_1087": {
+    "ja": "時間とともに積み重なる",
+    "en": "add up over time",
+    "usage": "小さな経験や行動が重なり、後に大きな意味や効果を持つ。",
+    "prompt": "Small daily efforts gradually combine into a significant result.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes small efforts accumulating gradually?"
+  },
+  "expr_1088": {
+    "ja": "〜に…を思い出させる",
+    "en": "remind someone of ...",
+    "usage": "今の出来事から過去の経験や人を連想する。",
+    "prompt": "A smell brings an old family holiday back to someone's thoughts.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses a smell bringing an earlier experience to mind?"
+  },
+  "expr_1119": {
+    "ja": "時間がたてば〜",
+    "en": "with time, ...",
+    "usage": "時間の経過に伴い変化や改善が生じることを見込む。",
+    "prompt": "You reassure a beginner that gradual improvement will happen eventually.",
+    "form": "Adverbial phrase",
+    "question": "What phrase expresses that improvement will happen gradually?"
+  },
+  "expr_1137": {
+    "ja": "自分にご褒美をあげる",
+    "en": "treat yourself to ...",
+    "usage": "自分のために少し特別なものを買う・楽しむ。",
+    "prompt": "After hard work, you buy yourself something enjoyable as a reward.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses giving a personal reward after hard work?"
+  },
+  "expr_1180": {
+    "ja": "断続的に",
+    "en": "on and off",
+    "usage": "続けたり中断したりを繰り返す。",
+    "prompt": "An activity happens intermittently rather than continuously.",
+    "form": "Adverbial phrase",
+    "question": "What phrase expresses something happening intermittently?"
+  },
+  "expr_1184": {
+    "ja": "たまに",
+    "en": "once in a while",
+    "usage": "頻繁ではないが時々起こる。",
+    "prompt": "An activity happens occasionally but not regularly.",
+    "form": "Adverbial phrase",
+    "question": "What phrase expresses doing something occasionally?"
+  },
+  "expr_1198": {
+    "ja": "何かをして過ごす・手を動かしておく",
+    "en": "keep yourself busy",
+    "usage": "何かに取り組む状態を保ち、待ち時間や不安を紛らわせる。",
+    "prompt": "You fill your available hours with useful activities.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses occupying your time with activities?"
+  },
+  "expr_1201": {
+    "ja": "〜することを難しくする",
+    "en": "make it harder to ...",
+    "usage": "何かが行動や判断を難しくするという因果関係を述べる。",
+    "prompt": "A new obstacle increases the difficulty of completing your task.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses an increase in the difficulty of an action?"
+  },
+  "expr_1205": {
+    "ja": "〜する意思がある・応じてもよい",
+    "en": "be willing to ...",
+    "usage": "頼まれたことや新たな試みに応じる意思を表す。",
+    "prompt": "You are prepared to accept a request rather than refuse it.",
+    "form": "Adjective phrase",
+    "question": "What adjective phrase expresses readiness to accept a request?"
+  },
+  "expr_1210": {
+    "ja": "口コミで",
+    "en": "through word of mouth",
+    "usage": "人づてに情報が広まることを述べる。",
+    "prompt": "People learn about your business from other people's recommendations.",
+    "form": "Adverbial phrase",
+    "question": "What phrase describes information spreading by personal recommendations?"
+  },
+  "expr_1217": {
+    "ja": "なぜ〜かはっきりとは分からない",
+    "en": "I'm not entirely sure why ...",
+    "usage": "理由に心当たりはあっても、確信はないと伝える。",
+    "prompt": "You admit that the reason for something remains partly unclear.",
+    "form": "Sentence pattern",
+    "question": "How would you express uncertainty about the reason?"
+  },
+  "expr_1218": {
+    "ja": "Aというより、むしろBです",
+    "en": "It's not so much A as B.",
+    "usage": "Aにも当てはまる余地を残し、より正確な焦点をBに置く。",
+    "prompt": "You replace an initial description with a more accurate alternative.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern shifts the emphasis to a more accurate description?"
+  },
+  "expr_1242": {
+    "ja": "意外かもしれませんが、実は",
+    "en": "Believe it or not, ...",
+    "usage": "相手が驚きそうな事実を話し始める。",
+    "prompt": "You introduce a true fact that your listener may find surprising.",
+    "form": "Sentence opener",
+    "question": "How would you introduce a surprising but true fact?"
+  },
+  "expr_1256": {
+    "ja": "安心",
+    "en": "peace of mind",
+    "usage": "心配がなく落ち着いていられること。",
+    "prompt": "Knowing support is available allows you to stop worrying.",
+    "form": "Noun phrase",
+    "question": "What noun phrase names the state of being free from worry?"
+  },
+  "expr_1261": {
+    "ja": "〜に基づいている",
+    "en": "be based on ...",
+    "usage": "計画・判断・作品の土台となる情報を示す。",
+    "prompt": "A story draws its central ideas from real events.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses a story having its origin in real events?"
+  },
+  "expr_1273": {
+    "ja": "〜の妨げになる",
+    "en": "get in the way of ...",
+    "usage": "行動や目標を妨げる要因を説明する。",
+    "prompt": "An obstacle prevents you from completing an intended action.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes something obstructing your intended action?"
+  },
+  "expr_1278": {
+    "ja": "ときどき直接集まる",
+    "en": "get together in person from time to time",
+    "usage": "対面で会う機会を提案する。",
+    "prompt": "Colleagues occasionally meet physically rather than communicating only online.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes occasionally meeting face to face?"
+  },
+  "expr_1281": {
+    "ja": "たとえ〜でも",
+    "en": "even if + 文",
+    "usage": "仮の条件が起きても意思や結論が変わらないと述べる。",
+    "prompt": "You proceed despite a hypothetical difficulty that might occur.",
+    "form": "Conjunction",
+    "question": "What conjunction introduces a possible difficulty despite which you would proceed?"
+  },
+  "expr_1283": {
+    "ja": "〜を変えずに守る・貫く",
+    "en": "stick to ...",
+    "usage": "計画・予算・意見を守る。",
+    "prompt": "You continue following an agreed rule instead of changing your approach.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses continuing to follow a rule?"
+  },
+  "expr_1304": {
+    "ja": "〜のこととなると結構うるさい",
+    "en": "I'm pretty picky when it comes to ...",
+    "usage": "好みへのこだわりを冗談交じりに話す。",
+    "prompt": "You admit having demanding preferences about one particular subject.",
+    "form": "Sentence pattern",
+    "question": "How would you say you have demanding preferences about a topic?"
+  },
+  "expr_1305": {
+    "ja": "〜にはこだわりがある",
+    "en": "be particular about ...",
+    "usage": "好みや基準を細かく持っていると述べる。",
+    "prompt": "You strongly prefer certain details to be exactly right.",
+    "form": "Adjective phrase",
+    "question": "What adjective phrase expresses wanting certain details exactly right?"
+  },
+  "expr_1319": {
+    "ja": "〜するために必要な力・資質がある",
+    "en": "have what it takes to ...",
+    "usage": "能力・根気・適性があると評価する。",
+    "prompt": "You believe someone possesses the abilities required for a demanding role.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses possessing the abilities needed for a role?"
+  },
+  "expr_1320": {
+    "ja": "〜しながら",
+    "en": "while + 動詞ing",
+    "usage": "同じ主体が並行して行う活動を述べる。",
+    "prompt": "You describe two activities happening simultaneously.",
+    "form": "Conjunction",
+    "question": "What linking word introduces a simultaneous activity?"
+  },
+  "expr_1326": {
+    "ja": "これまで〜を続けている",
+    "en": "I've been + 動詞ing",
+    "usage": "過去から今にかけて続く活動を説明する。",
+    "prompt": "You describe an activity continuing from the past into the present.",
+    "form": "Sentence pattern",
+    "question": "What verb tense pattern expresses an activity continuing until now?"
+  },
+  "expr_1335": {
+    "ja": "試してみる",
+    "en": "give it a try",
+    "usage": "試すことを勧めたり決めたりする。",
+    "prompt": "You decide to attempt an unfamiliar activity once.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses attempting an activity once?"
+  },
+  "expr_1336": {
+    "ja": "〜するように見える",
+    "en": "seem to + 動詞の原形",
+    "usage": "様子から行動・気づきを推測する。",
+    "prompt": "You cautiously describe what someone's behavior appears to indicate.",
+    "form": "Verb phrase",
+    "question": "What verb pattern expresses an impression based on appearances?"
+  },
+  "expr_1339": {
+    "ja": "ストレスが軽くなる",
+    "en": "feel less stressed",
+    "usage": "以前より負担やストレスが軽くなったと述べる。",
+    "prompt": "You feel the pressure ease when colleagues help with your paperwork.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes experiencing a reduction in pressure?"
+  },
+  "expr_1342": {
+    "ja": "〜する時間を確保する",
+    "en": "make time to ...",
+    "usage": "忙しい中で活動の時間を作る。",
+    "prompt": "Despite a busy schedule, you deliberately reserve space for an important activity.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses deliberately reserving time for an activity?"
+  },
+  "expr_1347": {
+    "ja": "家事を分担する",
+    "en": "share the housework",
+    "usage": "夫婦などが協力して家事をする。",
+    "prompt": "Both partners contribute to cleaning and other domestic tasks.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes both partners contributing to domestic work?"
+  },
+  "expr_1348": {
+    "ja": "家事を割り振る",
+    "en": "split the chores",
+    "usage": "担当を決めて家事を分ける。",
+    "prompt": "You divide particular domestic tasks between two people.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes dividing specific domestic tasks?"
+  },
+  "expr_1352": {
+    "ja": "〜が気になる（興味）",
+    "en": "be curious about ...",
+    "usage": "知りたい・興味がある。",
+    "prompt": "You want to learn more because something interests you.",
+    "form": "Adjective phrase",
+    "question": "What adjective phrase expresses a desire to learn about something?"
+  },
+  "expr_1372": {
+    "ja": "いい意味で",
+    "en": "in a good way",
+    "usage": "誤解されそうな評価を好意的と補足する。",
+    "prompt": "You clarify that your unusual description is intended positively.",
+    "form": "Adverbial phrase",
+    "question": "What phrase clarifies that your description is meant positively?"
+  },
+  "expr_1374": {
+    "ja": "〜から気を紛らわせる",
+    "en": "take my mind off ...",
+    "usage": "心配事から一時的に意識を離す。",
+    "prompt": "An enjoyable activity temporarily distracts you from your worries.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes temporarily distracting yourself from worries?"
+  },
+  "expr_1408": {
+    "ja": "この季節になると",
+    "en": "This time of year, ...",
+    "usage": "毎年のこの時期の特徴を述べる。",
+    "prompt": "You describe something that regularly happens during this particular season.",
+    "form": "Sentence pattern",
+    "question": "What expression introduces a recurring event during the current season?"
+  },
+  "expr_1441": {
+    "ja": "〜のほかに",
+    "en": "aside from ...",
+    "usage": "何かに加えてほかにも。",
+    "prompt": "You introduce an exception or an additional item alongside those already mentioned.",
+    "form": "Prepositional phrase",
+    "question": "What prepositional phrase introduces an exception or an additional item?"
+  },
+  "expr_1453": {
+    "ja": "事前に予約する",
+    "en": "book ... in advance",
+    "usage": "予定の日より前に予約する。",
+    "prompt": "You reserve an appointment before the day you need it.",
+    "form": "Verb phrase",
+    "question": "What verb phrase expresses reserving an appointment ahead of time?"
+  },
+  "expr_1456": {
+    "ja": "頭をスッキリさせる",
+    "en": "clear my head",
+    "usage": "疲れや考え事から離れて思考を整理する。",
+    "prompt": "A short walk helps your confused thoughts become orderly again.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes making your thoughts more orderly?"
+  },
+  "expr_1457": {
+    "ja": "問題から一歩引く",
+    "en": "take a step back from ...",
+    "usage": "いったん離れて落ち着いて見直す。",
+    "prompt": "You gain perspective by temporarily disengaging from a difficult issue.",
+    "form": "Verb phrase",
+    "question": "What verb phrase describes temporarily disengaging to gain perspective?"
+  },
+  "expr_1493": {
+    "ja": "結構長い間〜している",
+    "en": "I've been ... for quite a long time.",
+    "usage": "過去から今まで続く活動。",
+    "prompt": "You describe a state continuing through a substantial period until the present.",
+    "form": "Sentence pattern",
+    "question": "What sentence pattern describes a state that has continued until now?"
+  },
+  "expr_1494": {
+    "ja": "〜次第だと思う",
+    "en": "I guess it depends on ...",
+    "usage": "条件次第だと柔らかく答える。",
+    "prompt": "You cautiously say the answer varies according to a particular condition.",
+    "form": "Sentence pattern",
+    "question": "How would you cautiously say your answer varies with the circumstances?"
+  },
+  "expr_0714": {
+    "ja": "〜で起こる・展開する",
+    "en": "take place in ...",
+    "usage": "出来事や物語がその場所で起こる。",
+    "prompt": "You describe the location where the story's events occur.",
+    "form": "Verb phrase · Idiom",
+    "question": "What verb phrase describes where the events of a story happen?"
+  },
+  "expr_1966": {
+    "ja": "ものすごく時間がかかる",
+    "en": "take forever",
+    "usage": "take forever to + 動詞原形。予想以上に長い時間がかかることを、口語でやや誇張して表す。",
+    "prompt": "Revising your draft takes much longer than you can stand.",
+    "form": "Verb phrase",
+    "question": "What informal verb phrase emphasizes an extremely long duration?"
+  },
+  "expr_0001": {
+    "ja": "認識・知覚",
+    "en": "perception",
+    "usage": "外界をどう受け取り、解釈するか。知覚と認識の中間。",
+    "prompt": "Two people interpret the same event in very different ways.",
+    "form": "Noun",
+    "question": "What noun describes the way someone interprets what they experience?"
+  },
+  "expr_0002": {
+    "ja": "認識・知覚",
+    "en": "awareness",
+    "usage": "存在や問題に気づいている状態。",
+    "prompt": "Knowing that litter is a problem for rivers and wildlife.",
+    "form": "Noun",
+    "question": "What noun names the state of recognizing an issue exists?"
+  }
+}

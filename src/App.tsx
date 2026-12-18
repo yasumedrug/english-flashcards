@@ -5,6 +5,7 @@ import EditNoteDialog from './EditNoteDialog'
 import Icon from './Icons'
 import { partOfSpeech } from './partOfSpeech'
 import { scenarioFor, registerLabels } from './scenarios'
+import { scenarioQuestion } from './scenarioQuestions'
 import CardIllustration from './CardIllustration'
 import Collocations from './Collocations'
 import StudyHistory from './StudyHistory'
@@ -260,6 +261,7 @@ export default function App() {
           <article className={`flashcard has-illustration scenario-card${revealed ? ' is-revealed' : ''}`}>
             <p className="scenario-form">{scenario.form}</p>
             <h2 className="scenario-prompt">{scenario.prompt}</h2>
+            <p className="scenario-question">{scenarioQuestion(candidate.note.card_id, scenario)}</p>
             <CardIllustration key={candidate.note.card_id} note={candidate.note} />
             {revealed && <div className="answer"><span className="answer-label">ONE EXPRESSION TO PRACTISE</span><h3>{candidate.note.en}</h3><p className="answer-translation">{candidate.note.ja}</p><span className="usage-register">{registerLabels[scenario.register]}</span><p className="hint">別の自然な言い方もあります。このカードの表現を思い出せたかで評価してください。</p>
               <div className="context"><span>{candidate.note.scene}</span><span className="part-of-speech">品詞・種類: {partOfSpeech(candidate.note)}</span>{candidate.note.tag && <span>{candidate.note.tag}</span>}{editedIds.has(candidate.note.card_id) && <span className="edited-badge">編集済み</span>}</div>
