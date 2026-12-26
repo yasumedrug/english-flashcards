@@ -7310,5 +7310,13 @@
     "prompt": "Daily practice feels slow now, but it pays off over time.",
     "form": "Adverbial phrase",
     "question": "What time phrase emphasizes an eventual benefit over an extended period?"
+  },
+  "expr_0073": {
+    "ja": "少し違う・ちょっと違う",
+    "en": "a bit different",
+    "usage": "やり方や結果などを比べて、小さな違いを伝えるとき。",
+    "prompt": "A woman sorts the picture cards in a way you didn't expect.",
+    "form": "Adjective phrase",
+    "question": "How would you say her method is only slightly unlike the usual one?"
   }
 }

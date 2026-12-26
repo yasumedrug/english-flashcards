@@ -1327,16 +1327,16 @@
   },
   "expr_0073": {
     "context": {
-      "ja": "発達特性への表現",
+      "ja": "少し違う・ちょっと違う",
       "en": "a bit different",
-      "usage": "普通と少し違う、を柔らかく言う。",
-      "prompt": "You gently describe a child whose way of thinking differs from others.",
+      "usage": "やり方や結果などを比べて、小さな違いを伝えるとき。",
+      "prompt": "A woman sorts the picture cards in a way you didn't expect.",
       "form": "Adjective phrase",
       "register": "daily"
     },
     "imageSha256": "9d4f89164ae24cb38f45581051f0575cb13aa018ba1976be0f0a8a96673d7d73",
-    "reviewedAt": "2026-11-15T01:11:34.275048+00:00",
-    "method": "visual_context_audit"
+    "reviewedAt": "2026-12-26T22:05:02.235189+00:00",
+    "method": "visual_card_context_review"
   },
   "expr_0074": {
     "context": {

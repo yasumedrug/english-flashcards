@@ -89,7 +89,7 @@
     "expr_0070": {"priority": "P1", "ja": "常に", "en": "constantly", "usage": "頻繁に・絶えず。会話で自然。"},
     "expr_0071": {"priority": "P3", "ja": "振り返りの", "en": "retrospective", "usage": "過去を振り返って分析する。"},
     "expr_0072": {"priority": "P1", "ja": "便利さ・利便性", "en": "convenience", "usage": "家電などのおかげで生活の手間が減り、楽になる点を話す。"},
-    "expr_0073": {"priority": "P2", "ja": "発達特性への表現", "en": "a bit different", "usage": "普通と少し違う、を柔らかく言う。"},
+    "expr_0073": {"priority": "P2", "ja": "少し違う・ちょっと違う", "en": "a bit different", "usage": "やり方や結果などを比べて、小さな違いを伝えるとき。"},
     "expr_0074": {"priority": "P2", "ja": "育む", "en": "foster", "usage": "成長・関係・態度を促して育てる。"},
     "expr_0075": {"priority": "P3", "ja": "描く・示す", "en": "portray", "usage": "人・状況をある見方で描写する。"},
     "expr_0076": {"priority": "P3", "ja": "説明する・図示する", "en": "illustrate", "usage": "例・図・説明で分かりやすく示す。"},

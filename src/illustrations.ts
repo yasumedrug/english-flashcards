@@ -406,7 +406,7 @@ export const illustrationSources: Record<string, { ja: string; en: string }> = {
     "en": "convenience"
   },
   "expr_0073": {
-    "ja": "発達特性への表現",
+    "ja": "少し違う・ちょっと違う",
     "en": "a bit different"
   },
   "expr_0074": {
