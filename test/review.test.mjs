@@ -3,8 +3,9 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { createEmptyCard, Rating } from 'ts-fsrs'
 
-const { cardKey, createBackup, db, getEffectiveNotes, getTodayPlan, importTsv, rateCard, reconcileReviewCards, resetNoteEdits, restoreBackup, saveNoteEdits, scheduler } = await import('../src/data.ts')
+const { cardKey, createBackup, db, getEffectiveNotes, getTodayPlan, importTsv, rateCard, reconcileReviewCards, resetNoteEdits, restoreBackup, saveNoteEdits } = await import('../src/data.ts')
 
+const { legacyScheduler: scheduler, studyStart } = await import('../src/studyClock.ts')
 const { illustrationSources } = await import('../src/illustrations.ts')
 const { scenarioSources } = await import('../src/scenarios.ts')
 
@@ -86,11 +87,8 @@ test('rating writes both the FSRS state and append-only logs, and later ratings 
   assert.equal(second?.fsrsCard.reps, 2)
   assert.equal(await db.reviewLogs.where('cardId').equals(first.cardId).count(), 2)
   assert.ok(secondDue > first.fsrsCard.due)
-  assert.ok(second.fsrsCard.scheduled_days >= 2)
-  const tomorrowAt = new Date(Date.now() + 24 * 60 * 60_000)
-  assert.ok(secondDue > tomorrowAt)
-  const tomorrow = await getTodayPlan(tomorrowAt)
-  assert.notEqual(tomorrow.candidate?.note.card_id, current.card_id)
+  assert.equal(second.fsrsCard.scheduled_days, 1)
+  assert.deepEqual(secondDue, studyStart(second.fsrsCard.last_review, 1))
 })
 
 test('card wording edits survive source updates and backups without changing review history; reset restores the source', async () => {

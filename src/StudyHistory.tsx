@@ -1,3 +1,4 @@
+import { studyStart } from './studyClock'
 import { useMemo, useState } from 'react'
 import { dateKey, type Note, type ReviewLog } from './data'
 
@@ -6,13 +7,13 @@ type HistoryEntry = { lastReview: number; count: number }
 
 export default function StudyHistory({ logs, notes }: { logs: ReviewLog[]; notes: Note[] }) {
   const [selectedDay, setSelectedDay] = useState('')
-  const today = dateKey(new Date())
+  const today = dateKey(studyStart(new Date()))
   const byDay = useMemo(() => {
     const days = new Map<string, Map<string, HistoryEntry>>()
     for (const log of logs) {
       const reviewedAt = new Date(log.reviewedAt)
       if (!Number.isFinite(+reviewedAt)) continue
-      const day = dateKey(reviewedAt)
+      const day = dateKey(studyStart(reviewedAt))
       const entries = days.get(day) ?? new Map<string, HistoryEntry>()
       const noteId = log.noteId || log.cardId
       const previous = entries.get(noteId)

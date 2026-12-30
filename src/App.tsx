@@ -1,6 +1,7 @@
+import { availableAt, maxReviewDays, nextReview, studyDaysBetween, studyStart, targetRetention } from './studyClock'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { createEmptyCard, Rating, type Card } from 'ts-fsrs'
-import { cardKey, createBackup, dateKey, db, defaultSettings, getEffectiveNotes, getTodayPlan, importTsv, loadSettings, rateCard, reconcileReviewCards, resetNoteEdits, restoreBackup, saveNoteEdits, scheduler, type EditableNoteContent, type Mode, type Note, type ReviewCard, type ReviewLog, type ReviewRating, type Settings, type TodayPlan } from './data'
+import { cardKey, createBackup, dateKey, db, defaultSettings, getEffectiveNotes, getTodayPlan, importTsv, loadSettings, rateCard, reconcileReviewCards, resetNoteEdits, restoreBackup, saveNoteEdits, type EditableNoteContent, type Mode, type Note, type ReviewCard, type ReviewLog, type ReviewRating, type Settings, type TodayPlan } from './data'
 import EditNoteDialog from './EditNoteDialog'
 import Icon from './Icons'
 import { partOfSpeech } from './partOfSpeech'
@@ -25,6 +26,8 @@ const directionOptions: { id: Mode; label: string }[] = [
 ]
 
 function nextLabel(date: Date) {
+  const days = studyDaysBetween(new Date(), date)
+  if (days > 0) return days === 1 ? '次: 明日' : `次: ${days}日後`
   const minutes = Math.max(1, Math.round((+date - Date.now()) / 60000))
   if (minutes < 60) return `次: ${minutes}分後`
   if (minutes < 1440) return `次: ${Math.round(minutes / 60)}時間後`
@@ -63,8 +66,8 @@ export default function App() {
     setSuspendedIds(new Set(suspended.map(item => item.noteId)))
     setEditedIds(new Set(overrides.map(item => item.noteId)))
     setSettings(savedSettings)
-    const days = new Set(logs.map(log => dateKey(new Date(log.reviewedAt))))
-    let cursor = new Date()
+    const days = new Set(logs.map(log => dateKey(studyStart(new Date(log.reviewedAt)))))
+    const cursor = studyStart(new Date())
     if (!days.has(dateKey(cursor))) cursor.setDate(cursor.getDate() - 1)
     let streak = 0
     while (days.has(dateKey(cursor))) { streak++; cursor.setDate(cursor.getDate() - 1) }
@@ -88,13 +91,50 @@ export default function App() {
     return () => { alive = false }
   }, [])
 
+  // Refresh on rollover or when returning to a waiting queue. Never swap
+  // a question while the learner is answering it.
+  useEffect(() => {
+    if (!plan || busy || editingNote || (page !== 'today' && (page !== 'study' || plan.candidate))) return
+    const wake = plan.nextStep && plan.complete
+      ? new Date(+plan.nextStep - 20 * 60000)
+      : plan.nextStep ?? plan.rollover
+    const update = () => {
+      if (!document.hidden && Date.now() >= +wake) {
+        void refresh().catch(() => setMessage('学習予定を更新できませんでした'))
+      }
+    }
+    const timer = window.setTimeout(update, Math.max(0, +wake - Date.now()) + 50)
+    document.addEventListener('visibilitychange', update)
+    return () => {
+      window.clearTimeout(timer)
+      document.removeEventListener('visibilitychange', update)
+    }
+  }, [plan, page, busy, editingNote])
+
   const candidate = plan?.candidate ?? null
+  const doneTitle = plan?.nextStep ? '次の反復を待っています' : '今日の分は終了です'
+  const doneText = plan?.nextStep ? `次回予定 ${fullDate(plan.nextStep)}` : plan?.due
+    ? `今日の上限に達しました。残りの復習 ${plan.due}枚は翌日以降に出題します。`
+    : 'お疲れさまでした。また明日、少しずつ続けましょう。'
   const scenario = candidate ? scenarioFor(candidate.note) : null
+  const [previewDay, setPreviewDay] = useState(0)
+  useEffect(() => {
+    if (!revealed || page !== 'study') return
+    const rollover = +studyStart(new Date(), 1)
+    const update = () => setPreviewDay(Date.now())
+    const timer = window.setTimeout(update, rollover - Date.now() + 50)
+    document.addEventListener('visibilitychange', update)
+    return () => {
+      window.clearTimeout(timer)
+      document.removeEventListener('visibilitychange', update)
+    }
+  }, [revealed, page, previewDay])
   const preview = useMemo(() => {
-    if (!candidate) return null
-    const card = candidate.review?.fsrsCard ?? createEmptyCard<Card>()
-    return Object.fromEntries(ratings.map(item => [item.value, scheduler.next(card, new Date(), item.value).card.due])) as Record<Rating, Date>
-  }, [candidate])
+    if (!candidate || !revealed) return null
+    const now = new Date()
+    const card = candidate.review?.fsrsCard ?? createEmptyCard<Card>(now)
+    return Object.fromEntries(ratings.map(item => [item.value, nextReview(card, now, item.value).due])) as Record<Rating, Date>
+  }, [candidate, revealed, previewDay])
 
   async function answer(rating: ReviewRating) {
     if (!candidate || busy) return
@@ -247,8 +287,8 @@ export default function App() {
       {page === 'today' && <section className="page">
         <p className="eyebrow">TODAY'S PRACTICE</p><h1>今日の学習</h1><p className="intro">少しずつ、確実に覚えていきましょう。</p>
         <div className="hero-card"><div className="hero-top"><div><span className="label">今日の進捗</span><strong>{plan?.studied ?? 0}<small> / {plan?.totalLimit ?? 40}</small></strong></div><span className="percent">{progress}%</span></div><div className="progress-track"><div style={{ width: `${progress}%` }} /></div><div className="hero-bottom"><span>復習待ち <b>{plan?.due ?? 0}</b></span><span>新規枠 <b>{Math.max(0, (plan?.newLimit ?? 8) - (plan?.newStudied ?? 0))}</b></span></div></div>
-        <div className="stat-grid"><div><span>今日の学習</span><strong>{plan?.studied ?? 0}</strong><small>件</small></div><div><span>連続学習</span><strong>{streak}</strong><small>日</small></div><div><span>累計レビュー</span><strong>{reviewLogs.length}</strong><small>回</small></div></div>
-        {plan?.complete ? <div className="done"><span className="done-icon"><Icon name="check" /></span><h2>今日の分は終了です</h2><p>お疲れさまでした。次の復習をお楽しみに。</p></div> : <button className="primary start" onClick={() => { setRevealed(false); startRef.current = Date.now(); setPage('study') }}>学習を始める <Icon name="forward" /></button>}
+        <div className="stat-grid"><div><span>今日の学習</span><strong>{plan?.studied ?? 0}</strong><small>枚</small></div><div><span>連続学習</span><strong>{streak}</strong><small>日</small></div><div><span>累計レビュー</span><strong>{reviewLogs.length}</strong><small>回</small></div></div>
+        {plan?.complete ? <div className="done"><span className="done-icon"><Icon name="check" /></span><h2>{doneTitle}</h2><p>{doneText}</p></div> : <button className="primary start" onClick={() => { setRevealed(false); startRef.current = Date.now(); setPage('study') }}>学習を始める <Icon name="forward" /></button>}
         <StudyHistory logs={reviewLogs} notes={notes} />
         <p className="hint">イラスト付きカード {illustratedNotes.length}件が学習対象です。オフラインでも学習できます。</p>
         <p className="hint">全{activeNotes.length}件のカードと学習記録を保存しています。イラスト待ちのカードも、追加後は続きから復習できます。</p>
@@ -256,7 +296,7 @@ export default function App() {
       {page === 'study' && <section className="page study-page">
         <div className="study-heading"><button className="text-button" onClick={() => setPage('today')}><Icon name="back" />今日へ</button><span>{plan?.studied ?? 0} / {plan?.totalLimit ?? 40}</span></div>
 
-        {!candidate || !scenario ? <div className="done"><span className="done-icon"><Icon name="check" /></span><h2>今日の分は終了です</h2><p>また明日、少しずつ続けましょう。</p><button className="primary" onClick={() => setPage('today')}>今日の画面へ</button></div> : <>
+        {!candidate || !scenario ? <div className="done"><span className="done-icon"><Icon name="check" /></span><h2>{doneTitle}</h2><p>{doneText}</p><button className="primary" onClick={() => setPage('today')}>今日の画面へ</button></div> : <>
           <div className="card-type"><span>{candidate.isNew ? 'NEW' : 'REVIEW'}</span><span>Situation → English</span><button className="edit-card-button" type="button" disabled={busy} onClick={openEditor}><Icon name="edit" />編集</button></div>
           <article className={`flashcard has-illustration scenario-card${revealed ? ' is-revealed' : ''}`}>
             <p className="scenario-form">{scenario.form}</p>
@@ -290,12 +330,12 @@ export default function App() {
           {(!illustrationPath(browseNote) || !scenarioFor(browseNote)) && <p className="hint">イラストまたは状況文の確認待ちのため学習対象外です。学習記録は保持しています。日本語・英語・使い所を編集した場合も、内容を確認するまで対象外になります。</p>}
           {scenarioFor(browseNote) && <p><span className="usage-register">{registerLabels[scenarioFor(browseNote)!.register]}</span></p>}
           <button className="secondary" disabled={busy} onClick={() => { setEditingNote(browseNote); setBrowseNote(null) }}><Icon name="edit" />カードを編集</button>
-          <div className="review-status"><b>学習記録</b>{directionOptions.filter(option => option.id !== 'mixed').map(option => { const review = reviewCards.find(card => card.cardId === cardKey(browseNote.card_id, option.id as 'ja_to_en' | 'en_to_ja')); return <p key={option.id}>{option.label}: {review ? `${review.fsrsCard.reps}回 · 次回 ${fullDate(review.fsrsCard.due)}` : '未学習'}</p> })}</div>
+          <div className="review-status"><b>学習記録</b>{directionOptions.filter(option => option.id !== 'mixed').map(option => { const review = reviewCards.find(card => card.cardId === cardKey(browseNote.card_id, option.id as 'ja_to_en' | 'en_to_ja')); return <p key={option.id}>{option.label}: {review ? `${review.fsrsCard.reps}回 · 次回 ${fullDate(review.direction === 'ja_to_en' ? availableAt(review.fsrsCard, new Date(review.fsrsCard.due)) : review.fsrsCard.due)}` : '未学習'}</p> })}</div>
           <div className="modal-actions"><button onClick={() => speak(browseNote.en)}><Icon name="volume" />読み上げ</button><button onClick={() => { const next = found[(browseIndex + 1) % found.length]; setBrowseNote(next); setBrowseIndex((browseIndex + 1) % found.length) }}>次へ<Icon name="forward" /></button></div>
           <button className="secondary" disabled={busy} onClick={() => suspendedIds.has(browseNote.card_id) ? resumeNote(browseNote.card_id) : suspendNote(browseNote.card_id)}>{suspendedIds.has(browseNote.card_id) ? '学習に戻す' : '今後表示しない'}</button>
         </div></div>}
       </section>}
-      {page === 'settings' && <section className="page"><p className="eyebrow">PREFERENCES & DATA</p><h1>設定とデータ</h1><p className="intro">自分のペースに合わせて調整できます。</p><div className="panel"><h2>学習ペース</h2><label className="field"><span>新規カード / 日</span><input type="number" min="0" max="100" inputMode="numeric" value={settings.newLimit} onChange={e => setSettings({ ...settings, newLimit: Number(e.target.value) })} onBlur={() => saveSettings(settings)} /></label><label className="field"><span>総学習数 / 日</span><input type="number" min="1" max="500" inputMode="numeric" value={settings.totalLimit} onChange={e => setSettings({ ...settings, totalLimit: Number(e.target.value) })} onBlur={() => saveSettings(settings)} /></label><p className="field-help">入力後、欄の外をタップすると保存されます。</p></div><div className="panel"><h2>学習形式</h2><p className="panel-copy">短い英語の状況文とイラストから、英語表現を思い出します。形式ラベルを表面に、使う場面の3分類を解答に表示します。</p><p className="panel-copy">従来の日本語→英語の復習予定を引き継いでいます。英語→日本語の記録も保存・バックアップされ、カード詳細で確認できます。</p><p className="panel-copy">分類は日常生活で使う／ややフォーマル／文書・プレゼン中心。「中心」は会話で使用できないという意味ではありません。</p></div><div className="panel"><h2>カードデータ</h2><p className="panel-copy">TSVを更新したら、ここから再読み込みしてください。自分で編集した文言と学習履歴は保持されます。</p><button className="secondary" disabled={busy} onClick={reload}>データを更新</button></div><div className="panel"><h2>バックアップ</h2><p className="panel-copy">機種変更やブラウザデータ消失に備えて、定期的に保存してください。文言の編集内容も含まれます。</p><button className="secondary" onClick={exportBackup}>JSONを書き出す</button><button className="secondary" onClick={() => fileRef.current?.click()}>JSONから復元</button><input ref={fileRef} className="sr-only" type="file" accept="application/json,.json" onChange={e => onRestore(e.target.files?.[0])} /></div></section>}
+      {page === 'settings' && <section className="page"><p className="eyebrow">PREFERENCES & DATA</p><h1>設定とデータ</h1><p className="intro">自分のペースに合わせて調整できます。</p><div className="panel"><h2>学習ペース</h2><p className="panel-copy">会話練習向けの復習設定です。目標記憶保持率は{Math.round(targetRetention * 100)}%、復習間隔は最長{maxReviewDays}日です。</p><label className="field"><span>新規カード / 日</span><input type="number" min="0" max="100" inputMode="numeric" value={settings.newLimit} onChange={e => setSettings({ ...settings, newLimit: Number(e.target.value) })} onBlur={() => saveSettings(settings)} /></label><label className="field"><span>新規＋復習の上限 / 日</span><input type="number" min="1" max="500" inputMode="numeric" value={settings.totalLimit} onChange={e => setSettings({ ...settings, totalLimit: Number(e.target.value) })} onBlur={() => saveSettings(settings)} /></label><p className="field-help">朝4時に日付が切り替わります。同じカードの反復は上限に含みません。ほかの課題がなくなると、20分以内の反復を前倒しします。入力後、欄の外をタップすると保存されます。</p></div><div className="panel"><h2>学習形式</h2><p className="panel-copy">短い英語の状況文とイラストから、英語表現を思い出します。形式ラベルを表面に、使う場面の3分類を解答に表示します。</p><p className="panel-copy">従来の日本語→英語の復習予定を引き継いでいます。英語→日本語の記録も保存・バックアップされ、カード詳細で確認できます。</p><p className="panel-copy">分類は日常生活で使う／ややフォーマル／文書・プレゼン中心。「中心」は会話で使用できないという意味ではありません。</p></div><div className="panel"><h2>カードデータ</h2><p className="panel-copy">TSVを更新したら、ここから再読み込みしてください。自分で編集した文言と学習履歴は保持されます。</p><button className="secondary" disabled={busy} onClick={reload}>データを更新</button></div><div className="panel"><h2>バックアップ</h2><p className="panel-copy">機種変更やブラウザデータ消失に備えて、定期的に保存してください。文言の編集内容も含まれます。</p><button className="secondary" onClick={exportBackup}>JSONを書き出す</button><button className="secondary" onClick={() => fileRef.current?.click()}>JSONから復元</button><input ref={fileRef} className="sr-only" type="file" accept="application/json,.json" onChange={e => onRestore(e.target.files?.[0])} /></div></section>}
     </main>
     {editingNote && <EditNoteDialog note={editingNote} hasEdits={editedIds.has(editingNote.card_id)} busy={busy} onClose={closeEditor} onSave={saveEditor} onReset={resetEditor} />}
     <nav className="bottom-nav" aria-label="メインメニュー">{([{ id: 'today', icon: 'today', label: '今日' }, { id: 'study', icon: 'study', label: '学習' }, { id: 'browse', icon: 'browse', label: '探す' }, { id: 'settings', icon: 'settings', label: '設定' }] as const).map(item => <button key={item.id} className={page === item.id ? 'active' : ''} onClick={() => { setPage(item.id); setBrowseNote(null); if (item.id === 'study') { setRevealed(false); startRef.current = Date.now() } }}><span className="nav-icon"><Icon name={item.icon} /></span><small>{item.label}</small></button>)}</nav>

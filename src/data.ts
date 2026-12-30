@@ -1,5 +1,6 @@
+import { availableAt, inSteps, legacyScheduler, nextReview, scheduler, studyStart } from './studyClock.ts'
 import Dexie, { type EntityTable } from 'dexie'
-import { createEmptyCard, fsrs, type Card, type Rating } from 'ts-fsrs'
+import { createEmptyCard, type Card, type Rating } from 'ts-fsrs'
 import { assertRecallHints } from './recallHints.ts'
 import { illustrationPath } from './illustrations.ts'
 import { scenarioFor } from './scenarios.ts'
@@ -20,7 +21,7 @@ export type ReviewCard = { cardId: string; noteId: string; direction: Direction;
 export type ReviewLog = {
   id?: number; cardId: string; noteId: string; direction: Direction;
   reviewedAt: string; rating: ReviewRating; responseTimeMs: number;
-  previousDue: string | null; nextDue: string
+  previousDue: string | null; nextDue: string; elapsedStudyDays?: number; scheduleProfile?: 'speaking-v1'
 }
 export type Settings = { id: 'main'; newLimit: number; totalLimit: number; mode: Mode; jaRatio: number; shuffleSeed?: number }
 export type ImportMetadata = { id: 'cards'; importedAt: string; count: number; sourceVersion: string }
@@ -63,7 +64,7 @@ class CardsDB extends Dexie {
   }
 }
 export const db = new CardsDB()
-export const scheduler = fsrs()
+export { scheduler } from './studyClock.ts'
 export const defaultSettings: Settings = { id: 'main', newLimit: 8, totalLimit: 40, mode: 'ja_to_en', jaRatio: 70 }
 export const cardKey = (noteId: string, direction: Direction) => `${noteId}:${direction}`
 export const dateKey = (date: Date) => [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-')
@@ -82,7 +83,12 @@ function replayLogs(logs: ReviewLog[]): Card | null {
   const ordered = [...logs].sort((a, b) => +new Date(a.reviewedAt) - +new Date(b.reviewedAt) || (a.id ?? 0) - (b.id ?? 0))
   if (!ordered.length) return null
   let card = createEmptyCard<Card>(new Date(ordered[0].reviewedAt))
-  for (const log of ordered) card = scheduler.next(card, new Date(log.reviewedAt), log.rating).card
+  for (const log of ordered) {
+    const time = new Date(log.reviewedAt)
+    card = log.elapsedStudyDays === undefined
+      ? legacyScheduler.next(card, time, log.rating).card
+      : nextReview(card, time, log.rating, log.elapsedStudyDays, log.scheduleProfile === 'speaking-v1' ? scheduler : legacyScheduler)
+  }
   const loggedDue = validDate(ordered.at(-1)?.nextDue)
   return loggedDue ? { ...card, due: loggedDue } : card
 }
@@ -173,13 +179,17 @@ export async function loadSettings(): Promise<Settings> {
 }
 
 export type Candidate = { note: Note; direction: Direction; review?: ReviewCard; isNew: boolean }
-export type TodayPlan = { candidate: Candidate | null; due: number; newAvailable: number; studied: number; newStudied: number; totalLimit: number; newLimit: number; complete: boolean }
+export type TodayPlan = { rollover: Date; nextStep?: Date; candidate: Candidate | null; due: number; newAvailable: number; studied: number; newStudied: number; totalLimit: number; newLimit: number; complete: boolean }
 
 export async function getTodayPlan(now = new Date(), avoidCardId?: string): Promise<TodayPlan> {
   const [settings, notes, cards, logs, suspended] = await Promise.all([loadSettings(), getEffectiveNotes(), db.reviewCards.toArray(), db.reviewLogs.toArray(), db.suspendedNotes.toArray()])
-  const day = dateKey(now)
-  const todayLogs = logs.filter(log => dateKey(new Date(log.reviewedAt)) === day)
-  const studied = todayLogs.length
+  const start = studyStart(now)
+  const tomorrow = studyStart(now, 1)
+  const todayLogs = logs.filter(log => {
+    const time = new Date(log.reviewedAt)
+    return time >= start && time < tomorrow
+  })
+  const studied = new Set(todayLogs.map(log => log.cardId)).size
   const newStudied = todayLogs.filter(log => log.previousDue === null).length
   const suspendedIds = new Set(suspended.map(item => item.noteId))
   // Availability is a read-only view: retain every note, FSRS state and log so
@@ -201,7 +211,13 @@ export async function getTodayPlan(now = new Date(), avoidCardId?: string): Prom
   }
   const eligible = [...cardById.values()].filter(card => directions.includes(card.direction) && byId.has(card.noteId))
   const dueAt = (card: ReviewCard) => validDate(latestLog.get(card.cardId)?.nextDue) ?? validDate(card.fsrsCard.due) ?? new Date(0)
-  const dueCards = eligible.map(card => ({ card, due: dueAt(card) }))
+  const scheduled = eligible.map(card => ({
+    card, due: availableAt(card.fsrsCard, dueAt(card)),
+    step: inSteps(card.fsrsCard) && !!card.fsrsCard.last_review && new Date(card.fsrsCard.last_review) >= start,
+  }))
+  const steps = scheduled.filter(item => item.step && item.due < tomorrow)
+    .sort((a, b) => +a.due - +b.due)
+  const dueCards = scheduled.filter(item => !item.step)
     .filter(item => item.due <= now)
     .map(item => ({ ...item, rank: learningRank(byId.get(item.card.noteId)!) }))
     .sort((a, b) => a.rank - b.rank || (settings.shuffleSeed
@@ -226,25 +242,31 @@ export async function getTodayPlan(now = new Date(), avoidCardId?: string): Prom
     const target: Direction = jaToday < desiredJa ? 'ja_to_en' : 'en_to_ja'
     return choices.find(item => item.direction === target) ?? choices[0]
   }
-  const due = dueCards.length
+  const due = dueCards.length + steps.filter(item => item.due <= now).length
   const newAvailable = unseen.length
   let candidate: Candidate | null = null
-  if (studied < settings.totalLimit) {
+  const asReview = (review: ReviewCard): Candidate => ({
+    note: byId.get(review.noteId)!, direction: review.direction, review, isNew: false,
+  })
+  const firstStep = steps.find(item => item.due <= now && item.card.cardId !== avoidCardId) ?? steps[0]
+  if (firstStep && firstStep.due <= now) candidate = asReview(firstStep.card)
+  else if (studied < settings.totalLimit) {
     const review = chooseDirection(dueCards
       .filter(item => !avoidCardId || item.rank === dueCards[0].rank)
       .map(item => item.card))
-    if (review) candidate = { note: byId.get(review.noteId)!, direction: review.direction, review, isNew: false }
+    if (review) candidate = asReview(review)
     else if (newStudied < settings.newLimit && unseen.length) {
       const rank = newLearningRank(unseen[0].note)
       // Skipping the current card during shuffle must stay within its priority tier.
       candidate = chooseDirection(avoidCardId ? unseen.filter(item => newLearningRank(item.note) === rank) : unseen) ?? null
     }
   }
-  return { candidate, due, newAvailable, studied, newStudied, totalLimit: settings.totalLimit, newLimit: settings.newLimit, complete: !candidate }
+  // Learn ahead only when no ordinary review or new card is available.
+  if (!candidate && firstStep && +firstStep.due - +now <= 20 * 60000) candidate = asReview(firstStep.card)
+  return { rollover: tomorrow, nextStep: steps.find(item => item.due > now)?.due, candidate, due, newAvailable, studied, newStudied, totalLimit: settings.totalLimit, newLimit: settings.newLimit, complete: !candidate }
 }
 
-export async function rateCard(candidate: Candidate, rating: ReviewRating, responseTimeMs: number): Promise<Date> {
-  const now = new Date()
+export async function rateCard(candidate: Candidate, rating: ReviewRating, responseTimeMs: number, now = new Date()): Promise<Date> {
   return db.transaction('rw', db.reviewCards, db.reviewLogs, async () => {
     const cardId = cardKey(candidate.note.card_id, candidate.direction)
     const saved = await db.reviewCards.get(cardId)
@@ -252,10 +274,10 @@ export async function rateCard(candidate: Candidate, rating: ReviewRating, respo
     const prior = history.length && reviewNeedsRepair(saved, history)
       ? { cardId, noteId: candidate.note.card_id, direction: candidate.direction, fsrsCard: replayLogs(history)! }
       : saved
-    const result = scheduler.next(prior?.fsrsCard ?? createEmptyCard<Card>(now), now, rating)
-    await db.reviewCards.put({ cardId, noteId: candidate.note.card_id, direction: candidate.direction, fsrsCard: result.card })
-    await db.reviewLogs.add({ cardId, noteId: candidate.note.card_id, direction: candidate.direction, reviewedAt: now.toISOString(), rating, responseTimeMs, previousDue: prior ? new Date(prior.fsrsCard.due).toISOString() : null, nextDue: new Date(result.card.due).toISOString() })
-    return new Date(result.card.due)
+    const next = nextReview(prior?.fsrsCard ?? createEmptyCard<Card>(now), now, rating)
+    await db.reviewCards.put({ cardId, noteId: candidate.note.card_id, direction: candidate.direction, fsrsCard: next })
+    await db.reviewLogs.add({ cardId, noteId: candidate.note.card_id, direction: candidate.direction, reviewedAt: now.toISOString(), rating, responseTimeMs, previousDue: prior ? new Date(prior.fsrsCard.due).toISOString() : null, nextDue: next.due.toISOString(), elapsedStudyDays: next.elapsed_days, scheduleProfile: 'speaking-v1' })
+    return next.due
   })
 }
 
@@ -269,7 +291,7 @@ export async function createBackup(): Promise<Backup> {
 export async function restoreBackup(value: unknown): Promise<void> {
   const data = value as Backup
   if (data?.format !== 'english-flashcards' || ![1, 2, 3].includes(data.version) || ![data.notes, data.reviewCards, data.reviewLogs, data.settings, data.importMetadata].every(Array.isArray) || (data.version >= 2 && !Array.isArray(data.suspendedNotes)) || (data.version === 3 && !Array.isArray(data.noteOverrides))) throw new Error('対応していないバックアップです')
-  if (data.notes.some(note => !note.card_id || !note.ja || !note.en) || data.reviewCards.some(card => !card.cardId || !card.noteId || !card.fsrsCard?.due) || data.reviewLogs.some(log => !log.cardId || !log.reviewedAt) || data.suspendedNotes?.some(item => !item.noteId)) throw new Error('バックアップの内容が不正です')
+  if (data.notes.some(note => !note.card_id || !note.ja || !note.en) || data.reviewCards.some(card => !card.cardId || !card.noteId || !card.fsrsCard?.due) || data.reviewLogs.some(log => !log.cardId || !log.reviewedAt || (log.elapsedStudyDays !== undefined && (!Number.isSafeInteger(log.elapsedStudyDays) || log.elapsedStudyDays < 0 || log.elapsedStudyDays > 1000000))) || data.suspendedNotes?.some(item => !item.noteId)) throw new Error('バックアップの内容が不正です')
   if (data.noteOverrides?.some(item => !item?.noteId || !item.fields || Object.entries(item.fields).some(([key, fieldValue]) => !editableNoteFields.includes(key as typeof editableNoteFields[number]) || typeof fieldValue !== 'string' || ((key === 'ja' || key === 'en') && !fieldValue.trim())))) throw new Error('編集データが不正です')
   const restoredCards = data.reviewCards.map(card => {
     const due = validDate(card.fsrsCard.due)
